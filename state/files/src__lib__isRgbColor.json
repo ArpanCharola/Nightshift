@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isRgbColor.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "4528063a6bd47202f8920bedbf13702878f2b743",
+  "reported": true
+}
