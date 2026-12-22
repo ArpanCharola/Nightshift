@@ -77,13 +77,7 @@ const regular = '((art-lojban)|(cel-gaulish)|(no-bok)|(no-nyn)|(zh-guoyu)|' +
 const grandfathered = `(${irregular}|${regular})`;
 
 /*
-  RFC 5646 defines delimitation of subtags via a hyphen:
-
-      "Subtag" refers to a specific section of a tag, delimited by a
-      hyphen, such as the subtags 'zh', 'Hant', and 'CN' in the tag "zh-
-      Hant-CN".  Examples of subtags in this document are enclosed in
-      single quotes ('Hant')
-
+  RFC 5646 defines delimitation of subtags via a hyphen.
   However, we need to add "_" to maintain the existing behaviour.
  */
 const delimiter = '(-|_)';
@@ -105,7 +99,7 @@ const langtag = `${language}(${delimiter}${script})?(${delimiter}${region})?(${d
  */
 const languageTagRegex = new RegExp(`(^${privateuse}$)|(^${grandfathered}$)|(^${langtag}$)`);
 
-export default function isLocale(str) {
+export default function isLocale(str: string): boolean {
   assertString(str);
   return languageTagRegex.test(str);
 }
