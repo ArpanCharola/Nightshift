@@ -4,7 +4,7 @@ import assertString from './util/assertString';
 const multibyte = /[^\x00-\x7F]/;
 /* eslint-enable no-control-regex */
 
-export default function isMultibyte(str) {
+export default function isMultibyte(str: string): boolean {
   assertString(str);
   return multibyte.test(str);
 }
