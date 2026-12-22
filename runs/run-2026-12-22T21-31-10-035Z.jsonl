@@ -1088,3 +1088,33 @@
 {"ts":"2026-12-22T22:27:26.262Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f047_isISO31661Alpha3_land"}
 {"ts":"2026-12-22T22:27:26.283Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f047_isISO31661Alpha3_report"}
 {"ts":"2026-12-22T22:27:26.299Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isISO31661Alpha3.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T22:27:27.353Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"45a4163f7a8a6fc3e01c14e2c570adb872cf8d75","message":"Save isISO31661Alpha3 crew progress"}
+{"ts":"2026-12-22T22:27:32.760Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T22:27:32.768Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f047_isISO31661Alpha3_report"}
+{"ts":"2026-12-22T22:27:32.787Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f048_isISO31661Numeric_convert1"}
+{"ts":"2026-12-22T22:27:33.549Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isISO31661Numeric.js","counts":{}}
+{"ts":"2026-12-22T22:28:05.078Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isISO31661Numeric.js","code":1,"ms":31345,"timedOut":false,"limited":false,"transient":true,"tail":"ailed: provider response interrupted before completion; tool was not executed\ntirion: failed after 29s, 5 tool calls, 3 failed, 2 files, claude-sonnet-5-5, 101,289 input and 179 output tokens, $0.07, session sess_6857bb77b8fb276c\nerror: provider stream failed: Claude Code stopped before it answered · try again; try again\n  next: retry it in the session with `tirion --resume sess_6857bb77b8fb276c`\n"}
+{"ts":"2026-12-22T22:28:05.079Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.transient-wait","file":"src/lib/isISO31661Numeric.js","n":1,"seconds":30}
+{"ts":"2026-12-22T22:29:41.522Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isISO31661Numeric.js","code":0,"ms":66425,"timedOut":false,"limited":false,"transient":false,"tail":"shell, allowed once without asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\"\ntirion: completed in 1m 04s, 12 tool calls, 4 failed, 4 files, claude-sonnet-5-5, 252,125 input and 2,302 output tokens, $0.09, session sess_3aac0bf0fed2ee0c\n"}
+{"ts":"2026-12-22T22:29:41.574Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isISO31661Numeric.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T22:29:41.579Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f048_isISO31661Numeric_convert1"}
+{"ts":"2026-12-22T22:29:41.593Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f048_isISO31661Numeric_check1"}
+{"ts":"2026-12-22T22:29:54.762Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isISO31661Numeric.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T22:29:54.764Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isISO31661Numeric.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T22:29:54.769Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f048_isISO31661Numeric_check1"}
+{"ts":"2026-12-22T22:29:54.783Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f048_isISO31661Numeric_convert2"}
+{"ts":"2026-12-22T22:29:54.800Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f048_isISO31661Numeric_convert2"}
+{"ts":"2026-12-22T22:29:54.814Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f048_isISO31661Numeric_check2"}
+{"ts":"2026-12-22T22:29:54.831Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f048_isISO31661Numeric_check2"}
+{"ts":"2026-12-22T22:29:54.845Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f048_isISO31661Numeric_convert3"}
+{"ts":"2026-12-22T22:29:54.863Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f048_isISO31661Numeric_convert3"}
+{"ts":"2026-12-22T22:29:54.877Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f048_isISO31661Numeric_check3"}
+{"ts":"2026-12-22T22:29:54.898Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f048_isISO31661Numeric_check3"}
+{"ts":"2026-12-22T22:29:54.946Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f048_isISO31661Numeric_land"}
+{"ts":"2026-12-22T22:29:55.359Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"1450ed866a6fa3b26169bc5db0317f2a8679584a","message":"Convert isISO31661Numeric to TypeScript"}
+{"ts":"2026-12-22T22:29:58.128Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T22:30:41.053Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"1450ed866a6fa3b26169bc5db0317f2a8679584a","path":"target/src/lib/isISO31661Numeric.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T22:30:41.057Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isISO31661Numeric.js","status":"accepted","sha":"1450ed866a6fa3b26169bc5db0317f2a8679584a"}
+{"ts":"2026-12-22T22:30:41.071Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f048_isISO31661Numeric_land"}
+{"ts":"2026-12-22T22:30:41.096Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f048_isISO31661Numeric_report"}
+{"ts":"2026-12-22T22:30:41.112Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isISO31661Numeric.js","status":"accepted","attempts":1}

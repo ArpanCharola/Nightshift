@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isISO31661Numeric.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "1450ed866a6fa3b26169bc5db0317f2a8679584a",
+  "reported": true
+}
