@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isDataURI.js",
+  "status": "rejected",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "none",
+  "reported": true,
+  "reason": "lander threw: EPERM: operation not permitted, rename 'D:\\Code3\\Hackathon\\Nightshift\\state\\files\\src__lib__isDataURI.json.tmp' -> 'D:\\Code3\\Hackathon\\Nightshift\\state\\files\\src__lib__isDataURI.json'"
+}
