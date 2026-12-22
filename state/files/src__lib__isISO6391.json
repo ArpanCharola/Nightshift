@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isISO6391.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "2d8c7d0babee8d2ee85b73554dbc6dd6945ab373",
+  "reported": true
+}
