@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isMobilePhone.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "a09811529cb7f775fa4d4f8a90b968ea2852cf8b",
+  "reported": true
+}

@@ -1686,3 +1686,31 @@
 {"ts":"2026-12-22T23:29:00.183Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f067_isMimeType_land"}
 {"ts":"2026-12-22T23:29:00.207Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f067_isMimeType_report"}
 {"ts":"2026-12-22T23:29:00.260Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isMimeType.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T23:29:01.831Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"c5f26f6609a828db648abd77ad62fa23d4f5c88f","message":"Save isMimeType crew progress"}
+{"ts":"2026-12-22T23:29:07.939Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T23:29:07.946Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f067_isMimeType_report"}
+{"ts":"2026-12-22T23:29:07.967Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f068_isMobilePhone_convert1"}
+{"ts":"2026-12-22T23:29:08.904Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isMobilePhone.js","counts":{}}
+{"ts":"2026-12-22T23:29:53.227Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isMobilePhone.js","code":0,"ms":44150,"timedOut":false,"limited":false,"transient":false,"tail":"\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\"\ntirion: completed in 42s, 7 tool calls, 3 files, claude-sonnet-5-5, 151,737 input and 1,868 output tokens, $0.11, session sess_e62c6dd8bc61f5ba\n"}
+{"ts":"2026-12-22T23:29:53.278Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isMobilePhone.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T23:29:53.286Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f068_isMobilePhone_convert1"}
+{"ts":"2026-12-22T23:29:53.307Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f068_isMobilePhone_check1"}
+{"ts":"2026-12-22T23:30:06.512Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isMobilePhone.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T23:30:06.514Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isMobilePhone.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T23:30:06.519Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f068_isMobilePhone_check1"}
+{"ts":"2026-12-22T23:30:06.537Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f068_isMobilePhone_convert2"}
+{"ts":"2026-12-22T23:30:06.557Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f068_isMobilePhone_convert2"}
+{"ts":"2026-12-22T23:30:06.573Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f068_isMobilePhone_check2"}
+{"ts":"2026-12-22T23:30:06.596Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f068_isMobilePhone_check2"}
+{"ts":"2026-12-22T23:30:06.613Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f068_isMobilePhone_convert3"}
+{"ts":"2026-12-22T23:30:06.632Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f068_isMobilePhone_convert3"}
+{"ts":"2026-12-22T23:30:06.650Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f068_isMobilePhone_check3"}
+{"ts":"2026-12-22T23:30:06.673Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f068_isMobilePhone_check3"}
+{"ts":"2026-12-22T23:30:06.691Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f068_isMobilePhone_land"}
+{"ts":"2026-12-22T23:30:07.085Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"a09811529cb7f775fa4d4f8a90b968ea2852cf8b","message":"Convert isMobilePhone to TypeScript"}
+{"ts":"2026-12-22T23:30:09.839Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T23:30:52.630Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"a09811529cb7f775fa4d4f8a90b968ea2852cf8b","path":"target/src/lib/isMobilePhone.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T23:30:52.635Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isMobilePhone.js","status":"accepted","sha":"a09811529cb7f775fa4d4f8a90b968ea2852cf8b"}
+{"ts":"2026-12-22T23:30:52.648Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f068_isMobilePhone_land"}
+{"ts":"2026-12-22T23:30:52.684Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f068_isMobilePhone_report"}
+{"ts":"2026-12-22T23:30:52.705Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isMobilePhone.js","status":"accepted","attempts":1}
