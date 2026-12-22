@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isISBN.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "c4f42c6d22c675c18ac0619da360bece035caefb",
+  "reported": true
+}
