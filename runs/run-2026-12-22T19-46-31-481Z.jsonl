@@ -93,3 +93,31 @@
 {"ts":"2026-12-22T19:49:28.674Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f003_checkHost_land"}
 {"ts":"2026-12-22T19:49:28.694Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f003_checkHost_report"}
 {"ts":"2026-12-22T19:49:28.705Z","runId":"run-2026-12-22T19-46-31-481Z","step":"file.result","file":"src/lib/util/checkHost.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T19:49:29.004Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.commit","sha":"dd6e86bf1be8a51e0c497715b8137e4d3ab10a2c","message":"Save checkHost crew progress"}
+{"ts":"2026-12-22T19:49:32.183Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T19:49:32.191Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f003_checkHost_report"}
+{"ts":"2026-12-22T19:49:32.202Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f004_includesArray_convert1"}
+{"ts":"2026-12-22T19:49:32.645Z","runId":"run-2026-12-22T19-46-31-481Z","step":"sonar.baseline","path":"target/src/lib/util/includesArray.js","counts":{}}
+{"ts":"2026-12-22T19:49:46.500Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.done","file":"src/lib/util/includesArray.js","code":0,"ms":13681,"timedOut":false,"limited":false,"transient":false,"tail":"N`) import it as `./util/includesArray` with no extension, so I didn't touch them.\n\ntirion: session sess_bf7261d5458885d7\ntool: read_slice, target/src/lib/util/includesArray.js\ntool: grep, includesArray\ntool: apply_patch, target/src/lib/util/includesArray.ts\ntirion: completed in 12s, 3 tool calls, 2 files, claude-sonnet-5-5, 67,478 input and 574 output tokens, $0.04, session sess_bf7261d5458885d7\n"}
+{"ts":"2026-12-22T19:49:46.552Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.handoff","file":"src/lib/util/includesArray.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T19:49:46.557Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f004_includesArray_convert1"}
+{"ts":"2026-12-22T19:49:46.564Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f004_includesArray_check1"}
+{"ts":"2026-12-22T19:49:58.152Z","runId":"run-2026-12-22T19-46-31-481Z","step":"check","file":"src/lib/util/includesArray.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T19:49:58.156Z","runId":"run-2026-12-22T19-46-31-481Z","step":"checker.handoff","file":"src/lib/util/includesArray.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T19:49:58.163Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f004_includesArray_check1"}
+{"ts":"2026-12-22T19:49:58.173Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f004_includesArray_convert2"}
+{"ts":"2026-12-22T19:49:58.185Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f004_includesArray_convert2"}
+{"ts":"2026-12-22T19:49:58.192Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f004_includesArray_check2"}
+{"ts":"2026-12-22T19:49:58.204Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f004_includesArray_check2"}
+{"ts":"2026-12-22T19:49:58.210Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f004_includesArray_convert3"}
+{"ts":"2026-12-22T19:49:58.220Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f004_includesArray_convert3"}
+{"ts":"2026-12-22T19:49:58.228Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f004_includesArray_check3"}
+{"ts":"2026-12-22T19:49:58.242Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f004_includesArray_check3"}
+{"ts":"2026-12-22T19:49:58.249Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f004_includesArray_land"}
+{"ts":"2026-12-22T19:49:58.622Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.commit","sha":"71645116516a3fed34b0ead3fd067573c2f740a3","message":"Convert includesArray to TypeScript"}
+{"ts":"2026-12-22T19:50:01.411Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T19:50:43.059Z","runId":"run-2026-12-22T19-46-31-481Z","step":"sonar.result","sha":"71645116516a3fed34b0ead3fd067573c2f740a3","path":"target/src/lib/util/includesArray.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T19:50:43.061Z","runId":"run-2026-12-22T19-46-31-481Z","step":"lander.handoff","file":"src/lib/util/includesArray.js","status":"accepted","sha":"71645116516a3fed34b0ead3fd067573c2f740a3"}
+{"ts":"2026-12-22T19:50:43.067Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f004_includesArray_land"}
+{"ts":"2026-12-22T19:50:43.075Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f004_includesArray_report"}
+{"ts":"2026-12-22T19:50:43.082Z","runId":"run-2026-12-22T19-46-31-481Z","step":"file.result","file":"src/lib/util/includesArray.js","status":"accepted","attempts":1}

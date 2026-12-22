@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/util/includesArray.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "71645116516a3fed34b0ead3fd067573c2f740a3",
+  "reported": true
+}
