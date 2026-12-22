@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isMagnetURI.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "8008c63a8da0ab22ccf04348738e07a92f1d3ab7",
+  "reported": true
+}
