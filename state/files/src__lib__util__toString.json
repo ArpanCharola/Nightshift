@@ -8,6 +8,6 @@
   "sonarBaseline": {},
   "stage": "committed",
   "sha": "79bb5151f08149fd21fb48a46a1d6c447590477b",
-  "reported": false,
+  "reported": true,
   "reason": "git push failed: git push origin HEAD:main failed (1): To https://github.com/ArpanCharola/Nightshift.git\n ! [remote rejected] HEAD -> main (cannot lock ref 'refs/heads/main': is at 79bb5151f08149fd21fb48a46a1d6c447590477b but expected 541b850297ec59a7e45744f5344ce876076652a5)\nerror: failed to push some refs to 'https://github.com/ArpanCharola/Nightshift.git'\n"
 }
