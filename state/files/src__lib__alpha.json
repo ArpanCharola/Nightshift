@@ -1,0 +1,13 @@
+{
+  "file": "src/lib/alpha.js",
+  "status": "rejected",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "reverted",
+  "sha": "165a06eb909c3fe69dae3488fe95439dab4709dd",
+  "reported": true,
+  "reason": "SonarCloud: the conversion added issues versus the .js (S5868: 0 -> 4); gate ERROR: failing conditions new_reliability_rating=3; the conversion added issues (S5868: 0 -> 4); target/src/lib/alpha.ts:34 [MAJOR] typescript:S5868: Move this Unicode combined character 'يً' outside of the character class\ntarget/src/lib/alpha.ts:37 [MAJOR] typescript:S5868: Move this Unicode combined character 'ঀঁ' outside of the character class\ntarget/src/lib/alpha.ts:82 [MAJOR] typescript:S5868: Move this Unicode combined character 'يً' outside of the character class\ntarget/src/lib/alpha.ts:85 [MAJOR] typescript:S5868: Move this Unicode combined character 'ঀঁ' outside of the character cl"
+}
