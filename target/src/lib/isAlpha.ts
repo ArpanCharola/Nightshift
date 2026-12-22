@@ -1,7 +1,13 @@
 import assertString from './util/assertString';
 import { alpha } from './alpha';
 
-export default function isAlpha(_str, locale = 'en-US', options = {}) {
+interface IsAlphaOptions {
+  ignore?: string | RegExp;
+}
+
+const patterns: Record<string, RegExp> = alpha;
+
+export default function isAlpha(_str: string, locale: string = 'en-US', options: IsAlphaOptions = {}): boolean {
   assertString(_str);
 
   let str = _str;
@@ -17,10 +23,10 @@ export default function isAlpha(_str, locale = 'en-US', options = {}) {
     }
   }
 
-  if (locale in alpha) {
-    return alpha[locale].test(str);
+  if (locale in patterns) {
+    return patterns[locale].test(str);
   }
   throw new Error(`Invalid locale '${locale}'`);
 }
 
-export const locales = Object.keys(alpha);
+export const locales: string[] = Object.keys(alpha);
