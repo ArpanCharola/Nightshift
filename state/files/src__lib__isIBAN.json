@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isIBAN.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "18942f33703dbf21ec9c47b056711fff0410fd0d",
+  "reported": true
+}
