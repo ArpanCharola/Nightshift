@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isLicensePlate.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "648d29a16bf2ad1d84223a628197673309db07b2",
+  "reported": true
+}
