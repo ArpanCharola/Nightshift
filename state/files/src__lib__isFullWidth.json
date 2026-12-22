@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isFullWidth.js",
+  "status": "accepted",
+  "attempt": 3,
+  "checkedAttempt": 3,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "df29edd452a0a583485423b591326d3b9963a7d8",
+  "reported": true
+}
