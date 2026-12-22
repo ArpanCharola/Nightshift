@@ -398,3 +398,21 @@
 {"ts":"2026-12-22T21:32:33.276Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f021_isBase64_land"}
 {"ts":"2026-12-22T21:32:33.300Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f021_isBase64_land"}
 {"ts":"2026-12-22T21:32:33.313Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f021_isBase64_report"}
+{"ts":"2026-12-22T21:32:34.026Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"31e8bb1203ab5b63c2f90395211626c24c697158","message":"Save isBase64 crew progress"}
+{"ts":"2026-12-22T21:32:38.277Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T21:32:38.283Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f021_isBase64_report"}
+{"ts":"2026-12-22T21:32:38.295Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f022_isBoolean_convert1"}
+{"ts":"2026-12-22T21:32:38.311Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f022_isBoolean_convert1"}
+{"ts":"2026-12-22T21:32:38.320Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f022_isBoolean_check1"}
+{"ts":"2026-12-22T21:32:38.333Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f022_isBoolean_check1"}
+{"ts":"2026-12-22T21:32:38.344Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f022_isBoolean_convert2"}
+{"ts":"2026-12-22T21:32:38.358Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f022_isBoolean_convert2"}
+{"ts":"2026-12-22T21:32:38.369Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f022_isBoolean_check2"}
+{"ts":"2026-12-22T21:32:38.382Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f022_isBoolean_check2"}
+{"ts":"2026-12-22T21:32:38.396Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f022_isBoolean_convert3"}
+{"ts":"2026-12-22T21:32:38.412Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f022_isBoolean_convert3"}
+{"ts":"2026-12-22T21:32:38.421Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f022_isBoolean_check3"}
+{"ts":"2026-12-22T21:32:38.437Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f022_isBoolean_check3"}
+{"ts":"2026-12-22T21:32:38.447Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f022_isBoolean_land"}
+{"ts":"2026-12-22T21:32:38.462Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f022_isBoolean_land"}
+{"ts":"2026-12-22T21:32:38.472Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f022_isBoolean_report"}
