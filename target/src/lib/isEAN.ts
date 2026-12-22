@@ -28,11 +28,11 @@ const validEanRegex = /^(\d{8}|\d{13}|\d{14})$/;
  * Get position weight given:
  * EAN length and digit index/position
  *
- * @param {number} length
- * @param {number} index
- * @return {number}
+ * @param length
+ * @param index
+ * @returns the weight
  */
-function getPositionWeightThroughLengthAndIndex(length, index) {
+function getPositionWeightThroughLengthAndIndex(length: number, index: number): number {
   if (length === LENGTH_EAN_8 || length === LENGTH_EAN_14) {
     return (index % 2 === 0) ? 3 : 1;
   }
@@ -44,15 +44,15 @@ function getPositionWeightThroughLengthAndIndex(length, index) {
  * Calculate EAN Check Digit
  * Reference: https://en.wikipedia.org/wiki/International_Article_Number#Calculation_of_checksum_digit
  *
- * @param {string} ean
- * @return {number}
+ * @param ean
+ * @returns the weight
  */
-function calculateCheckDigit(ean) {
+function calculateCheckDigit(ean: string): number {
   const checksum = ean
     .slice(0, -1)
     .split('')
-    .map((char, index) => Number(char) * getPositionWeightThroughLengthAndIndex(ean.length, index))
-    .reduce((acc, partialSum) => acc + partialSum, 0);
+    .map((char: string, index: number) => Number(char) * getPositionWeightThroughLengthAndIndex(ean.length, index))
+    .reduce((acc: number, partialSum: number) => acc + partialSum, 0);
 
   const remainder = 10 - (checksum % 10);
 
@@ -64,10 +64,10 @@ function calculateCheckDigit(ean) {
  * Matches EAN-8/EAN-13/EAN-14 regex
  * Has valid check digit.
  *
- * @param {string} str
- * @return {boolean}
+ * @param str
+ * @returns whether valid
  */
-export default function isEAN(str) {
+export default function isEAN(str: string): boolean {
   assertString(str);
   const actualCheckDigit = Number(str.slice(-1));
 
