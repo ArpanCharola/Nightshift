@@ -506,3 +506,21 @@
 {"ts":"2026-12-22T21:33:01.598Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f027_isDate_land"}
 {"ts":"2026-12-22T21:33:01.612Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f027_isDate_land"}
 {"ts":"2026-12-22T21:33:01.622Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f027_isDate_report"}
+{"ts":"2026-12-22T21:33:02.256Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"51452eacdf792113a66bc9a2a56e6086bffef724","message":"Save isDate crew progress"}
+{"ts":"2026-12-22T21:33:05.832Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T21:33:05.843Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f027_isDate_report"}
+{"ts":"2026-12-22T21:33:05.860Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f028_isDecimal_convert1"}
+{"ts":"2026-12-22T21:33:05.878Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f028_isDecimal_convert1"}
+{"ts":"2026-12-22T21:33:05.906Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f028_isDecimal_check1"}
+{"ts":"2026-12-22T21:33:05.936Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f028_isDecimal_check1"}
+{"ts":"2026-12-22T21:33:05.970Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f028_isDecimal_convert2"}
+{"ts":"2026-12-22T21:33:06.013Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f028_isDecimal_convert2"}
+{"ts":"2026-12-22T21:33:06.026Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f028_isDecimal_check2"}
+{"ts":"2026-12-22T21:33:06.042Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f028_isDecimal_check2"}
+{"ts":"2026-12-22T21:33:06.055Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f028_isDecimal_convert3"}
+{"ts":"2026-12-22T21:33:06.071Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f028_isDecimal_convert3"}
+{"ts":"2026-12-22T21:33:06.083Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f028_isDecimal_check3"}
+{"ts":"2026-12-22T21:33:06.100Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f028_isDecimal_check3"}
+{"ts":"2026-12-22T21:33:06.111Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f028_isDecimal_land"}
+{"ts":"2026-12-22T21:33:06.127Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f028_isDecimal_land"}
+{"ts":"2026-12-22T21:33:06.138Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f028_isDecimal_report"}
