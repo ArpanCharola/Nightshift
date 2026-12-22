@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isLowercase.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "0a3b7f4e939a44ddc697a5e553504f8fb96c0dba",
+  "reported": true
+}
