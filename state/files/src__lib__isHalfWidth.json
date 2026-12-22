@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isHalfWidth.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "7d57c0b58b4c4b7366abc4f4d9a4cb4f94ac9e8f",
+  "reported": true
+}
