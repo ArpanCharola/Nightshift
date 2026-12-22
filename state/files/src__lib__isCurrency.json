@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isCurrency.js",
+  "status": "accepted",
+  "attempt": 2,
+  "checkedAttempt": 2,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "0187e685f3434f4b23bcf74090fa74c4caf8ddcc",
+  "reported": true
+}

@@ -633,3 +633,36 @@
 {"ts":"2026-12-22T20:46:10.429Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f024_isByteLength_land"}
 {"ts":"2026-12-22T20:46:10.449Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f024_isByteLength_report"}
 {"ts":"2026-12-22T20:46:10.463Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/isByteLength.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T20:46:11.053Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"3d7765493c661079d1ba6a26a7323203de14a897","message":"Save isByteLength crew progress"}
+{"ts":"2026-12-22T20:46:14.875Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:46:14.883Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f024_isByteLength_report"}
+{"ts":"2026-12-22T20:46:14.898Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f025_isCurrency_convert1"}
+{"ts":"2026-12-22T20:46:16.246Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.baseline","path":"target/src/lib/isCurrency.js","counts":{}}
+{"ts":"2026-12-22T20:47:06.658Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/isCurrency.js","code":1,"ms":50242,"timedOut":false,"limited":false,"transient":true,"tail":"ailed: provider response interrupted before completion; tool was not executed\ntirion: failed after 48s, 7 tool calls, 3 failed, 3 files, claude-sonnet-5-5, 144,055 input and 283 output tokens, $0.09, session sess_d655f56bf82b3e10\nerror: provider stream failed: Claude Code stopped before it answered · try again; try again\n  next: retry it in the session with `tirion --resume sess_d655f56bf82b3e10`\n"}
+{"ts":"2026-12-22T20:47:06.658Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.transient-wait","file":"src/lib/isCurrency.js","n":1,"seconds":30}
+{"ts":"2026-12-22T20:49:27.062Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/isCurrency.js","code":1,"ms":110397,"timedOut":false,"limited":false,"transient":false,"tail":"319e04c2c0862d\nwarning: stopped early because the model did not produce a usable result after retrying. Completion recovery stopped: the check still fails after one request, with no file changed since. The check `shell: npx mocha --require ./test-setup.cjs --extension js,ts test/validators.test.js --reporter dot` still fails, continue it in the session with `tirion --resume sess_f9319e04c2c0862d`\n"}
+{"ts":"2026-12-22T20:49:27.131Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.handoff","file":"src/lib/isCurrency.js","attempt":1,"converted":false}
+{"ts":"2026-12-22T20:49:27.137Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f025_isCurrency_convert1"}
+{"ts":"2026-12-22T20:49:27.152Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f025_isCurrency_check1"}
+{"ts":"2026-12-22T20:49:27.502Z","runId":"run-2026-12-22T20-00-08-312Z","step":"checker.handoff","file":"src/lib/isCurrency.js","attempt":1,"passed":false}
+{"ts":"2026-12-22T20:49:27.508Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f025_isCurrency_check1"}
+{"ts":"2026-12-22T20:49:27.517Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f025_isCurrency_convert2"}
+{"ts":"2026-12-22T20:50:52.559Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/isCurrency.js","code":0,"ms":84797,"timedOut":false,"limited":false,"transient":false,"tail":"\"export default function i …[cut], failed: exit 1\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts test/validators.test.js --reporter dot 2>&1\" | Select-Object -Last 12\ntirion: completed in 1m 23s, 10 tool calls, 4 failed, 1 file, claude-sonnet-5-5, 197,596 input and 3,338 output tokens, $0.11, session sess_6af467ae5f021b55\n"}
+{"ts":"2026-12-22T20:50:52.628Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.handoff","file":"src/lib/isCurrency.js","attempt":2,"converted":true}
+{"ts":"2026-12-22T20:50:52.634Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f025_isCurrency_convert2"}
+{"ts":"2026-12-22T20:50:52.645Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f025_isCurrency_check2"}
+{"ts":"2026-12-22T20:51:05.726Z","runId":"run-2026-12-22T20-00-08-312Z","step":"check","file":"src/lib/isCurrency.js","attempt":2,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T20:51:05.728Z","runId":"run-2026-12-22T20-00-08-312Z","step":"checker.handoff","file":"src/lib/isCurrency.js","attempt":2,"passed":true}
+{"ts":"2026-12-22T20:51:05.733Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f025_isCurrency_check2"}
+{"ts":"2026-12-22T20:51:05.743Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f025_isCurrency_convert3"}
+{"ts":"2026-12-22T20:51:05.758Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f025_isCurrency_convert3"}
+{"ts":"2026-12-22T20:51:05.767Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f025_isCurrency_check3"}
+{"ts":"2026-12-22T20:51:05.781Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f025_isCurrency_check3"}
+{"ts":"2026-12-22T20:51:05.792Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f025_isCurrency_land"}
+{"ts":"2026-12-22T20:51:06.167Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"0187e685f3434f4b23bcf74090fa74c4caf8ddcc","message":"Convert isCurrency to TypeScript"}
+{"ts":"2026-12-22T20:51:08.987Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:51:51.330Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.result","sha":"0187e685f3434f4b23bcf74090fa74c4caf8ddcc","path":"target/src/lib/isCurrency.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T20:51:51.335Z","runId":"run-2026-12-22T20-00-08-312Z","step":"lander.handoff","file":"src/lib/isCurrency.js","status":"accepted","sha":"0187e685f3434f4b23bcf74090fa74c4caf8ddcc"}
+{"ts":"2026-12-22T20:51:51.347Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f025_isCurrency_land"}
+{"ts":"2026-12-22T20:51:51.363Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f025_isCurrency_report"}
+{"ts":"2026-12-22T20:51:51.377Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/isCurrency.js","status":"accepted","attempts":2}
