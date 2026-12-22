@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isBase58.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "ee0848c615470f746e784a981bf8cacb708019cf",
+  "reported": true
+}
