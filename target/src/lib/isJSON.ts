@@ -2,24 +2,29 @@ import assertString from './util/assertString';
 import includes from './util/includesArray';
 import merge from './util/merge';
 
-const default_json_options = {
+export type IsJSONOptions = {
+  allow_primitives?: boolean;
+  allow_any_value?: boolean;
+};
+
+const default_json_options: IsJSONOptions = {
   allow_primitives: false,
   allow_any_value: false,
 };
 
-export default function isJSON(str, options) {
+export default function isJSON(str: string, options?: IsJSONOptions): boolean {
   assertString(str);
   try {
-    options = merge(options, default_json_options);
-    const obj = JSON.parse(str);
+    const opts = merge(options, default_json_options);
+    const obj: unknown = JSON.parse(str);
 
     // When allow_any_value is true, accept anything that JSON.parse successfully parses
-    if (options.allow_any_value) {
+    if (opts.allow_any_value) {
       return true;
     }
 
-    let primitives = [];
-    if (options.allow_primitives) {
+    let primitives: unknown[] = [];
+    if (opts.allow_primitives) {
       primitives = [null, false, true];
     }
 
