@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isAlphanumeric.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "d7b4d22cf5d9b768da45bad82e312678ec7b7aae",
+  "reported": true
+}

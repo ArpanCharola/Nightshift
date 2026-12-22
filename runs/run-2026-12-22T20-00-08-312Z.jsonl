@@ -385,3 +385,31 @@
 {"ts":"2026-12-22T20:14:41.408Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f016_isAlpha_land"}
 {"ts":"2026-12-22T20:14:41.423Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f016_isAlpha_report"}
 {"ts":"2026-12-22T20:14:41.438Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/isAlpha.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T20:14:41.906Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"c7806e455e76252deb448aceeb2f6eddcc8d2598","message":"Save isAlpha crew progress"}
+{"ts":"2026-12-22T20:14:45.701Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:14:45.709Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f016_isAlpha_report"}
+{"ts":"2026-12-22T20:14:45.717Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f017_isAlphanumeric_convert1"}
+{"ts":"2026-12-22T20:14:46.221Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.baseline","path":"target/src/lib/isAlphanumeric.js","counts":{}}
+{"ts":"2026-12-22T20:16:07.419Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/isAlphanumeric.js","code":0,"ms":81025,"timedOut":false,"limited":false,"transient":false,"tail":"ect -Last 15; cmd /c \"npx tsc --noEmit 2>&1\" | Select-String isAlphanumeric\ntool: shell, npx.cmd tsc --noEmit\ntool: shell, npx.cmd mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js test/exports.test.js\ntirion: completed in 1m 19s, 13 tool calls, 3 failed, 3 files, claude-sonnet-5-5, 239,805 input and 2,513 output tokens, $0.11, session sess_4ab455f67f3eebed\n"}
+{"ts":"2026-12-22T20:16:07.477Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.handoff","file":"src/lib/isAlphanumeric.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T20:16:07.483Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f017_isAlphanumeric_convert1"}
+{"ts":"2026-12-22T20:16:07.494Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f017_isAlphanumeric_check1"}
+{"ts":"2026-12-22T20:16:20.153Z","runId":"run-2026-12-22T20-00-08-312Z","step":"check","file":"src/lib/isAlphanumeric.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T20:16:20.154Z","runId":"run-2026-12-22T20-00-08-312Z","step":"checker.handoff","file":"src/lib/isAlphanumeric.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T20:16:20.160Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f017_isAlphanumeric_check1"}
+{"ts":"2026-12-22T20:16:20.169Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f017_isAlphanumeric_convert2"}
+{"ts":"2026-12-22T20:16:20.182Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f017_isAlphanumeric_convert2"}
+{"ts":"2026-12-22T20:16:20.191Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f017_isAlphanumeric_check2"}
+{"ts":"2026-12-22T20:16:20.204Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f017_isAlphanumeric_check2"}
+{"ts":"2026-12-22T20:16:20.213Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f017_isAlphanumeric_convert3"}
+{"ts":"2026-12-22T20:16:20.229Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f017_isAlphanumeric_convert3"}
+{"ts":"2026-12-22T20:16:20.240Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f017_isAlphanumeric_check3"}
+{"ts":"2026-12-22T20:16:20.253Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f017_isAlphanumeric_check3"}
+{"ts":"2026-12-22T20:16:20.262Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f017_isAlphanumeric_land"}
+{"ts":"2026-12-22T20:16:20.647Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"d7b4d22cf5d9b768da45bad82e312678ec7b7aae","message":"Convert isAlphanumeric to TypeScript"}
+{"ts":"2026-12-22T20:16:23.396Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:17:05.260Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.result","sha":"d7b4d22cf5d9b768da45bad82e312678ec7b7aae","path":"target/src/lib/isAlphanumeric.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T20:17:05.265Z","runId":"run-2026-12-22T20-00-08-312Z","step":"lander.handoff","file":"src/lib/isAlphanumeric.js","status":"accepted","sha":"d7b4d22cf5d9b768da45bad82e312678ec7b7aae"}
+{"ts":"2026-12-22T20:17:05.278Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f017_isAlphanumeric_land"}
+{"ts":"2026-12-22T20:17:05.298Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f017_isAlphanumeric_report"}
+{"ts":"2026-12-22T20:17:05.311Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/isAlphanumeric.js","status":"accepted","attempts":1}
