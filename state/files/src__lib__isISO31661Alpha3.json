@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isISO31661Alpha3.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "ecd24aaff464f8e7adaebf779f4534dfe3b4b6e5",
+  "reported": true
+}
