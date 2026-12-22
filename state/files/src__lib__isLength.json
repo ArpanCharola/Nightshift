@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isLength.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "9b38e368c20e96954a6dbc4d9a5d9569972f4aec",
+  "reported": true
+}
