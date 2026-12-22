@@ -4,14 +4,19 @@ const possibleIsbn10 = /^(?:[0-9]{9}X|[0-9]{10})$/;
 const possibleIsbn13 = /^(?:[0-9]{13})$/;
 const factor = [1, 3];
 
-export default function isISBN(isbn, options) {
+type IsISBNOptions = {
+  version?: string | number;
+};
+
+export default function isISBN(isbn: string, options?: IsISBNOptions | string | number): boolean {
   assertString(isbn);
 
   // For backwards compatibility:
   // isISBN(str [, version]), i.e. `options` could be used as argument for the legacy `version`
-  const version = String(options?.version || options);
+  const explicitVersion = typeof options === 'object' && options !== null ? options.version : undefined;
+  const version = String(explicitVersion || options);
 
-  if (!(options?.version || options)) {
+  if (!(explicitVersion || options)) {
     return isISBN(isbn, { version: 10 }) || isISBN(isbn, { version: 13 });
   }
 
@@ -24,14 +29,14 @@ export default function isISBN(isbn, options) {
       return false;
     }
 
-    for (let i = 0; i < version - 1; i++) {
-      checksum += (i + 1) * sanitizedIsbn.charAt(i);
+    for (let i = 0; i < 9; i++) {
+      checksum += (i + 1) * Number(sanitizedIsbn.charAt(i));
     }
 
     if (sanitizedIsbn.charAt(9) === 'X') {
       checksum += 10 * 10;
     } else {
-      checksum += 10 * sanitizedIsbn.charAt(9);
+      checksum += 10 * Number(sanitizedIsbn.charAt(9));
     }
 
     if ((checksum % 11) === 0) {
@@ -43,10 +48,10 @@ export default function isISBN(isbn, options) {
     }
 
     for (let i = 0; i < 12; i++) {
-      checksum += factor[i % 2] * sanitizedIsbn.charAt(i);
+      checksum += factor[i % 2] * Number(sanitizedIsbn.charAt(i));
     }
 
-    if (sanitizedIsbn.charAt(12) - ((10 - (checksum % 10)) % 10) === 0) {
+    if (Number(sanitizedIsbn.charAt(12)) - ((10 - (checksum % 10)) % 10) === 0) {
       return true;
     }
   }
