@@ -6,7 +6,7 @@ const fourDigit = /^\d{4}$/;
 const fiveDigit = /^\d{5}$/;
 const sixDigit = /^\d{6}$/;
 
-const patterns = {
+const patterns: Record<string, RegExp> = {
   AD: /^AD\d{3}$/,
   AR: /^([A-HJ-NP-Z]\d{4}[A-Z]{3}|[1-9]\d{3})$/i,
   AT: fourDigit,
@@ -82,9 +82,9 @@ const patterns = {
   ZM: fiveDigit,
 };
 
-export const locales = Object.keys(patterns);
+export const locales: string[] = Object.keys(patterns);
 
-export default function isPostalCode(str, locale) {
+export default function isPostalCode(str: string, locale: string): boolean {
   assertString(str);
   if (locale in patterns) {
     return patterns[locale].test(str);
@@ -92,7 +92,7 @@ export default function isPostalCode(str, locale) {
     for (const key in patterns) {
       // https://github.com/gotwarlost/istanbul/blob/master/ignoring-code-for-coverage.md#ignoring-code-for-coverage-purposes
       // istanbul ignore else
-      if (patterns.hasOwnProperty(key)) {
+      if (Object.prototype.hasOwnProperty.call(patterns, key)) {
         const pattern = patterns[key];
         if (pattern.test(str)) {
           return true;
