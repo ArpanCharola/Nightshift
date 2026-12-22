@@ -1,6 +1,11 @@
 import assertString from './util/assertString';
 
-function utf8ByteLength(str) {
+type IsByteLengthOptions = {
+  min?: number;
+  max?: number;
+};
+
+function utf8ByteLength(str: string): number {
   let length = 0;
 
   for (let i = 0; i < str.length; i++) {
@@ -24,18 +29,21 @@ function utf8ByteLength(str) {
   return length;
 }
 
-/* eslint-disable prefer-rest-params */
-export default function isByteLength(str, options) {
+export default function isByteLength(
+  str: string,
+  options?: IsByteLengthOptions | number,
+  maxArg?: number,
+): boolean {
   assertString(str);
-  let min;
-  let max;
+  let min: number | undefined;
+  let max: number | undefined;
   if (typeof (options) === 'object') {
     min = options.min || 0;
     max = options.max;
   } else { // backwards compatibility: isByteLength(str, min [, max])
-    min = arguments[1];
-    max = arguments[2];
+    min = options;
+    max = maxArg;
   }
   const len = utf8ByteLength(str);
-  return len >= min && (typeof max === 'undefined' || len <= max);
+  return min !== undefined && len >= min && (typeof max === 'undefined' || len <= max);
 }
