@@ -1,7 +1,7 @@
 import assertString from './util/assertString';
 
 // from https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
-const validISO31661Alpha2CountriesCodes = new Set([
+const validISO31661Alpha2CountriesCodes: Set<string> = new Set([
   'AD', 'AE', 'AF', 'AG', 'AI', 'AL', 'AM', 'AO', 'AQ', 'AR', 'AS', 'AT', 'AU', 'AW', 'AX', 'AZ',
   'BA', 'BB', 'BD', 'BE', 'BF', 'BG', 'BH', 'BI', 'BJ', 'BL', 'BM', 'BN', 'BO', 'BQ', 'BR', 'BS', 'BT', 'BV', 'BW', 'BY', 'BZ',
   'CA', 'CC', 'CD', 'CF', 'CG', 'CH', 'CI', 'CK', 'CL', 'CM', 'CN', 'CO', 'CR', 'CU', 'CV', 'CW', 'CX', 'CY', 'CZ',
@@ -31,12 +31,16 @@ const validISO31661Alpha2CountriesCodes = new Set([
 
 const alpha2CountryCode = /^[a-zA-Z]{2}$/;
 
-export default function isISO31661Alpha2(str, options = {}) {
+export type IsISO31661Alpha2Options = {
+  userAssignedCodes?: string[];
+};
+
+export default function isISO31661Alpha2(str: string, options: IsISO31661Alpha2Options = {}): boolean {
   assertString(str);
 
   const { userAssignedCodes } = options;
   const validUserAssignedCodes = (userAssignedCodes || [])
-    .reduce((accumulator, userAssignedCode) => {
+    .reduce<string[]>((accumulator, userAssignedCode) => {
       if (alpha2CountryCode.test(userAssignedCode)) {
         accumulator.push(userAssignedCode.toUpperCase());
       }
@@ -50,4 +54,4 @@ export default function isISO31661Alpha2(str, options = {}) {
   return validISO31661Alpha2CountriesCodes.has(str.toUpperCase());
 }
 
-export const CountryCodes = validISO31661Alpha2CountriesCodes;
+export const CountryCodes: Set<string> = validISO31661Alpha2CountriesCodes;
