@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/util/algorithms.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "2e2ba7373e3956aa28a8387608d0efe7fe929de4",
+  "reported": true
+}
