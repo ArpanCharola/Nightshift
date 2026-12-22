@@ -1209,3 +1209,34 @@
 {"ts":"2026-12-22T22:39:45.194Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f051_isISO6391_land"}
 {"ts":"2026-12-22T22:39:45.216Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f051_isISO6391_report"}
 {"ts":"2026-12-22T22:39:45.231Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isISO6391.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T22:39:46.401Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"b74a9e42ca03ba2adc66a3f260efb239b98f2197","message":"Save isISO6391 crew progress"}
+{"ts":"2026-12-22T22:39:51.111Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T22:39:51.117Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f051_isISO6391_report"}
+{"ts":"2026-12-22T22:39:51.136Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f052_isISO8601_convert1"}
+{"ts":"2026-12-22T22:39:52.123Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isISO8601.js","counts":{}}
+{"ts":"2026-12-22T22:40:50.966Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isISO8601.js","code":1,"ms":58673,"timedOut":false,"limited":false,"transient":false,"tail":"0b5c4186cd3e88\nwarning: stopped early because the model did not produce a usable result after retrying. Completion recovery stopped: the check still fails after one request, with no file changed since. The check `shell: npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js` still fails, continue it in the session with `tirion --resume sess_950b5c4186cd3e88`\n"}
+{"ts":"2026-12-22T22:40:51.019Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isISO8601.js","attempt":1,"converted":false}
+{"ts":"2026-12-22T22:40:51.026Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f052_isISO8601_convert1"}
+{"ts":"2026-12-22T22:40:51.045Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f052_isISO8601_check1"}
+{"ts":"2026-12-22T22:40:51.223Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isISO8601.js","attempt":1,"passed":false}
+{"ts":"2026-12-22T22:40:51.228Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f052_isISO8601_check1"}
+{"ts":"2026-12-22T22:40:51.243Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f052_isISO8601_convert2"}
+{"ts":"2026-12-22T22:42:00.466Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isISO8601.js","code":0,"ms":68963,"timedOut":false,"limited":false,"transient":false,"tail":"shell, allowed once without asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\"\ntirion: completed in 1m 07s, 11 tool calls, 3 failed, 3 files, claude-sonnet-5-5, 232,191 input and 1,927 output tokens, $0.12, session sess_a8575b913ec01b31\n"}
+{"ts":"2026-12-22T22:42:00.523Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isISO8601.js","attempt":2,"converted":true}
+{"ts":"2026-12-22T22:42:00.528Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f052_isISO8601_convert2"}
+{"ts":"2026-12-22T22:42:00.542Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f052_isISO8601_check2"}
+{"ts":"2026-12-22T22:42:14.177Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isISO8601.js","attempt":2,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T22:42:14.179Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isISO8601.js","attempt":2,"passed":true}
+{"ts":"2026-12-22T22:42:14.184Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f052_isISO8601_check2"}
+{"ts":"2026-12-22T22:42:14.198Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f052_isISO8601_convert3"}
+{"ts":"2026-12-22T22:42:14.216Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f052_isISO8601_convert3"}
+{"ts":"2026-12-22T22:42:14.229Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f052_isISO8601_check3"}
+{"ts":"2026-12-22T22:42:14.247Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f052_isISO8601_check3"}
+{"ts":"2026-12-22T22:42:14.263Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f052_isISO8601_land"}
+{"ts":"2026-12-22T22:42:14.699Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"5b36fa0e970829d03b4cfee252f641e8b43ffeb8","message":"Convert isISO8601 to TypeScript"}
+{"ts":"2026-12-22T22:42:17.426Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T22:42:59.767Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"5b36fa0e970829d03b4cfee252f641e8b43ffeb8","path":"target/src/lib/isISO8601.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T22:42:59.772Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isISO8601.js","status":"accepted","sha":"5b36fa0e970829d03b4cfee252f641e8b43ffeb8"}
+{"ts":"2026-12-22T22:42:59.789Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f052_isISO8601_land"}
+{"ts":"2026-12-22T22:42:59.821Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f052_isISO8601_report"}
+{"ts":"2026-12-22T22:42:59.838Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isISO8601.js","status":"accepted","attempts":2}

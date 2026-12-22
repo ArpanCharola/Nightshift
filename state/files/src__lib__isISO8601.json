@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isISO8601.js",
+  "status": "accepted",
+  "attempt": 2,
+  "checkedAttempt": 2,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "5b36fa0e970829d03b4cfee252f641e8b43ffeb8",
+  "reported": true
+}
