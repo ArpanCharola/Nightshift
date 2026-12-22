@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isISRC.js",
+  "status": "accepted",
+  "attempt": 3,
+  "checkedAttempt": 3,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "35ae781d7b989ff47db6b5bff84adff4c441eabd",
+  "reported": true
+}
