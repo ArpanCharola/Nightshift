@@ -413,3 +413,31 @@
 {"ts":"2026-12-22T20:17:05.278Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f017_isAlphanumeric_land"}
 {"ts":"2026-12-22T20:17:05.298Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f017_isAlphanumeric_report"}
 {"ts":"2026-12-22T20:17:05.311Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/isAlphanumeric.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T20:17:05.814Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"0cb652712437700a6fff57dadd6fd1c8004bb095","message":"Save isAlphanumeric crew progress"}
+{"ts":"2026-12-22T20:17:09.415Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:17:09.426Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f017_isAlphanumeric_report"}
+{"ts":"2026-12-22T20:17:09.437Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f018_isAscii_convert1"}
+{"ts":"2026-12-22T20:17:10.125Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.baseline","path":"target/src/lib/isAscii.js","counts":{}}
+{"ts":"2026-12-22T20:17:21.391Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/isAscii.js","code":0,"ms":11100,"timedOut":false,"limited":false,"transient":false,"tail":"no `any`, casts or suppressions.\n\nI kept the original regex exactly as it was, with its `eslint-disable no-control-regex` comments.\n\ntirion: session sess_1383ef735aed50c0\ntool: read_slice, target/src/lib/isAscii.js\ntool: apply_patch, target/src/lib/isAscii.ts\ntirion: completed in 9s, 2 tool calls, 2 files, claude-sonnet-5-5, 51,008 input and 453 output tokens, $0.04, session sess_1383ef735aed50c0\n"}
+{"ts":"2026-12-22T20:17:21.439Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.handoff","file":"src/lib/isAscii.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T20:17:21.445Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f018_isAscii_convert1"}
+{"ts":"2026-12-22T20:17:21.453Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f018_isAscii_check1"}
+{"ts":"2026-12-22T20:17:32.926Z","runId":"run-2026-12-22T20-00-08-312Z","step":"check","file":"src/lib/isAscii.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T20:17:32.929Z","runId":"run-2026-12-22T20-00-08-312Z","step":"checker.handoff","file":"src/lib/isAscii.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T20:17:32.945Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f018_isAscii_check1"}
+{"ts":"2026-12-22T20:17:32.962Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f018_isAscii_convert2"}
+{"ts":"2026-12-22T20:17:32.975Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f018_isAscii_convert2"}
+{"ts":"2026-12-22T20:17:32.984Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f018_isAscii_check2"}
+{"ts":"2026-12-22T20:17:32.998Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f018_isAscii_check2"}
+{"ts":"2026-12-22T20:17:33.005Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f018_isAscii_convert3"}
+{"ts":"2026-12-22T20:17:33.021Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f018_isAscii_convert3"}
+{"ts":"2026-12-22T20:17:33.030Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f018_isAscii_check3"}
+{"ts":"2026-12-22T20:17:33.044Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f018_isAscii_check3"}
+{"ts":"2026-12-22T20:17:33.054Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f018_isAscii_land"}
+{"ts":"2026-12-22T20:17:33.433Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"f5b3e1de2142b4f0cb2e2e7bf4f2c7c25bebcde2","message":"Convert isAscii to TypeScript"}
+{"ts":"2026-12-22T20:17:36.076Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:18:18.436Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.result","sha":"f5b3e1de2142b4f0cb2e2e7bf4f2c7c25bebcde2","path":"target/src/lib/isAscii.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T20:18:18.442Z","runId":"run-2026-12-22T20-00-08-312Z","step":"lander.handoff","file":"src/lib/isAscii.js","status":"accepted","sha":"f5b3e1de2142b4f0cb2e2e7bf4f2c7c25bebcde2"}
+{"ts":"2026-12-22T20:18:18.457Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f018_isAscii_land"}
+{"ts":"2026-12-22T20:18:18.477Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f018_isAscii_report"}
+{"ts":"2026-12-22T20:18:18.489Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/isAscii.js","status":"accepted","attempts":1}

@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isAscii.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "f5b3e1de2142b4f0cb2e2e7bf4f2c7c25bebcde2",
+  "reported": true
+}
