@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isISO6346.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "166b4197023c5e948b438b908f8141958b73d60f",
+  "reported": true
+}
