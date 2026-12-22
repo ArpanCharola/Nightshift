@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isISO4217.js",
+  "status": "accepted",
+  "attempt": 2,
+  "checkedAttempt": 2,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "573a6e5a9bf59666a999a4390ca666a597a7828c",
+  "reported": true
+}
