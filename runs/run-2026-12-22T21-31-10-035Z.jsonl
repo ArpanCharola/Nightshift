@@ -1916,3 +1916,33 @@
 {"ts":"2026-12-22T23:47:53.140Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f075_isRgbColor_land"}
 {"ts":"2026-12-22T23:47:53.179Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f075_isRgbColor_report"}
 {"ts":"2026-12-22T23:47:53.202Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isRgbColor.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T23:47:55.008Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"7e14aedabfce513c7f80503b4270413e8f75f9b4","message":"Save isRgbColor crew progress"}
+{"ts":"2026-12-22T23:48:02.679Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T23:48:02.692Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f075_isRgbColor_report"}
+{"ts":"2026-12-22T23:48:02.718Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f076_isSemVer_convert1"}
+{"ts":"2026-12-22T23:48:03.235Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isSemVer.js","counts":{}}
+{"ts":"2026-12-22T23:48:27.277Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isSemVer.js","code":1,"ms":23873,"timedOut":false,"limited":false,"transient":true,"tail":"ailed: provider response interrupted before completion; tool was not executed\ntirion: failed after 22s, 6 tool calls, 3 failed, 2 files, claude-sonnet-5-5, 115,093 input and 262 output tokens, $0.07, session sess_05d9699eb4abcf65\nerror: provider stream failed: Claude Code stopped before it answered · try again; try again\n  next: retry it in the session with `tirion --resume sess_05d9699eb4abcf65`\n"}
+{"ts":"2026-12-22T23:48:27.278Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.transient-wait","file":"src/lib/isSemVer.js","n":1,"seconds":30}
+{"ts":"2026-12-22T23:49:41.887Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isSemVer.js","code":0,"ms":44591,"timedOut":false,"limited":false,"transient":false,"tail":"on: shell, allowed once without asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\"\ntirion: completed in 43s, 9 tool calls, 2 failed, 4 files, claude-sonnet-5-5, 139,746 input and 1,389 output tokens, $0.05, session sess_00f7ffee0cfd81c4\n"}
+{"ts":"2026-12-22T23:49:41.939Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isSemVer.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T23:49:41.945Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f076_isSemVer_convert1"}
+{"ts":"2026-12-22T23:49:41.966Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f076_isSemVer_check1"}
+{"ts":"2026-12-22T23:49:55.245Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isSemVer.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T23:49:55.247Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isSemVer.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T23:49:55.252Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f076_isSemVer_check1"}
+{"ts":"2026-12-22T23:49:55.270Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f076_isSemVer_convert2"}
+{"ts":"2026-12-22T23:49:55.293Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f076_isSemVer_convert2"}
+{"ts":"2026-12-22T23:49:55.311Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f076_isSemVer_check2"}
+{"ts":"2026-12-22T23:49:55.334Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f076_isSemVer_check2"}
+{"ts":"2026-12-22T23:49:55.352Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f076_isSemVer_convert3"}
+{"ts":"2026-12-22T23:49:55.375Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f076_isSemVer_convert3"}
+{"ts":"2026-12-22T23:49:55.448Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f076_isSemVer_check3"}
+{"ts":"2026-12-22T23:49:55.524Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f076_isSemVer_check3"}
+{"ts":"2026-12-22T23:49:55.546Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f076_isSemVer_land"}
+{"ts":"2026-12-22T23:49:55.932Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"9b748d95e787f9693e17dd936e39bbf8146d37c0","message":"Convert isSemVer to TypeScript"}
+{"ts":"2026-12-22T23:49:58.589Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T23:50:41.026Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"9b748d95e787f9693e17dd936e39bbf8146d37c0","path":"target/src/lib/isSemVer.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T23:50:41.031Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isSemVer.js","status":"accepted","sha":"9b748d95e787f9693e17dd936e39bbf8146d37c0"}
+{"ts":"2026-12-22T23:50:41.045Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f076_isSemVer_land"}
+{"ts":"2026-12-22T23:50:41.074Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f076_isSemVer_report"}
+{"ts":"2026-12-22T23:50:41.092Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isSemVer.js","status":"accepted","attempts":1}

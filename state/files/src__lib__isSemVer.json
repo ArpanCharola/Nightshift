@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isSemVer.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "9b748d95e787f9693e17dd936e39bbf8146d37c0",
+  "reported": true
+}
