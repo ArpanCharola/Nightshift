@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isEAN.js",
+  "status": "new",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": false,
+  "passed": false,
+  "failure": "The converter run failed or timed out:\n-Object -Last 8\ntool: shell, cmd /c \"npm test 2>&1\" | Select-Object -Last 8, failed: exit 1\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require @babel/register test/validators.test.js -g isEAN 2>&1\" | Select-Object -Last 8\ntool: shell, cmd /c \"npx mocha --require @babel/register test/validators.test.js -g isEAN 2>&1\" | Select-Object -Last 8, failed: exit 1\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require @babel/register test/validators.test.js -g isEAN 2>&1\" | Select-Object -First 8; Get-Content package.json | Select-String 'mocha|\"test\"|babel'\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot --recursive -g isEAN 2>&1\" | Select-Object -Last 8\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot --recursive 2>&1\" | Select-Object -Last 8\ntool: shell, npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot --recursive\ntool: shell, npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot --recursive, failed: exit 1\ntool: shell, npx tsc --noEmit -p .\ntool: shell, npx tsc --noEmit -p ., failed: exit 1\npermission: shell, allowed once without asking\ntool: shell, cmd /c npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot --recursive\npermission: shell, allowed once without asking\ntool: shell, cmd /c npx tsc --noEmit -p .\ntirion: incomplete after 2m 10s, 17 tool calls, 9 failed, 3 files, claude-sonnet-5-5, 400,720 input and 3,346 output tokens, $0.16, session sess_2b56eab313129e9d\nwarning: stopped early because the model did not produce a usable result after retrying. Completion recovery stopped: the check still fails after one request, with no file changed since. The check `shell: npx tsc --noEmit -p .` still fails, continue it in the session with `tirion --resume sess_2b56eab313129e9d`\n",
+  "sonarBaseline": {},
+  "stage": "none",
+  "reported": false
+}
