@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isHexadecimal.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "b2f4807c1569b33ef260b0baa7cc1d691da318c2",
+  "reported": true
+}
