@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isRFC3339.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "3054e3cb7924faf19b8a9d8f77f74228416a5a30",
+  "reported": true
+}
