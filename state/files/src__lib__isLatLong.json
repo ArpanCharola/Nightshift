@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isLatLong.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "8c59ed5e67c7beb358756eabc9497b4fd5478858",
+  "reported": true
+}
