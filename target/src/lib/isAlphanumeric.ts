@@ -1,7 +1,17 @@
 import assertString from './util/assertString';
 import { alphanumeric } from './alpha';
 
-export default function isAlphanumeric(_str, locale = 'en-US', options = {}) {
+interface AlphanumericOptions {
+  ignore?: string | RegExp;
+}
+
+const patterns: Record<string, RegExp> = alphanumeric;
+
+export default function isAlphanumeric(
+  _str: string,
+  locale: string = 'en-US',
+  options: AlphanumericOptions = {},
+): boolean {
   assertString(_str);
 
   let str = _str;
@@ -17,10 +27,10 @@ export default function isAlphanumeric(_str, locale = 'en-US', options = {}) {
     }
   }
 
-  if (locale in alphanumeric) {
-    return alphanumeric[locale].test(str);
+  if (locale in patterns) {
+    return patterns[locale].test(str);
   }
   throw new Error(`Invalid locale '${locale}'`);
 }
 
-export const locales = Object.keys(alphanumeric);
+export const locales: string[] = Object.keys(alphanumeric);
