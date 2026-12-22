@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isISO15924.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "a56b7efe5a4a59eb5cfdfdbd06da701120287a98",
+  "reported": true
+}
