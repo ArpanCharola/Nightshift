@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isInt.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "25c9120556a8062e24c5d40bf5c465a1226d559f",
+  "reported": true
+}
