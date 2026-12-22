@@ -470,3 +470,21 @@
 {"ts":"2026-12-22T21:32:52.889Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f025_isCurrency_land"}
 {"ts":"2026-12-22T21:32:52.904Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f025_isCurrency_land"}
 {"ts":"2026-12-22T21:32:52.914Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f025_isCurrency_report"}
+{"ts":"2026-12-22T21:32:53.438Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"f92e12619e7b70eab66ec0f95e531d7698130870","message":"Save isCurrency crew progress"}
+{"ts":"2026-12-22T21:32:56.996Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T21:32:57.006Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f025_isCurrency_report"}
+{"ts":"2026-12-22T21:32:57.019Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f026_isDataURI_convert1"}
+{"ts":"2026-12-22T21:32:57.035Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f026_isDataURI_convert1"}
+{"ts":"2026-12-22T21:32:57.045Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f026_isDataURI_check1"}
+{"ts":"2026-12-22T21:32:57.057Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f026_isDataURI_check1"}
+{"ts":"2026-12-22T21:32:57.066Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f026_isDataURI_convert2"}
+{"ts":"2026-12-22T21:32:57.080Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f026_isDataURI_convert2"}
+{"ts":"2026-12-22T21:32:57.089Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f026_isDataURI_check2"}
+{"ts":"2026-12-22T21:32:57.104Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f026_isDataURI_check2"}
+{"ts":"2026-12-22T21:32:57.116Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f026_isDataURI_convert3"}
+{"ts":"2026-12-22T21:32:57.131Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f026_isDataURI_convert3"}
+{"ts":"2026-12-22T21:32:57.140Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f026_isDataURI_check3"}
+{"ts":"2026-12-22T21:32:57.155Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f026_isDataURI_check3"}
+{"ts":"2026-12-22T21:32:57.246Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f026_isDataURI_land"}
+{"ts":"2026-12-22T21:32:57.305Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f026_isDataURI_land"}
+{"ts":"2026-12-22T21:32:57.320Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f026_isDataURI_report"}
