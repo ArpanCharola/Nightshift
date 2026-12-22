@@ -1,12 +1,13 @@
 import assertString from './util/assertString';
 
-export default function isLuhnNumber(str) {
+export default function isLuhnNumber(str: string): boolean {
   assertString(str);
-  const sanitized = str.replace(/[- ]+/g, '');
+  const sanitized: string = str.replace(/[- ]+/g, '');
   let sum = 0;
-  let digit;
-  let tmpNum;
-  let shouldDouble;
+  let digit: string;
+  let tmpNum: number;
+  let shouldDouble = false;
+
   for (let i = sanitized.length - 1; i >= 0; i--) {
     digit = sanitized.substring(i, (i + 1));
     tmpNum = Number.parseInt(digit, 10);
