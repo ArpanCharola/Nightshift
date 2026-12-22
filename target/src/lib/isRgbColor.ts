@@ -7,7 +7,15 @@ const rgbColorPercent = /^rgb\((([0-9]%|[1-9][0-9]%|100%),){2}([0-9]%|[1-9][0-9]
 const rgbaColorPercent = /^rgba\((([0-9]%|[1-9][0-9]%|100%),){3}(0?\.\d+|1(\.0+)?|0(\.0+)?)\)$/;
 const startsWithRgb = /^rgba?/;
 
-export default function isRgbColor(str, options) {
+export type IsRgbColorOptions = {
+  includePercentValues?: boolean;
+  allowSpaces?: boolean;
+};
+
+export default function isRgbColor(
+  str: string,
+  options?: IsRgbColorOptions | boolean,
+): boolean {
   assertString(str);
   // default options to true for percent and false for spaces
   let allowSpaces = false;
