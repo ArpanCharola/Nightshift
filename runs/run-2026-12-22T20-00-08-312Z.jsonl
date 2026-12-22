@@ -182,3 +182,30 @@
 {"ts":"2026-12-22T20:00:43.363Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f009_toString_land"}
 {"ts":"2026-12-22T20:00:43.374Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f009_toString_land"}
 {"ts":"2026-12-22T20:00:43.383Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f009_toString_report"}
+{"ts":"2026-12-22T20:00:43.742Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"043cabe3fb48041435ba62c58235adeeb62e4fa0","message":"Save toString crew progress"}
+{"ts":"2026-12-22T20:00:47.149Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:00:47.162Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f009_toString_report"}
+{"ts":"2026-12-22T20:00:47.174Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f010_typeOf_convert1"}
+{"ts":"2026-12-22T20:01:04.175Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/util/typeOf.js","code":0,"ms":16715,"timedOut":false,"limited":false,"transient":false,"tail":"lice, target/src/lib/util/typeOf.js\ntool: grep, typeOf\ntool: write_file, failed: provider response interrupted before completion; tool was not executed\ntool: write_file, target/src/lib/util/typeOf.ts\ntool: apply_patch, target/src/lib/util/typeOf.js\ntirion: completed in 15s, 5 tool calls, 1 failed, 3 files, claude-sonnet-5-5, 70,241 input and 781 output tokens, $0.05, session sess_3b8328e9d81713e5\n"}
+{"ts":"2026-12-22T20:01:04.226Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.handoff","file":"src/lib/util/typeOf.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T20:01:04.231Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f010_typeOf_convert1"}
+{"ts":"2026-12-22T20:01:04.238Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f010_typeOf_check1"}
+{"ts":"2026-12-22T20:01:17.207Z","runId":"run-2026-12-22T20-00-08-312Z","step":"check","file":"src/lib/util/typeOf.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T20:01:17.209Z","runId":"run-2026-12-22T20-00-08-312Z","step":"checker.handoff","file":"src/lib/util/typeOf.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T20:01:17.214Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f010_typeOf_check1"}
+{"ts":"2026-12-22T20:01:17.223Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f010_typeOf_convert2"}
+{"ts":"2026-12-22T20:01:17.236Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f010_typeOf_convert2"}
+{"ts":"2026-12-22T20:01:17.254Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f010_typeOf_check2"}
+{"ts":"2026-12-22T20:01:17.298Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f010_typeOf_check2"}
+{"ts":"2026-12-22T20:01:17.322Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f010_typeOf_convert3"}
+{"ts":"2026-12-22T20:01:17.347Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f010_typeOf_convert3"}
+{"ts":"2026-12-22T20:01:17.358Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f010_typeOf_check3"}
+{"ts":"2026-12-22T20:01:17.378Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f010_typeOf_check3"}
+{"ts":"2026-12-22T20:01:17.400Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f010_typeOf_land"}
+{"ts":"2026-12-22T20:01:17.866Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"b6b47e91a0414a30fb3e67ab808bb460c009a313","message":"Convert typeOf to TypeScript"}
+{"ts":"2026-12-22T20:01:20.802Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:02:02.723Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.result","sha":"b6b47e91a0414a30fb3e67ab808bb460c009a313","path":"target/src/lib/util/typeOf.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T20:02:02.728Z","runId":"run-2026-12-22T20-00-08-312Z","step":"lander.handoff","file":"src/lib/util/typeOf.js","status":"accepted","sha":"b6b47e91a0414a30fb3e67ab808bb460c009a313"}
+{"ts":"2026-12-22T20:02:02.741Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f010_typeOf_land"}
+{"ts":"2026-12-22T20:02:02.756Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f010_typeOf_report"}
+{"ts":"2026-12-22T20:02:02.769Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/util/typeOf.js","status":"accepted","attempts":1}

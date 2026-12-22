@@ -1,11 +1,12 @@
 {
   "file": "src/lib/util/typeOf.js",
-  "status": "new",
-  "attempt": 0,
-  "checkedAttempt": 0,
-  "converted": false,
-  "passed": false,
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
   "sonarBaseline": {},
-  "stage": "none",
-  "reported": false
+  "stage": "verified",
+  "sha": "b6b47e91a0414a30fb3e67ab808bb460c009a313",
+  "reported": true
 }
