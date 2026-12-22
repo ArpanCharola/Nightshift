@@ -179,3 +179,33 @@
 {"ts":"2026-12-22T19:54:06.382Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f006_merge_land"}
 {"ts":"2026-12-22T19:54:06.398Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f006_merge_report"}
 {"ts":"2026-12-22T19:54:06.449Z","runId":"run-2026-12-22T19-46-31-481Z","step":"file.result","file":"src/lib/util/merge.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T19:54:06.964Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.commit","sha":"2a3d6a68de9e129cd0818b3963dc4b9f8bc6a925","message":"Save merge crew progress"}
+{"ts":"2026-12-22T19:54:10.781Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T19:54:10.788Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f006_merge_report"}
+{"ts":"2026-12-22T19:54:10.799Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_convert1"}
+{"ts":"2026-12-22T19:54:11.313Z","runId":"run-2026-12-22T19-46-31-481Z","step":"sonar.baseline","path":"target/src/lib/util/multilineRegex.js","counts":{}}
+{"ts":"2026-12-22T19:54:30.878Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.done","file":"src/lib/util/multilineRegex.js","code":1,"ms":19391,"timedOut":false,"limited":false,"transient":true,"tail":" failed: provider response interrupted before completion; tool was not executed\ntirion: failed after 17s, 4 tool calls, 3 failed, 1 file, claude-sonnet-5-5, 87,231 input and 132 output tokens, $0.05, session sess_c279c7ae09949278\nerror: provider stream failed: Claude Code stopped before it answered · try again; try again\n  next: retry it in the session with `tirion --resume sess_c279c7ae09949278`\n"}
+{"ts":"2026-12-22T19:54:30.878Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.transient-wait","file":"src/lib/util/multilineRegex.js","n":1,"seconds":30}
+{"ts":"2026-12-22T19:55:21.626Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.done","file":"src/lib/util/multilineRegex.js","code":0,"ms":20734,"timedOut":false,"limited":false,"transient":false,"tail":"fore completion; tool was not executed\ntool: write_file, failed: provider response interrupted before completion; tool was not executed\ntool: write_file, target/src/lib/util/multilineRegex.ts\ntool: apply_patch, target/src/lib/util/multilineRegex.js\ntirion: completed in 19s, 5 tool calls, 2 failed, 3 files, claude-sonnet-5-5, 87,258 input and 651 output tokens, $0.03, session sess_edc29623e6bb0f66\n"}
+{"ts":"2026-12-22T19:55:21.675Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.handoff","file":"src/lib/util/multilineRegex.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T19:55:21.681Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_convert1"}
+{"ts":"2026-12-22T19:55:21.688Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_check1"}
+{"ts":"2026-12-22T19:55:37.573Z","runId":"run-2026-12-22T19-46-31-481Z","step":"check","file":"src/lib/util/multilineRegex.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T19:55:37.575Z","runId":"run-2026-12-22T19-46-31-481Z","step":"checker.handoff","file":"src/lib/util/multilineRegex.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T19:55:37.581Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_check1"}
+{"ts":"2026-12-22T19:55:37.590Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_convert2"}
+{"ts":"2026-12-22T19:55:37.604Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_convert2"}
+{"ts":"2026-12-22T19:55:37.614Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_check2"}
+{"ts":"2026-12-22T19:55:37.629Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_check2"}
+{"ts":"2026-12-22T19:55:37.637Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_convert3"}
+{"ts":"2026-12-22T19:55:37.652Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_convert3"}
+{"ts":"2026-12-22T19:55:37.662Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_check3"}
+{"ts":"2026-12-22T19:55:37.676Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_check3"}
+{"ts":"2026-12-22T19:55:37.690Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_land"}
+{"ts":"2026-12-22T19:55:38.102Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.commit","sha":"1fbdea54938da254190c495c6d2d706a61e3f5d4","message":"Convert multilineRegex to TypeScript"}
+{"ts":"2026-12-22T19:55:41.302Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T19:56:23.508Z","runId":"run-2026-12-22T19-46-31-481Z","step":"sonar.result","sha":"1fbdea54938da254190c495c6d2d706a61e3f5d4","path":"target/src/lib/util/multilineRegex.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T19:56:23.513Z","runId":"run-2026-12-22T19-46-31-481Z","step":"lander.handoff","file":"src/lib/util/multilineRegex.js","status":"accepted","sha":"1fbdea54938da254190c495c6d2d706a61e3f5d4"}
+{"ts":"2026-12-22T19:56:23.530Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_land"}
+{"ts":"2026-12-22T19:56:23.550Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_report"}
+{"ts":"2026-12-22T19:56:23.562Z","runId":"run-2026-12-22T19-46-31-481Z","step":"file.result","file":"src/lib/util/multilineRegex.js","status":"accepted","attempts":1}

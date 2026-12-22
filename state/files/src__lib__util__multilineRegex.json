@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/util/multilineRegex.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "1fbdea54938da254190c495c6d2d706a61e3f5d4",
+  "reported": true
+}
