@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isPostalCode.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "a456d5ff8e3737dbcff66ec1e985169be7d42cf3",
+  "reported": true
+}
