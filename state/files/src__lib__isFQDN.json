@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isFQDN.js",
+  "status": "accepted",
+  "attempt": 3,
+  "checkedAttempt": 3,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "d518bb6f9d1c60cd67398e7017829171f97f0f0c",
+  "reported": true
+}

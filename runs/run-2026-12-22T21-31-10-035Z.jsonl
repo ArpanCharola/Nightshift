@@ -615,3 +615,37 @@
 {"ts":"2026-12-22T21:44:21.375Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f031_isEthereumAddress_land"}
 {"ts":"2026-12-22T21:44:21.398Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f031_isEthereumAddress_report"}
 {"ts":"2026-12-22T21:44:21.414Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isEthereumAddress.js","status":"accepted","attempts":2}
+{"ts":"2026-12-22T21:44:22.080Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"104e5ddd774144094d9d52a507e45cbbc5cf1f9d","message":"Save isEthereumAddress crew progress"}
+{"ts":"2026-12-22T21:44:26.563Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T21:44:26.575Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f031_isEthereumAddress_report"}
+{"ts":"2026-12-22T21:44:26.592Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f032_isFQDN_convert1"}
+{"ts":"2026-12-22T21:44:27.079Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isFQDN.js","counts":{}}
+{"ts":"2026-12-22T21:46:20.032Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isFQDN.js","code":1,"ms":112775,"timedOut":false,"limited":false,"transient":false,"tail":"onnet-5-5, 369,991 input and 3,692 output tokens, $0.16, session sess_71981f9c4bc2f9b5\nwarning: stopped early because the model did not produce a usable result after retrying. Completion recovery stopped: the check still fails after one request, with no file changed since. The check `shell: npx tsc --noEmit -p .` still fails, continue it in the session with `tirion --resume sess_71981f9c4bc2f9b5`\n"}
+{"ts":"2026-12-22T21:46:20.080Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isFQDN.js","attempt":1,"converted":false}
+{"ts":"2026-12-22T21:46:20.086Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f032_isFQDN_convert1"}
+{"ts":"2026-12-22T21:46:20.097Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f032_isFQDN_check1"}
+{"ts":"2026-12-22T21:46:20.271Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isFQDN.js","attempt":1,"passed":false}
+{"ts":"2026-12-22T21:46:20.277Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f032_isFQDN_check1"}
+{"ts":"2026-12-22T21:46:20.291Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f032_isFQDN_convert2"}
+{"ts":"2026-12-22T21:47:29.039Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isFQDN.js","code":1,"ms":68397,"timedOut":false,"limited":false,"transient":false,"tail":"onnet-5-5, 239,469 input and 2,708 output tokens, $0.13, session sess_e01b151f96202dc9\nwarning: stopped early because the model did not produce a usable result after retrying. Completion recovery stopped: the check still fails after one request, with no file changed since. The check `shell: npx tsc --noEmit -p .` still fails, continue it in the session with `tirion --resume sess_e01b151f96202dc9`\n"}
+{"ts":"2026-12-22T21:47:29.086Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isFQDN.js","attempt":2,"converted":false}
+{"ts":"2026-12-22T21:47:29.092Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f032_isFQDN_convert2"}
+{"ts":"2026-12-22T21:47:29.102Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f032_isFQDN_check2"}
+{"ts":"2026-12-22T21:47:29.324Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isFQDN.js","attempt":2,"passed":false}
+{"ts":"2026-12-22T21:47:29.330Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f032_isFQDN_check2"}
+{"ts":"2026-12-22T21:47:29.347Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f032_isFQDN_convert3"}
+{"ts":"2026-12-22T21:48:31.024Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isFQDN.js","code":0,"ms":61424,"timedOut":false,"limited":false,"transient":false,"tail":"ission: shell, allowed once without asking\ntool: shell, cmd /c npx tsc --noEmit -p .\npermission: shell, allowed once without asking\ntool: shell, cmd /c npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\ntirion: completed in 59s, 9 tool calls, 2 failed, 5 files, claude-sonnet-5-5, 177,620 input and 2,209 output tokens, $0.11, session sess_806718c57e98ef65\n"}
+{"ts":"2026-12-22T21:48:31.079Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isFQDN.js","attempt":3,"converted":true}
+{"ts":"2026-12-22T21:48:31.084Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f032_isFQDN_convert3"}
+{"ts":"2026-12-22T21:48:31.096Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f032_isFQDN_check3"}
+{"ts":"2026-12-22T21:48:42.823Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isFQDN.js","attempt":3,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T21:48:42.825Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isFQDN.js","attempt":3,"passed":true}
+{"ts":"2026-12-22T21:48:42.829Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f032_isFQDN_check3"}
+{"ts":"2026-12-22T21:48:42.841Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f032_isFQDN_land"}
+{"ts":"2026-12-22T21:48:43.191Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"d518bb6f9d1c60cd67398e7017829171f97f0f0c","message":"Convert isFQDN to TypeScript"}
+{"ts":"2026-12-22T21:48:45.885Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T21:49:28.254Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"d518bb6f9d1c60cd67398e7017829171f97f0f0c","path":"target/src/lib/isFQDN.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T21:49:28.259Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isFQDN.js","status":"accepted","sha":"d518bb6f9d1c60cd67398e7017829171f97f0f0c"}
+{"ts":"2026-12-22T21:49:28.273Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f032_isFQDN_land"}
+{"ts":"2026-12-22T21:49:28.301Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f032_isFQDN_report"}
+{"ts":"2026-12-22T21:49:28.315Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isFQDN.js","status":"accepted","attempts":3}
