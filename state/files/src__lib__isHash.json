@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isHash.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "9b8845d386e275605d4d7875f1c9cf5228d87bf7",
+  "reported": true
+}
