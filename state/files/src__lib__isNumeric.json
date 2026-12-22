@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isNumeric.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "b078a6411fff3853ead1d7d2d85a007558566b40",
+  "reported": true
+}
