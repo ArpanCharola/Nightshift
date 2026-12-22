@@ -1,4 +1,4 @@
-export const alpha = {
+export const alpha: Record<string, RegExp> = {
   'en-US': /^[A-Z]+$/i,
   'az-AZ': /^[A-VXYZÇƏĞİıÖŞÜ]+$/i,
   'bg-BG': /^[А-Я]+$/i,
@@ -47,7 +47,7 @@ export const alpha = {
   'or-IN': /^[\u0B00-\u0B7F]+$/i,
 };
 
-export const alphanumeric = {
+export const alphanumeric: Record<string, RegExp> = {
   'en-US': /^[0-9A-Z]+$/i,
   'az-AZ': /^[0-9A-VXYZÇƏĞİıÖŞÜ]+$/i,
   'bg-BG': /^[0-9А-Я]+$/i,
@@ -95,7 +95,7 @@ export const alphanumeric = {
   'or-IN': /^[0-9\u0B00-\u0B7F.]+$/i,
 };
 
-export const decimal = {
+export const decimal: Record<string, string> = {
   'en-US': '.',
   ar: '٫',
 };
@@ -103,8 +103,8 @@ export const decimal = {
 
 export const englishLocales = ['AU', 'GB', 'HK', 'IN', 'NZ', 'ZA', 'ZM'];
 
-for (let locale, i = 0; i < englishLocales.length; i++) {
-  locale = `en-${englishLocales[i]}`;
+for (let i = 0; i < englishLocales.length; i++) {
+  const locale = `en-${englishLocales[i]}`;
   alpha[locale] = alpha['en-US'];
   alphanumeric[locale] = alphanumeric['en-US'];
   decimal[locale] = decimal['en-US'];
@@ -114,8 +114,8 @@ for (let locale, i = 0; i < englishLocales.length; i++) {
 export const arabicLocales = ['AE', 'BH', 'DZ', 'EG', 'IQ', 'JO', 'KW', 'LB', 'LY',
   'MA', 'QM', 'QA', 'SA', 'SD', 'SY', 'TN', 'YE'];
 
-for (let locale, i = 0; i < arabicLocales.length; i++) {
-  locale = `ar-${arabicLocales[i]}`;
+for (let i = 0; i < arabicLocales.length; i++) {
+  const locale = `ar-${arabicLocales[i]}`;
   alpha[locale] = alpha.ar;
   alphanumeric[locale] = alphanumeric.ar;
   decimal[locale] = decimal.ar;
@@ -123,16 +123,16 @@ for (let locale, i = 0; i < arabicLocales.length; i++) {
 
 export const farsiLocales = ['IR', 'AF'];
 
-for (let locale, i = 0; i < farsiLocales.length; i++) {
-  locale = `fa-${farsiLocales[i]}`;
+for (let i = 0; i < farsiLocales.length; i++) {
+  const locale = `fa-${farsiLocales[i]}`;
   alphanumeric[locale] = alphanumeric.fa;
   decimal[locale] = decimal.ar;
 }
 
 export const bengaliLocales = ['BD', 'IN'];
 
-for (let locale, i = 0; i < bengaliLocales.length; i++) {
-  locale = `bn-${bengaliLocales[i]}`;
+for (let i = 0; i < bengaliLocales.length; i++) {
+  const locale = `bn-${bengaliLocales[i]}`;
   alpha[locale] = alpha.bn;
   alphanumeric[locale] = alphanumeric.bn;
   decimal[locale] = decimal['en-US'];
