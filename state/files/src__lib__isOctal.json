@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isOctal.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "18dc7e94b95aae3708470e714fc3972888fb4a61",
+  "reported": true
+}
