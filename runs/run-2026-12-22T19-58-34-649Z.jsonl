@@ -1,0 +1,6 @@
+{"ts":"2026-12-22T19:58:34.871Z","runId":"run-2026-12-22T19-58-34-649Z","step":"preflight.tirion","bin":"C:\\Users\\x\\AppData\\Local\\Programs\\tirion\\tirion.exe","source":"PATH"}
+{"ts":"2026-12-22T19:58:34.873Z","runId":"run-2026-12-22T19-58-34-649Z","step":"planner.done","files":114,"first":"src/lib/alpha.js","last":"src/index.js"}
+{"ts":"2026-12-22T19:58:35.024Z","runId":"run-2026-12-22T19-58-34-649Z","step":"workflow.start","log":"D:\\Code3\\Hackathon\\Nightshift\\runs\\run-2026-12-22T19-58-34-649Z.jsonl","deadline":"1797993398265"}
+{"ts":"2026-12-22T19:58:35.268Z","runId":"run-2026-12-22T19-58-34-649Z","step":"workflow.event","kind":"workflow.step.started","node":"f009_toString_convert1"}
+{"ts":"2026-12-22T19:58:35.290Z","runId":"run-2026-12-22T19-58-34-649Z","step":"workflow.event","kind":"workflow.step.failed","node":"f009_toString_convert1"}
+{"ts":"2026-12-22T19:58:35.382Z","runId":"run-2026-12-22T19-58-34-649Z","step":"workflow.end","status":"failed"}

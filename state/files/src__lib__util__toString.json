@@ -1,0 +1,11 @@
+{
+  "file": "src/lib/util/toString.js",
+  "status": "new",
+  "attempt": 0,
+  "checkedAttempt": 0,
+  "converted": false,
+  "passed": false,
+  "sonarBaseline": {},
+  "stage": "none",
+  "reported": false
+}
