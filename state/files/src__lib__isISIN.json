@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isISIN.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "309c0a9cf4dc030b0cc6d573acd41abe80f9f00e",
+  "reported": true
+}
