@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isJSON.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "99cbc5c1456e90eeef6297d5fd777adf3c758b7f",
+  "reported": true
+}
