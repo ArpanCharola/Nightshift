@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isBtcAddress.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "6090e840ac6b93e2192666f7ff69d7fa2e645ece",
+  "reported": true
+}
