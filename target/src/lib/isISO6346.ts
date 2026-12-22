@@ -6,10 +6,10 @@ import assertString from './util/assertString';
 const isISO6346Str = /^[A-Z]{3}(U[0-9]{7})|([J,Z][0-9]{6,7})$/;
 const isDigit = /^[0-9]$/;
 
-export function isISO6346(str) {
-  assertString(str);
+export function isISO6346(input: string): boolean {
+  assertString(input);
 
-  str = str.toUpperCase();
+  const str = input.toUpperCase();
 
   if (!isISO6346Str.test(str)) return false;
 
@@ -17,14 +17,14 @@ export function isISO6346(str) {
     let sum = 0;
     for (let i = 0; i < str.length - 1; i++) {
       if (!isDigit.test(str[i])) {
-        let convertedCode;
+        let convertedCode: number;
         const letterCode = str.charCodeAt(i) - 55;
         if (letterCode < 11) convertedCode = letterCode;
         else if (letterCode >= 11 && letterCode <= 20) convertedCode = 12 + (letterCode % 11);
         else if (letterCode >= 21 && letterCode <= 30) convertedCode = 23 + (letterCode % 21);
         else convertedCode = 34 + (letterCode % 31);
         sum += convertedCode * (2 ** i);
-      } else sum += str[i] * (2 ** i);
+      } else sum += Number(str[i]) * (2 ** i);
     }
 
     let checkSumDigit = sum % 11;
