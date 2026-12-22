@@ -44,12 +44,18 @@ const IPv6AddressRegExp = new RegExp('^(' +
   `(?::((?::${IPv6SegmentFormat}){0,5}:${IPv4AddressFormat}|(?::${IPv6SegmentFormat}){1,7}|:))` +
   ')(%[0-9a-zA-Z.]{1,})?$');
 
-export default function isIP(ipAddress, options = {}) {
+type IPVersion = string | number;
+
+type IsIPOptions = {
+  version?: IPVersion;
+};
+
+export default function isIP(ipAddress: string, options: IsIPOptions | IPVersion = {}): boolean {
   assertString(ipAddress);
 
   // accessing 'arguments' for backwards compatibility: isIP(ipAddress [, version])
   // eslint-disable-next-line prefer-rest-params
-  const version = (typeof options === 'object' ? options.version : arguments[1]) || '';
+  const version: IPVersion = (typeof options === 'object' ? options.version : arguments[1]) || '';
 
   if (!version) {
     return isIP(ipAddress, { version: 4 }) || isIP(ipAddress, { version: 6 });
