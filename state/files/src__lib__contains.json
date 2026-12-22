@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/contains.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "38a8c2970a0492d8c4d09b99ccc41266f3cf067d",
+  "reported": true
+}
