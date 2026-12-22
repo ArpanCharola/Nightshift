@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/util/includesString.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "6a2f72ededa7082c954a9e7d955279143715e880",
+  "reported": true
+}

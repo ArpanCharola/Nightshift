@@ -121,3 +121,33 @@
 {"ts":"2026-12-22T19:50:43.067Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f004_includesArray_land"}
 {"ts":"2026-12-22T19:50:43.075Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f004_includesArray_report"}
 {"ts":"2026-12-22T19:50:43.082Z","runId":"run-2026-12-22T19-46-31-481Z","step":"file.result","file":"src/lib/util/includesArray.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T19:50:43.548Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.commit","sha":"cfb9c0b3504aa20a10946e170733a3fcf4d0185b","message":"Save includesArray crew progress"}
+{"ts":"2026-12-22T19:50:46.787Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T19:50:46.793Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f004_includesArray_report"}
+{"ts":"2026-12-22T19:50:46.801Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f005_includesString_convert1"}
+{"ts":"2026-12-22T19:50:47.140Z","runId":"run-2026-12-22T19-46-31-481Z","step":"sonar.baseline","path":"target/src/lib/util/includesString.js","counts":{}}
+{"ts":"2026-12-22T19:51:04.890Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.done","file":"src/lib/util/includesString.js","code":1,"ms":17592,"timedOut":false,"limited":false,"transient":true,"tail":" failed: provider response interrupted before completion; tool was not executed\ntirion: failed after 15s, 4 tool calls, 3 failed, 1 file, claude-sonnet-5-5, 86,149 input and 112 output tokens, $0.05, session sess_eff8b19697c67c9a\nerror: provider stream failed: Claude Code stopped before it answered · try again; try again\n  next: retry it in the session with `tirion --resume sess_eff8b19697c67c9a`\n"}
+{"ts":"2026-12-22T19:51:04.890Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.transient-wait","file":"src/lib/util/includesString.js","n":1,"seconds":30}
+{"ts":"2026-12-22T19:51:45.500Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.done","file":"src/lib/util/includesString.js","code":0,"ms":10599,"timedOut":false,"limited":false,"transient":false,"tail":"\n\nI assumed callers only pass strings. If any test passes an array, the `string` types would be too narrow.\n\ntirion: session sess_c549476a626fa2e2\ntool: read_slice, target/src/lib/util/includesString.js\ntool: apply_patch, target/src/lib/util/includesString.ts\ntirion: completed in 8s, 2 tool calls, 2 files, claude-sonnet-5-5, 50,218 input and 386 output tokens, $0.01, session sess_c549476a626fa2e2\n"}
+{"ts":"2026-12-22T19:51:45.559Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.handoff","file":"src/lib/util/includesString.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T19:51:45.565Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f005_includesString_convert1"}
+{"ts":"2026-12-22T19:51:45.573Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f005_includesString_check1"}
+{"ts":"2026-12-22T19:51:57.685Z","runId":"run-2026-12-22T19-46-31-481Z","step":"check","file":"src/lib/util/includesString.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T19:51:57.687Z","runId":"run-2026-12-22T19-46-31-481Z","step":"checker.handoff","file":"src/lib/util/includesString.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T19:51:57.693Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f005_includesString_check1"}
+{"ts":"2026-12-22T19:51:57.700Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f005_includesString_convert2"}
+{"ts":"2026-12-22T19:51:57.711Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f005_includesString_convert2"}
+{"ts":"2026-12-22T19:51:57.719Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f005_includesString_check2"}
+{"ts":"2026-12-22T19:51:57.730Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f005_includesString_check2"}
+{"ts":"2026-12-22T19:51:57.737Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f005_includesString_convert3"}
+{"ts":"2026-12-22T19:51:57.749Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f005_includesString_convert3"}
+{"ts":"2026-12-22T19:51:57.755Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f005_includesString_check3"}
+{"ts":"2026-12-22T19:51:57.770Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f005_includesString_check3"}
+{"ts":"2026-12-22T19:51:57.778Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f005_includesString_land"}
+{"ts":"2026-12-22T19:51:58.166Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.commit","sha":"6a2f72ededa7082c954a9e7d955279143715e880","message":"Convert includesString to TypeScript"}
+{"ts":"2026-12-22T19:52:01.019Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T19:52:42.673Z","runId":"run-2026-12-22T19-46-31-481Z","step":"sonar.result","sha":"6a2f72ededa7082c954a9e7d955279143715e880","path":"target/src/lib/util/includesString.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T19:52:42.678Z","runId":"run-2026-12-22T19-46-31-481Z","step":"lander.handoff","file":"src/lib/util/includesString.js","status":"accepted","sha":"6a2f72ededa7082c954a9e7d955279143715e880"}
+{"ts":"2026-12-22T19:52:42.695Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f005_includesString_land"}
+{"ts":"2026-12-22T19:52:42.709Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f005_includesString_report"}
+{"ts":"2026-12-22T19:52:42.717Z","runId":"run-2026-12-22T19-46-31-481Z","step":"file.result","file":"src/lib/util/includesString.js","status":"accepted","attempts":1}
