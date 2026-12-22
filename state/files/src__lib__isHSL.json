@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isHSL.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "04239b26c5757a5b716f8db9359cc50bcb928e23",
+  "reported": true
+}

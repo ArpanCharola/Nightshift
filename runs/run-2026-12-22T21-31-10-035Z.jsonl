@@ -716,3 +716,31 @@
 {"ts":"2026-12-22T21:58:10.652Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f034_isFullWidth_land"}
 {"ts":"2026-12-22T21:58:10.677Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f034_isFullWidth_report"}
 {"ts":"2026-12-22T21:58:10.692Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isFullWidth.js","status":"accepted","attempts":3}
+{"ts":"2026-12-22T21:58:11.460Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"821e6f6bd9b721b867de67d390664b75fb03e965","message":"Save isFullWidth crew progress"}
+{"ts":"2026-12-22T21:58:16.390Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T21:58:16.397Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f034_isFullWidth_report"}
+{"ts":"2026-12-22T21:58:16.416Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f035_isHSL_convert1"}
+{"ts":"2026-12-22T21:58:16.878Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isHSL.js","counts":{}}
+{"ts":"2026-12-22T21:58:42.635Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isHSL.js","code":0,"ms":25580,"timedOut":false,"limited":false,"transient":false,"tail":"move-Item src/lib/isHSL.js; cmd /c \"npx tsc --noEmit -p . 2>&1 | findstr isHSL\"; cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js 2>&1 | findstr /i /c:passing /c:failing\"\ntool: glob, target/src/lib/isHSL.*\ntirion: completed in 23s, 4 tool calls, 2 files, claude-sonnet-5-5, 74,807 input and 733 output tokens, $0.05, session sess_ce7154210531ac5a\n"}
+{"ts":"2026-12-22T21:58:42.687Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isHSL.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T21:58:42.693Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f035_isHSL_convert1"}
+{"ts":"2026-12-22T21:58:42.705Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f035_isHSL_check1"}
+{"ts":"2026-12-22T21:58:56.185Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isHSL.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T21:58:56.187Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isHSL.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T21:58:56.192Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f035_isHSL_check1"}
+{"ts":"2026-12-22T21:58:56.204Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f035_isHSL_convert2"}
+{"ts":"2026-12-22T21:58:56.219Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f035_isHSL_convert2"}
+{"ts":"2026-12-22T21:58:56.230Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f035_isHSL_check2"}
+{"ts":"2026-12-22T21:58:56.246Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f035_isHSL_check2"}
+{"ts":"2026-12-22T21:58:56.258Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f035_isHSL_convert3"}
+{"ts":"2026-12-22T21:58:56.276Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f035_isHSL_convert3"}
+{"ts":"2026-12-22T21:58:56.289Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f035_isHSL_check3"}
+{"ts":"2026-12-22T21:58:56.306Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f035_isHSL_check3"}
+{"ts":"2026-12-22T21:58:56.317Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f035_isHSL_land"}
+{"ts":"2026-12-22T21:58:56.691Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"04239b26c5757a5b716f8db9359cc50bcb928e23","message":"Convert isHSL to TypeScript"}
+{"ts":"2026-12-22T21:58:59.481Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T21:59:41.924Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"04239b26c5757a5b716f8db9359cc50bcb928e23","path":"target/src/lib/isHSL.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T21:59:41.929Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isHSL.js","status":"accepted","sha":"04239b26c5757a5b716f8db9359cc50bcb928e23"}
+{"ts":"2026-12-22T21:59:41.942Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f035_isHSL_land"}
+{"ts":"2026-12-22T21:59:41.957Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f035_isHSL_report"}
+{"ts":"2026-12-22T21:59:41.971Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isHSL.js","status":"accepted","attempts":1}
