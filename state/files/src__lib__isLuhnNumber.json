@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isLuhnNumber.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "f620e879981ac497f7861e6cebb7dcdee50b13ba",
+  "reported": true
+}
