@@ -6,7 +6,7 @@ import assertString from './util/assertString';
  * https://docs.microsoft.com/en-us/microsoft-365/compliance/eu-passport-number -- EU Passport Number
  * https://countrycode.org/ -- Country Codes
  */
-const passportRegexByCountryCode = {
+const passportRegexByCountryCode: Record<string, RegExp> = {
   AM: /^[A-Z]{2}\d{7}$/, // ARMENIA
   AR: /^[A-Z]{3}\d{6}$/, // ARGENTINA
   AT: /^[A-Z]\d{7}$/, // AUSTRIA
@@ -69,17 +69,13 @@ const passportRegexByCountryCode = {
   ZA: /^[TAMD]\d{8}$/, // SOUTH AFRICA
 };
 
-export const locales = Object.keys(passportRegexByCountryCode);
+export const locales: string[] = Object.keys(passportRegexByCountryCode);
 
 /**
  * Check if str is a valid passport number
  * relative to provided ISO Country Code.
- *
- * @param {string} str
- * @param {string} countryCode
- * @return {boolean}
  */
-export default function isPassportNumber(str, countryCode) {
+export default function isPassportNumber(str: string, countryCode: string): boolean {
   assertString(str);
   /** Remove All Whitespaces, Convert to UPPERCASE */
   const normalizedStr = str.replace(/\s/g, '').toUpperCase();
