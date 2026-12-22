@@ -1,6 +1,6 @@
 import assertString from './util/assertString';
 
-export default function escape(str) {
+export default function escape(str: string): string {
   assertString(str);
   return (str.replace(/&/g, '&amp;')
     .replace(/"/g, '&quot;')
