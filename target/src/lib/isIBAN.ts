@@ -6,7 +6,7 @@ import includes from './util/includesArray';
  * corresponding IBAN regular expression
  * Reference: https://en.wikipedia.org/wiki/International_Bank_Account_Number
  */
-const ibanRegexThroughCountryCode = {
+const ibanRegexThroughCountryCode: Record<string, RegExp> = {
   AD: /^(AD[0-9]{2})\d{8}[A-Z0-9]{12}$/,
   AE: /^(AE[0-9]{2})\d{3}\d{16}$/,
   AL: /^(AL[0-9]{2})\d{8}[A-Z0-9]{16}$/,
@@ -89,15 +89,16 @@ const ibanRegexThroughCountryCode = {
   XK: /^(XK[0-9]{2})\d{16}$/,
 };
 
+type IsIBANOptions = {
+  whitelist?: string[];
+  blacklist?: string[];
+};
+
 /**
  * Check if the country codes passed are valid using the
  * ibanRegexThroughCountryCode as a reference
- *
- * @param {array} countryCodeArray
- * @return {boolean}
  */
-
-function hasOnlyValidCountryCodes(countryCodeArray) {
+function hasOnlyValidCountryCodes(countryCodeArray: string[]): boolean {
   const countryCodeArrayFilteredWithObjectIbanCode = countryCodeArray
     .filter(countryCode => !(countryCode in ibanRegexThroughCountryCode));
 
@@ -111,12 +112,8 @@ function hasOnlyValidCountryCodes(countryCodeArray) {
  * check digits, two digits and
  * Basic Bank Account Number (BBAN), up to 30 alphanumeric characters.
  * NOTE: Permitted IBAN characters are: digits [0-9] and the 26 latin alphabetic [A-Z]
- *
- * @param {string} str - string under validation
- * @param {object} options - object to pass the countries to be either whitelisted or blacklisted
- * @return {boolean}
  */
-function hasValidIbanFormat(str, options) {
+function hasValidIbanFormat(str: string, options: IsIBANOptions): boolean {
   // Strip white spaces and hyphens
   const strippedStr = str.replace(/[\s\-]+/gi, '').toUpperCase();
   const isoCountryCode = strippedStr.slice(0, 2).toUpperCase();
@@ -148,33 +145,31 @@ function hasValidIbanFormat(str, options) {
 }
 
 /**
-   * Check whether string has valid IBAN Checksum
-   * by performing basic mod-97 operation and
-   * the remainder should equal 1
-   * -- Start by rearranging the IBAN by moving the four initial characters to the end of the string
-   * -- Replace each letter in the string with two digits, A -> 10, B = 11, Z = 35
-   * -- Interpret the string as a decimal integer and
-   * -- compute the remainder on division by 97 (mod 97)
-   * Reference: https://en.wikipedia.org/wiki/International_Bank_Account_Number
-   *
-   * @param {string} str
-   * @return {boolean}
-   */
-function hasValidIbanChecksum(str) {
+ * Check whether string has valid IBAN Checksum
+ * by performing basic mod-97 operation and
+ * the remainder should equal 1
+ * -- Start by rearranging the IBAN by moving the four initial characters to the end of the string
+ * -- Replace each letter in the string with two digits, A -> 10, B = 11, Z = 35
+ * -- Interpret the string as a decimal integer and
+ * -- compute the remainder on division by 97 (mod 97)
+ * Reference: https://en.wikipedia.org/wiki/International_Bank_Account_Number
+ */
+function hasValidIbanChecksum(str: string): boolean {
   const strippedStr = str.replace(/[^A-Z0-9]+/gi, '').toUpperCase(); // Keep only digits and A-Z latin alphabetic
   const rearranged = strippedStr.slice(4) + strippedStr.slice(0, 4);
-  const alphaCapsReplacedWithDigits = rearranged.replace(/[A-Z]/g, char => char.charCodeAt(0) - 55);
+  const alphaCapsReplacedWithDigits = rearranged.replace(/[A-Z]/g, char => String(char.charCodeAt(0) - 55));
 
-  const remainder = alphaCapsReplacedWithDigits.match(/\d{1,7}/g)
-    .reduce((acc, value) => Number(String(acc) + value) % 97, 0);
+  const chunks: string[] = alphaCapsReplacedWithDigits.match(/\d{1,7}/g) ?? [];
+  const remainder = chunks
+    .reduce((acc: number, value: string) => Number(String(acc) + value) % 97, 0);
 
   return remainder === 1;
 }
 
-export default function isIBAN(str, options = {}) {
+export default function isIBAN(str: string, options: IsIBANOptions = {}): boolean {
   assertString(str);
 
   return hasValidIbanFormat(str, options) && hasValidIbanChecksum(str);
 }
 
-export const locales = Object.keys(ibanRegexThroughCountryCode);
+export const locales: string[] = Object.keys(ibanRegexThroughCountryCode);
