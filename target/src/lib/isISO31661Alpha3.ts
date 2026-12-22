@@ -1,7 +1,11 @@
 import assertString from './util/assertString';
 
+export interface IsISO31661Alpha3Options {
+  userAssignedCodes?: string[];
+}
+
 // from https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3
-const validISO31661Alpha3CountriesCodes = new Set([
+const validISO31661Alpha3CountriesCodes: Set<string> = new Set([
   'AFG', 'ALA', 'ALB', 'DZA', 'ASM', 'AND', 'AGO', 'AIA', 'ATA', 'ATG', 'ARG', 'ARM', 'ABW', 'AUS', 'AUT', 'AZE',
   'BHS', 'BHR', 'BGD', 'BRB', 'BLR', 'BEL', 'BLZ', 'BEN', 'BMU', 'BTN', 'BOL', 'BES', 'BIH', 'BWA', 'BVT', 'BRA',
   'IOT', 'BRN', 'BGR', 'BFA', 'BDI', 'KHM', 'CMR', 'CAN', 'CPV', 'CYM', 'CAF', 'TCD', 'CHL', 'CHN', 'CXR', 'CCK',
@@ -22,12 +26,12 @@ const validISO31661Alpha3CountriesCodes = new Set([
 
 const alpha3CountryCode = /^[a-zA-Z]{3}$/;
 
-export default function isISO31661Alpha3(str, options = {}) {
+export default function isISO31661Alpha3(str: string, options: IsISO31661Alpha3Options = {}): boolean {
   assertString(str);
 
   const { userAssignedCodes } = options;
   const validUserAssignedCodes = (userAssignedCodes || [])
-    .reduce((accumulator, userAssignedCode) => {
+    .reduce<string[]>((accumulator, userAssignedCode) => {
       if (alpha3CountryCode.test(userAssignedCode)) {
         accumulator.push(userAssignedCode.toUpperCase());
       }
