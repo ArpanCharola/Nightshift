@@ -416,3 +416,21 @@
 {"ts":"2026-12-22T21:32:38.447Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f022_isBoolean_land"}
 {"ts":"2026-12-22T21:32:38.462Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f022_isBoolean_land"}
 {"ts":"2026-12-22T21:32:38.472Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f022_isBoolean_report"}
+{"ts":"2026-12-22T21:32:39.001Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"ccd80d504d981b57ee17275ec41243f63e28db55","message":"Save isBoolean crew progress"}
+{"ts":"2026-12-22T21:32:43.449Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T21:32:43.457Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f022_isBoolean_report"}
+{"ts":"2026-12-22T21:32:43.476Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f023_isBtcAddress_convert1"}
+{"ts":"2026-12-22T21:32:43.492Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f023_isBtcAddress_convert1"}
+{"ts":"2026-12-22T21:32:43.506Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f023_isBtcAddress_check1"}
+{"ts":"2026-12-22T21:32:43.520Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f023_isBtcAddress_check1"}
+{"ts":"2026-12-22T21:32:43.551Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f023_isBtcAddress_convert2"}
+{"ts":"2026-12-22T21:32:43.572Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f023_isBtcAddress_convert2"}
+{"ts":"2026-12-22T21:32:43.619Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f023_isBtcAddress_check2"}
+{"ts":"2026-12-22T21:32:43.655Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f023_isBtcAddress_check2"}
+{"ts":"2026-12-22T21:32:43.687Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f023_isBtcAddress_convert3"}
+{"ts":"2026-12-22T21:32:43.713Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f023_isBtcAddress_convert3"}
+{"ts":"2026-12-22T21:32:43.728Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f023_isBtcAddress_check3"}
+{"ts":"2026-12-22T21:32:43.747Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f023_isBtcAddress_check3"}
+{"ts":"2026-12-22T21:32:43.770Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f023_isBtcAddress_land"}
+{"ts":"2026-12-22T21:32:43.796Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f023_isBtcAddress_land"}
+{"ts":"2026-12-22T21:32:43.812Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f023_isBtcAddress_report"}
