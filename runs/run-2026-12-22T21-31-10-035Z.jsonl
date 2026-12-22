@@ -434,3 +434,21 @@
 {"ts":"2026-12-22T21:32:43.770Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f023_isBtcAddress_land"}
 {"ts":"2026-12-22T21:32:43.796Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f023_isBtcAddress_land"}
 {"ts":"2026-12-22T21:32:43.812Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f023_isBtcAddress_report"}
+{"ts":"2026-12-22T21:32:44.431Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"32f4364659f014c40ed1b1b75fe0f52350f28f2f","message":"Save isBtcAddress crew progress"}
+{"ts":"2026-12-22T21:32:47.878Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T21:32:47.884Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f023_isBtcAddress_report"}
+{"ts":"2026-12-22T21:32:47.897Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f024_isByteLength_convert1"}
+{"ts":"2026-12-22T21:32:47.916Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f024_isByteLength_convert1"}
+{"ts":"2026-12-22T21:32:47.928Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f024_isByteLength_check1"}
+{"ts":"2026-12-22T21:32:47.945Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f024_isByteLength_check1"}
+{"ts":"2026-12-22T21:32:47.957Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f024_isByteLength_convert2"}
+{"ts":"2026-12-22T21:32:47.978Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f024_isByteLength_convert2"}
+{"ts":"2026-12-22T21:32:48.030Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f024_isByteLength_check2"}
+{"ts":"2026-12-22T21:32:48.062Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f024_isByteLength_check2"}
+{"ts":"2026-12-22T21:32:48.078Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f024_isByteLength_convert3"}
+{"ts":"2026-12-22T21:32:48.099Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f024_isByteLength_convert3"}
+{"ts":"2026-12-22T21:32:48.114Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f024_isByteLength_check3"}
+{"ts":"2026-12-22T21:32:48.129Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f024_isByteLength_check3"}
+{"ts":"2026-12-22T21:32:48.140Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f024_isByteLength_land"}
+{"ts":"2026-12-22T21:32:48.156Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f024_isByteLength_land"}
+{"ts":"2026-12-22T21:32:48.168Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f024_isByteLength_report"}
