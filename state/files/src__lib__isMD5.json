@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isMD5.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "22209a9f38d6b9cd375e5ea08caa879591a8ee3e",
+  "reported": true
+}
