@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/blacklist.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "e77a1e8a7061bb54b905e1ce92509280d2e58e2e",
+  "reported": true
+}

@@ -209,3 +209,31 @@
 {"ts":"2026-12-22T20:02:02.741Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f010_typeOf_land"}
 {"ts":"2026-12-22T20:02:02.756Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f010_typeOf_report"}
 {"ts":"2026-12-22T20:02:02.769Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/util/typeOf.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T20:02:03.122Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"4e50ef333d69af545825cd16828a2497cc466c82","message":"Save typeOf crew progress"}
+{"ts":"2026-12-22T20:02:06.629Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:02:06.641Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f010_typeOf_report"}
+{"ts":"2026-12-22T20:02:06.659Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_convert1"}
+{"ts":"2026-12-22T20:02:07.500Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.baseline","path":"target/src/lib/blacklist.js","counts":{}}
+{"ts":"2026-12-22T20:02:21.575Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/blacklist.js","code":0,"ms":13904,"timedOut":false,"limited":false,"transient":false,"tail":"4cc48febd544\ntool: read_slice, target/src/lib/blacklist.js\ntool: write_file, failed: provider response interrupted before completion; tool was not executed\ntool: write_file, target/src/lib/blacklist.ts\ntool: apply_patch, target/src/lib/blacklist.js\ntirion: completed in 12s, 4 tool calls, 1 failed, 3 files, claude-sonnet-5-5, 68,919 input and 549 output tokens, $0.05, session sess_1fcf4cc48febd544\n"}
+{"ts":"2026-12-22T20:02:21.625Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.handoff","file":"src/lib/blacklist.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T20:02:21.630Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_convert1"}
+{"ts":"2026-12-22T20:02:21.637Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_check1"}
+{"ts":"2026-12-22T20:02:33.128Z","runId":"run-2026-12-22T20-00-08-312Z","step":"check","file":"src/lib/blacklist.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T20:02:33.129Z","runId":"run-2026-12-22T20-00-08-312Z","step":"checker.handoff","file":"src/lib/blacklist.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T20:02:33.134Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_check1"}
+{"ts":"2026-12-22T20:02:33.142Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_convert2"}
+{"ts":"2026-12-22T20:02:33.154Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_convert2"}
+{"ts":"2026-12-22T20:02:33.163Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_check2"}
+{"ts":"2026-12-22T20:02:33.175Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_check2"}
+{"ts":"2026-12-22T20:02:33.183Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_convert3"}
+{"ts":"2026-12-22T20:02:33.197Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_convert3"}
+{"ts":"2026-12-22T20:02:33.203Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_check3"}
+{"ts":"2026-12-22T20:02:33.242Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_check3"}
+{"ts":"2026-12-22T20:02:33.251Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_land"}
+{"ts":"2026-12-22T20:02:33.624Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"e77a1e8a7061bb54b905e1ce92509280d2e58e2e","message":"Convert blacklist to TypeScript"}
+{"ts":"2026-12-22T20:02:36.362Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:03:17.878Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.result","sha":"e77a1e8a7061bb54b905e1ce92509280d2e58e2e","path":"target/src/lib/blacklist.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T20:03:17.883Z","runId":"run-2026-12-22T20-00-08-312Z","step":"lander.handoff","file":"src/lib/blacklist.js","status":"accepted","sha":"e77a1e8a7061bb54b905e1ce92509280d2e58e2e"}
+{"ts":"2026-12-22T20:03:17.893Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_land"}
+{"ts":"2026-12-22T20:03:17.906Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_report"}
+{"ts":"2026-12-22T20:03:17.919Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/blacklist.js","status":"accepted","attempts":1}
