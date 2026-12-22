@@ -1,6 +1,6 @@
 import assertString from './util/assertString';
 
-const lengths = {
+const lengths: Record<string, number | undefined> = {
   md5: 32,
   md4: 32,
   sha1: 40,
@@ -16,7 +16,7 @@ const lengths = {
   crc32b: 8,
 };
 
-export default function isHash(str, algorithm) {
+export default function isHash(str: string, algorithm: string): boolean {
   assertString(str);
   const hash = new RegExp(`^[a-fA-F0-9]{${lengths[algorithm]}}$`);
   return hash.test(str);
