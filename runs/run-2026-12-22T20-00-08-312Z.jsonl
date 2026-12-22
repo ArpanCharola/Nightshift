@@ -295,3 +295,31 @@
 {"ts":"2026-12-22T20:07:43.279Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f013_equals_land"}
 {"ts":"2026-12-22T20:07:43.304Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f013_equals_report"}
 {"ts":"2026-12-22T20:07:43.316Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/equals.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T20:07:43.694Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"1cda26d022b38f1cd479f92eeeb7caee124d963a","message":"Save equals crew progress"}
+{"ts":"2026-12-22T20:07:47.250Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:07:47.265Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f013_equals_report"}
+{"ts":"2026-12-22T20:07:47.275Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f014_escape_convert1"}
+{"ts":"2026-12-22T20:07:48.322Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.baseline","path":"target/src/lib/escape.js","counts":{}}
+{"ts":"2026-12-22T20:07:59.511Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/escape.js","code":0,"ms":11022,"timedOut":false,"limited":false,"transient":false,"tail":"re comments, no `as unknown as` and no non-null assertions. I didn't touch any other file.\n\ntirion: session sess_363156089d9f9cb0\ntool: read_slice, target/src/lib/escape.js\ntool: write_file, target/src/lib/escape.ts\ntool: apply_patch, target/src/lib/escape.js\ntirion: completed in 9s, 3 tool calls, 3 files, claude-sonnet-5-5, 51,267 input and 526 output tokens, $0.04, session sess_363156089d9f9cb0\n"}
+{"ts":"2026-12-22T20:07:59.559Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.handoff","file":"src/lib/escape.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T20:07:59.565Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f014_escape_convert1"}
+{"ts":"2026-12-22T20:07:59.571Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f014_escape_check1"}
+{"ts":"2026-12-22T20:08:11.076Z","runId":"run-2026-12-22T20-00-08-312Z","step":"check","file":"src/lib/escape.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T20:08:11.077Z","runId":"run-2026-12-22T20-00-08-312Z","step":"checker.handoff","file":"src/lib/escape.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T20:08:11.082Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f014_escape_check1"}
+{"ts":"2026-12-22T20:08:11.092Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f014_escape_convert2"}
+{"ts":"2026-12-22T20:08:11.106Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f014_escape_convert2"}
+{"ts":"2026-12-22T20:08:11.115Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f014_escape_check2"}
+{"ts":"2026-12-22T20:08:11.128Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f014_escape_check2"}
+{"ts":"2026-12-22T20:08:11.136Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f014_escape_convert3"}
+{"ts":"2026-12-22T20:08:11.149Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f014_escape_convert3"}
+{"ts":"2026-12-22T20:08:11.160Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f014_escape_check3"}
+{"ts":"2026-12-22T20:08:11.172Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f014_escape_check3"}
+{"ts":"2026-12-22T20:08:11.181Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f014_escape_land"}
+{"ts":"2026-12-22T20:08:11.641Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"77438ee167df06f3d6235065c47ae281f8996691","message":"Convert escape to TypeScript"}
+{"ts":"2026-12-22T20:08:14.283Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:08:56.484Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.result","sha":"77438ee167df06f3d6235065c47ae281f8996691","path":"target/src/lib/escape.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T20:08:56.489Z","runId":"run-2026-12-22T20-00-08-312Z","step":"lander.handoff","file":"src/lib/escape.js","status":"accepted","sha":"77438ee167df06f3d6235065c47ae281f8996691"}
+{"ts":"2026-12-22T20:08:56.504Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f014_escape_land"}
+{"ts":"2026-12-22T20:08:56.526Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f014_escape_report"}
+{"ts":"2026-12-22T20:08:56.538Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/escape.js","status":"accepted","attempts":1}

@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/escape.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "77438ee167df06f3d6235065c47ae281f8996691",
+  "reported": true
+}
