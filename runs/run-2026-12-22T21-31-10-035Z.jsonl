@@ -272,3 +272,21 @@
 {"ts":"2026-12-22T21:32:04.672Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f014_escape_land"}
 {"ts":"2026-12-22T21:32:04.685Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f014_escape_land"}
 {"ts":"2026-12-22T21:32:04.695Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f014_escape_report"}
+{"ts":"2026-12-22T21:32:05.124Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"e7e0f9fad7b523e7c51adcc25c646ab2e888ac55","message":"Save escape crew progress"}
+{"ts":"2026-12-22T21:32:08.149Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T21:32:08.161Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f014_escape_report"}
+{"ts":"2026-12-22T21:32:08.177Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f015_isAbaRouting_convert1"}
+{"ts":"2026-12-22T21:32:08.192Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f015_isAbaRouting_convert1"}
+{"ts":"2026-12-22T21:32:08.201Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f015_isAbaRouting_check1"}
+{"ts":"2026-12-22T21:32:08.212Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f015_isAbaRouting_check1"}
+{"ts":"2026-12-22T21:32:08.221Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f015_isAbaRouting_convert2"}
+{"ts":"2026-12-22T21:32:08.233Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f015_isAbaRouting_convert2"}
+{"ts":"2026-12-22T21:32:08.243Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f015_isAbaRouting_check2"}
+{"ts":"2026-12-22T21:32:08.254Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f015_isAbaRouting_check2"}
+{"ts":"2026-12-22T21:32:08.263Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f015_isAbaRouting_convert3"}
+{"ts":"2026-12-22T21:32:08.276Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f015_isAbaRouting_convert3"}
+{"ts":"2026-12-22T21:32:08.284Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f015_isAbaRouting_check3"}
+{"ts":"2026-12-22T21:32:08.298Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f015_isAbaRouting_check3"}
+{"ts":"2026-12-22T21:32:08.308Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f015_isAbaRouting_land"}
+{"ts":"2026-12-22T21:32:08.321Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f015_isAbaRouting_land"}
+{"ts":"2026-12-22T21:32:08.332Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f015_isAbaRouting_report"}
