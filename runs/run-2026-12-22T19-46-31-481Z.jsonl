@@ -151,3 +151,31 @@
 {"ts":"2026-12-22T19:52:42.695Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f005_includesString_land"}
 {"ts":"2026-12-22T19:52:42.709Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f005_includesString_report"}
 {"ts":"2026-12-22T19:52:42.717Z","runId":"run-2026-12-22T19-46-31-481Z","step":"file.result","file":"src/lib/util/includesString.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T19:52:43.018Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.commit","sha":"a05949c6dec9bdb530235bccd6a0deb6d123147a","message":"Save includesString crew progress"}
+{"ts":"2026-12-22T19:52:46.349Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T19:52:46.355Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f005_includesString_report"}
+{"ts":"2026-12-22T19:52:46.365Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f006_merge_convert1"}
+{"ts":"2026-12-22T19:52:46.825Z","runId":"run-2026-12-22T19-46-31-481Z","step":"sonar.baseline","path":"target/src/lib/util/merge.js","counts":{}}
+{"ts":"2026-12-22T19:53:08.939Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.done","file":"src/lib/util/merge.js","code":0,"ms":21941,"timedOut":false,"limited":false,"transient":false,"tail":"rge.js\ntool: write_file, failed: provider response interrupted before completion; tool was not executed\ntool: write_file, failed: provider response interrupted before completion; tool was not executed\ntool: apply_patch, target/src/lib/util/merge.ts\ntirion: completed in 20s, 4 tool calls, 2 failed, 2 files, claude-sonnet-5-5, 87,059 input and 739 output tokens, $0.05, session sess_80bf3589ef736728\n"}
+{"ts":"2026-12-22T19:53:08.988Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.handoff","file":"src/lib/util/merge.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T19:53:08.994Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f006_merge_convert1"}
+{"ts":"2026-12-22T19:53:09.000Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f006_merge_check1"}
+{"ts":"2026-12-22T19:53:20.896Z","runId":"run-2026-12-22T19-46-31-481Z","step":"check","file":"src/lib/util/merge.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T19:53:20.898Z","runId":"run-2026-12-22T19-46-31-481Z","step":"checker.handoff","file":"src/lib/util/merge.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T19:53:20.902Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f006_merge_check1"}
+{"ts":"2026-12-22T19:53:20.909Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f006_merge_convert2"}
+{"ts":"2026-12-22T19:53:20.920Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f006_merge_convert2"}
+{"ts":"2026-12-22T19:53:20.928Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f006_merge_check2"}
+{"ts":"2026-12-22T19:53:20.939Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f006_merge_check2"}
+{"ts":"2026-12-22T19:53:20.947Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f006_merge_convert3"}
+{"ts":"2026-12-22T19:53:20.958Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f006_merge_convert3"}
+{"ts":"2026-12-22T19:53:20.966Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f006_merge_check3"}
+{"ts":"2026-12-22T19:53:20.980Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f006_merge_check3"}
+{"ts":"2026-12-22T19:53:20.987Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f006_merge_land"}
+{"ts":"2026-12-22T19:53:21.368Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.commit","sha":"f08e739220f210f9ab62631060f6597ffecaacb4","message":"Convert merge to TypeScript"}
+{"ts":"2026-12-22T19:53:24.129Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T19:54:06.360Z","runId":"run-2026-12-22T19-46-31-481Z","step":"sonar.result","sha":"f08e739220f210f9ab62631060f6597ffecaacb4","path":"target/src/lib/util/merge.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T19:54:06.366Z","runId":"run-2026-12-22T19-46-31-481Z","step":"lander.handoff","file":"src/lib/util/merge.js","status":"accepted","sha":"f08e739220f210f9ab62631060f6597ffecaacb4"}
+{"ts":"2026-12-22T19:54:06.382Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f006_merge_land"}
+{"ts":"2026-12-22T19:54:06.398Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f006_merge_report"}
+{"ts":"2026-12-22T19:54:06.449Z","runId":"run-2026-12-22T19-46-31-481Z","step":"file.result","file":"src/lib/util/merge.js","status":"accepted","attempts":1}

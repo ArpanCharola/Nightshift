@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/util/merge.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "f08e739220f210f9ab62631060f6597ffecaacb4",
+  "reported": true
+}
