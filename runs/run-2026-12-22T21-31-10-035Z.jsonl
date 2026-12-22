@@ -916,3 +916,35 @@
 {"ts":"2026-12-22T22:12:28.737Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f041_isIMEI_land"}
 {"ts":"2026-12-22T22:12:28.756Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f041_isIMEI_report"}
 {"ts":"2026-12-22T22:12:28.770Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isIMEI.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T22:12:29.566Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"899282da6f67cafb9e98d8636c8f5eb17d192846","message":"Save isIMEI crew progress"}
+{"ts":"2026-12-22T22:12:34.315Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T22:12:34.322Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f041_isIMEI_report"}
+{"ts":"2026-12-22T22:12:34.340Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f042_isIP_convert1"}
+{"ts":"2026-12-22T22:12:35.090Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isIP.js","counts":{}}
+{"ts":"2026-12-22T22:13:21.668Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isIP.js","code":1,"ms":46405,"timedOut":false,"limited":false,"transient":true,"tail":"ailed: provider response interrupted before completion; tool was not executed\ntirion: failed after 44s, 5 tool calls, 3 failed, 2 files, claude-sonnet-5-5, 107,013 input and 137 output tokens, $0.09, session sess_1461c760295139cf\nerror: provider stream failed: Claude Code stopped before it answered · try again; try again\n  next: retry it in the session with `tirion --resume sess_1461c760295139cf`\n"}
+{"ts":"2026-12-22T22:13:21.668Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.transient-wait","file":"src/lib/isIP.js","n":1,"seconds":30}
+{"ts":"2026-12-22T22:14:34.167Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isIP.js","code":1,"ms":42485,"timedOut":false,"limited":false,"transient":true,"tail":"ailed: provider response interrupted before completion; tool was not executed\ntirion: failed after 40s, 5 tool calls, 3 failed, 2 files, claude-sonnet-5-5, 106,783 input and 149 output tokens, $0.05, session sess_4ac87fee99f63db8\nerror: provider stream failed: Claude Code stopped before it answered · try again; try again\n  next: retry it in the session with `tirion --resume sess_4ac87fee99f63db8`\n"}
+{"ts":"2026-12-22T22:14:34.168Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.transient-wait","file":"src/lib/isIP.js","n":2,"seconds":60}
+{"ts":"2026-12-22T22:16:48.068Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isIP.js","code":0,"ms":73889,"timedOut":false,"limited":false,"transient":false,"tail":"shell, allowed once without asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\"\ntirion: completed in 1m 12s, 10 tool calls, 3 failed, 4 files, claude-sonnet-5-5, 211,980 input and 2,908 output tokens, $0.09, session sess_6bf2dc2c570ae11e\n"}
+{"ts":"2026-12-22T22:16:48.118Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isIP.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T22:16:48.124Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f042_isIP_convert1"}
+{"ts":"2026-12-22T22:16:48.138Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f042_isIP_check1"}
+{"ts":"2026-12-22T22:17:01.081Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isIP.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T22:17:01.083Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isIP.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T22:17:01.088Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f042_isIP_check1"}
+{"ts":"2026-12-22T22:17:01.101Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f042_isIP_convert2"}
+{"ts":"2026-12-22T22:17:01.117Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f042_isIP_convert2"}
+{"ts":"2026-12-22T22:17:01.131Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f042_isIP_check2"}
+{"ts":"2026-12-22T22:17:01.148Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f042_isIP_check2"}
+{"ts":"2026-12-22T22:17:01.161Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f042_isIP_convert3"}
+{"ts":"2026-12-22T22:17:01.256Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f042_isIP_convert3"}
+{"ts":"2026-12-22T22:17:01.286Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f042_isIP_check3"}
+{"ts":"2026-12-22T22:17:01.305Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f042_isIP_check3"}
+{"ts":"2026-12-22T22:17:01.319Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f042_isIP_land"}
+{"ts":"2026-12-22T22:17:01.714Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"69ccec33c4e92025d08544b2833d54b628f68d83","message":"Convert isIP to TypeScript"}
+{"ts":"2026-12-22T22:17:04.491Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T22:17:46.295Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"69ccec33c4e92025d08544b2833d54b628f68d83","path":"target/src/lib/isIP.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T22:17:46.300Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isIP.js","status":"accepted","sha":"69ccec33c4e92025d08544b2833d54b628f68d83"}
+{"ts":"2026-12-22T22:17:46.312Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f042_isIP_land"}
+{"ts":"2026-12-22T22:17:46.334Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f042_isIP_report"}
+{"ts":"2026-12-22T22:17:46.347Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isIP.js","status":"accepted","attempts":1}

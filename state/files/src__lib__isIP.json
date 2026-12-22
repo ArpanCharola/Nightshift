@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isIP.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "69ccec33c4e92025d08544b2833d54b628f68d83",
+  "reported": true
+}
