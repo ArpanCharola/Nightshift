@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isLocale.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "f514f628c07d53ecb7a5b586d5c6e8f98292dcb0",
+  "reported": true
+}
