@@ -1,6 +1,6 @@
 import assertString from './util/assertString';
 
-const validators = {
+const validators: Record<string, (str: string) => boolean> = {
   'cs-CZ': str =>
     /^(([ABCDEFHIJKLMNPRSTUVXYZ]|[0-9])-?){5,8}$/.test(str),
   'de-DE': str =>
@@ -22,7 +22,7 @@ const validators = {
   'en-PK': str => /(^[A-Z]{2}((\s|-){0,1})[0-9]{3,4}((\s|-)[0-9]{2}){0,1}$)|(^[A-Z]{3}((\s|-){0,1})[0-9]{3,4}((\s|-)[0-9]{2}){0,1}$)|(^[A-Z]{4}((\s|-){0,1})[0-9]{3,4}((\s|-)[0-9]{2}){0,1}$)|(^[A-Z]((\s|-){0,1})[0-9]{4}((\s|-)[0-9]{2}){0,1}$)/.test(str.trim()),
 };
 
-export default function isLicensePlate(str, locale) {
+export default function isLicensePlate(str: string, locale: string): boolean {
   assertString(str);
   if (locale in validators) {
     return validators[locale](str);
