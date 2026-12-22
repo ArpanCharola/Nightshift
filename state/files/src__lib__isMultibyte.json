@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isMultibyte.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "f57ce27977ded46c42ac2290ea9e4eef4ac4dfc1",
+  "reported": true
+}
