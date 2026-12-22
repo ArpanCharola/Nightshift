@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isBase64.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "51ee7aad1365b5179e0afc3fb98151cd651c3232",
+  "reported": true
+}

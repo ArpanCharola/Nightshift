@@ -509,3 +509,35 @@
 {"ts":"2026-12-22T20:31:20.556Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f020_isBase58_land"}
 {"ts":"2026-12-22T20:31:20.575Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f020_isBase58_report"}
 {"ts":"2026-12-22T20:31:20.587Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/isBase58.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T20:31:21.055Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"800cf9f75268aa59874e01a7941f1e805ab22587","message":"Save isBase58 crew progress"}
+{"ts":"2026-12-22T20:31:24.335Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:31:24.343Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f020_isBase58_report"}
+{"ts":"2026-12-22T20:31:24.355Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f021_isBase64_convert1"}
+{"ts":"2026-12-22T20:31:25.031Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.baseline","path":"target/src/lib/isBase64.js","counts":{}}
+{"ts":"2026-12-22T20:31:56.287Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/isBase64.js","code":1,"ms":31078,"timedOut":false,"limited":false,"transient":true,"tail":"ailed: provider response interrupted before completion; tool was not executed\ntirion: failed after 29s, 7 tool calls, 4 failed, 3 files, claude-sonnet-5-5, 131,384 input and 314 output tokens, $0.07, session sess_1e511c41d2398268\nerror: provider stream failed: Claude Code stopped before it answered · try again; try again\n  next: retry it in the session with `tirion --resume sess_1e511c41d2398268`\n"}
+{"ts":"2026-12-22T20:31:56.287Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.transient-wait","file":"src/lib/isBase64.js","n":1,"seconds":30}
+{"ts":"2026-12-22T20:32:58.753Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/isBase64.js","code":1,"ms":32449,"timedOut":false,"limited":false,"transient":true,"tail":"ailed: provider response interrupted before completion; tool was not executed\ntirion: failed after 30s, 7 tool calls, 4 failed, 3 files, claude-sonnet-5-5, 131,260 input and 296 output tokens, $0.04, session sess_2b5f962e64404199\nerror: provider stream failed: Claude Code stopped before it answered · try again; try again\n  next: retry it in the session with `tirion --resume sess_2b5f962e64404199`\n"}
+{"ts":"2026-12-22T20:32:58.753Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.transient-wait","file":"src/lib/isBase64.js","n":2,"seconds":60}
+{"ts":"2026-12-22T20:34:29.599Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/isBase64.js","code":0,"ms":30842,"timedOut":false,"limited":false,"transient":false,"tail":"ring isBase64\ntool: shell, npx tsc --noEmit -p . 2>&1 | Select-String isBase64, failed: exit 1\ntool: shell, node node_modules/typescript/bin/tsc --noEmit -p . ; \"exit $LASTEXITCODE\"\ntool: shell, node node_modules/typescript/bin/tsc --noEmit -p .\ntirion: completed in 29s, 8 tool calls, 1 failed, 4 files, claude-sonnet-5-5, 150,544 input and 1,669 output tokens, $0.04, session sess_58f9e002fb414fb4\n"}
+{"ts":"2026-12-22T20:34:29.648Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.handoff","file":"src/lib/isBase64.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T20:34:29.654Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f021_isBase64_convert1"}
+{"ts":"2026-12-22T20:34:29.665Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f021_isBase64_check1"}
+{"ts":"2026-12-22T20:34:41.651Z","runId":"run-2026-12-22T20-00-08-312Z","step":"check","file":"src/lib/isBase64.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T20:34:41.653Z","runId":"run-2026-12-22T20-00-08-312Z","step":"checker.handoff","file":"src/lib/isBase64.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T20:34:41.658Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f021_isBase64_check1"}
+{"ts":"2026-12-22T20:34:41.667Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f021_isBase64_convert2"}
+{"ts":"2026-12-22T20:34:41.680Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f021_isBase64_convert2"}
+{"ts":"2026-12-22T20:34:41.694Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f021_isBase64_check2"}
+{"ts":"2026-12-22T20:34:41.707Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f021_isBase64_check2"}
+{"ts":"2026-12-22T20:34:41.716Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f021_isBase64_convert3"}
+{"ts":"2026-12-22T20:34:41.733Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f021_isBase64_convert3"}
+{"ts":"2026-12-22T20:34:41.742Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f021_isBase64_check3"}
+{"ts":"2026-12-22T20:34:41.755Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f021_isBase64_check3"}
+{"ts":"2026-12-22T20:34:41.764Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f021_isBase64_land"}
+{"ts":"2026-12-22T20:34:42.132Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"51ee7aad1365b5179e0afc3fb98151cd651c3232","message":"Convert isBase64 to TypeScript"}
+{"ts":"2026-12-22T20:34:45.025Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:35:26.973Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.result","sha":"51ee7aad1365b5179e0afc3fb98151cd651c3232","path":"target/src/lib/isBase64.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T20:35:26.978Z","runId":"run-2026-12-22T20-00-08-312Z","step":"lander.handoff","file":"src/lib/isBase64.js","status":"accepted","sha":"51ee7aad1365b5179e0afc3fb98151cd651c3232"}
+{"ts":"2026-12-22T20:35:26.990Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f021_isBase64_land"}
+{"ts":"2026-12-22T20:35:27.015Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f021_isBase64_report"}
+{"ts":"2026-12-22T20:35:27.028Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/isBase64.js","status":"accepted","attempts":1}
