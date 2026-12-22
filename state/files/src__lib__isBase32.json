@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isBase32.js",
+  "status": "accepted",
+  "attempt": 2,
+  "checkedAttempt": 2,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "cabba1e7fd11ec00e935ad985e61a2f2c85ce7a3",
+  "reported": true
+}

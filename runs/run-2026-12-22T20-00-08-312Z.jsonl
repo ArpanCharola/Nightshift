@@ -441,3 +441,35 @@
 {"ts":"2026-12-22T20:18:18.457Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f018_isAscii_land"}
 {"ts":"2026-12-22T20:18:18.477Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f018_isAscii_report"}
 {"ts":"2026-12-22T20:18:18.489Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/isAscii.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T20:18:18.936Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"726be6c8323f6b7170d8ae198009315df22df278","message":"Save isAscii crew progress"}
+{"ts":"2026-12-22T20:18:22.875Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:18:22.883Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f018_isAscii_report"}
+{"ts":"2026-12-22T20:18:22.899Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f019_isBase32_convert1"}
+{"ts":"2026-12-22T20:18:23.630Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.baseline","path":"target/src/lib/isBase32.js","counts":{}}
+{"ts":"2026-12-22T20:18:36.137Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/isBase32.js","code":0,"ms":12333,"timedOut":false,"limited":false,"transient":false,"tail":"ould fail if it's wrong.\n- **Rules:** The file uses no `any`, no ignore comments, no `as unknown as` and no non-null assertions.\n\ntirion: session sess_97296390b63f2218\ntool: read_slice, target/src/lib/isBase32.js\ntool: apply_patch, target/src/lib/isBase32.ts\ntirion: completed in 10s, 2 tool calls, 2 files, claude-sonnet-5-5, 51,402 input and 771 output tokens, $0.04, session sess_97296390b63f2218\n"}
+{"ts":"2026-12-22T20:18:36.188Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.handoff","file":"src/lib/isBase32.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T20:18:36.194Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f019_isBase32_convert1"}
+{"ts":"2026-12-22T20:18:36.204Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f019_isBase32_check1"}
+{"ts":"2026-12-22T20:18:47.714Z","runId":"run-2026-12-22T20-00-08-312Z","step":"check","file":"src/lib/isBase32.js","attempt":1,"ok":false,"gates":[{"name":"tsc","ok":false,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T20:18:47.982Z","runId":"run-2026-12-22T20-00-08-312Z","step":"checker.handoff","file":"src/lib/isBase32.js","attempt":1,"passed":false}
+{"ts":"2026-12-22T20:18:47.987Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f019_isBase32_check1"}
+{"ts":"2026-12-22T20:18:47.997Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f019_isBase32_convert2"}
+{"ts":"2026-12-22T20:19:26.067Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/isBase32.js","code":0,"ms":37820,"timedOut":false,"limited":false,"transient":false,"tail":"ol: shell, npx tsc --noEmit -p . 2>&1 | Select-String isBase32, failed: exit 1\ntool: shell, node node_modules/typescript/bin/tsc --noEmit -p . 2>&1 | Select-String isBase32; \"done\"\ntool: shell, node node_modules/typescript/bin/tsc --noEmit -p .\ntirion: completed in 36s, 10 tool calls, 3 failed, 3 files, claude-sonnet-5-5, 190,809 input and 1,429 output tokens, $0.08, session sess_0fa70e846d1ca1a9\n"}
+{"ts":"2026-12-22T20:19:26.117Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.handoff","file":"src/lib/isBase32.js","attempt":2,"converted":true}
+{"ts":"2026-12-22T20:19:26.122Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f019_isBase32_convert2"}
+{"ts":"2026-12-22T20:19:26.131Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f019_isBase32_check2"}
+{"ts":"2026-12-22T20:19:37.514Z","runId":"run-2026-12-22T20-00-08-312Z","step":"check","file":"src/lib/isBase32.js","attempt":2,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T20:19:37.516Z","runId":"run-2026-12-22T20-00-08-312Z","step":"checker.handoff","file":"src/lib/isBase32.js","attempt":2,"passed":true}
+{"ts":"2026-12-22T20:19:37.520Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f019_isBase32_check2"}
+{"ts":"2026-12-22T20:19:37.530Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f019_isBase32_convert3"}
+{"ts":"2026-12-22T20:19:37.542Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f019_isBase32_convert3"}
+{"ts":"2026-12-22T20:19:37.550Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f019_isBase32_check3"}
+{"ts":"2026-12-22T20:19:37.563Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f019_isBase32_check3"}
+{"ts":"2026-12-22T20:19:37.571Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f019_isBase32_land"}
+{"ts":"2026-12-22T20:19:37.935Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"cabba1e7fd11ec00e935ad985e61a2f2c85ce7a3","message":"Convert isBase32 to TypeScript"}
+{"ts":"2026-12-22T20:19:40.683Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:20:23.136Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.result","sha":"cabba1e7fd11ec00e935ad985e61a2f2c85ce7a3","path":"target/src/lib/isBase32.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T20:20:23.141Z","runId":"run-2026-12-22T20-00-08-312Z","step":"lander.handoff","file":"src/lib/isBase32.js","status":"accepted","sha":"cabba1e7fd11ec00e935ad985e61a2f2c85ce7a3"}
+{"ts":"2026-12-22T20:20:23.153Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f019_isBase32_land"}
+{"ts":"2026-12-22T20:20:23.176Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f019_isBase32_report"}
+{"ts":"2026-12-22T20:20:23.190Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/isBase32.js","status":"accepted","attempts":2}
