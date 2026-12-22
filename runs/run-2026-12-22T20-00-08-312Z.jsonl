@@ -267,3 +267,31 @@
 {"ts":"2026-12-22T20:06:30.925Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f012_contains_land"}
 {"ts":"2026-12-22T20:06:30.949Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f012_contains_report"}
 {"ts":"2026-12-22T20:06:30.961Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/contains.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T20:06:31.310Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"bbadd7b18295315a7e9cff17da0920dc6b4b1b95","message":"Save contains crew progress"}
+{"ts":"2026-12-22T20:06:34.379Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:06:34.385Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f012_contains_report"}
+{"ts":"2026-12-22T20:06:34.396Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f013_equals_convert1"}
+{"ts":"2026-12-22T20:06:35.030Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.baseline","path":"target/src/lib/equals.js","counts":{}}
+{"ts":"2026-12-22T20:06:45.830Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.done","file":"src/lib/equals.js","code":0,"ms":10623,"timedOut":false,"limited":false,"transient":false,"tail":"assumption, since the original had no types. Callers passing other types would fail type-checking, but runtime behaviour is the same.\n\ntirion: session sess_ad654592970e0f2f\ntool: read_slice, target/src/lib/equals.js\ntool: apply_patch, target/src/lib/equals.ts\ntirion: completed in 9s, 2 tool calls, 2 files, claude-sonnet-5-5, 50,782 input and 433 output tokens, $0.04, session sess_ad654592970e0f2f\n"}
+{"ts":"2026-12-22T20:06:45.880Z","runId":"run-2026-12-22T20-00-08-312Z","step":"converter.handoff","file":"src/lib/equals.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T20:06:45.885Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f013_equals_convert1"}
+{"ts":"2026-12-22T20:06:45.893Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f013_equals_check1"}
+{"ts":"2026-12-22T20:06:57.177Z","runId":"run-2026-12-22T20-00-08-312Z","step":"check","file":"src/lib/equals.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T20:06:57.179Z","runId":"run-2026-12-22T20-00-08-312Z","step":"checker.handoff","file":"src/lib/equals.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T20:06:57.184Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f013_equals_check1"}
+{"ts":"2026-12-22T20:06:57.193Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f013_equals_convert2"}
+{"ts":"2026-12-22T20:06:57.205Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f013_equals_convert2"}
+{"ts":"2026-12-22T20:06:57.213Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f013_equals_check2"}
+{"ts":"2026-12-22T20:06:57.227Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f013_equals_check2"}
+{"ts":"2026-12-22T20:06:57.235Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f013_equals_convert3"}
+{"ts":"2026-12-22T20:06:57.248Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f013_equals_convert3"}
+{"ts":"2026-12-22T20:06:57.257Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f013_equals_check3"}
+{"ts":"2026-12-22T20:06:57.270Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f013_equals_check3"}
+{"ts":"2026-12-22T20:06:57.278Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f013_equals_land"}
+{"ts":"2026-12-22T20:06:57.722Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.commit","sha":"c9c509fc4b6e1aa0bb3a4d3d28b418e3d1ecfb8b","message":"Convert equals to TypeScript"}
+{"ts":"2026-12-22T20:07:00.402Z","runId":"run-2026-12-22T20-00-08-312Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T20:07:43.261Z","runId":"run-2026-12-22T20-00-08-312Z","step":"sonar.result","sha":"c9c509fc4b6e1aa0bb3a4d3d28b418e3d1ecfb8b","path":"target/src/lib/equals.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T20:07:43.266Z","runId":"run-2026-12-22T20-00-08-312Z","step":"lander.handoff","file":"src/lib/equals.js","status":"accepted","sha":"c9c509fc4b6e1aa0bb3a4d3d28b418e3d1ecfb8b"}
+{"ts":"2026-12-22T20:07:43.279Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.finished","node":"f013_equals_land"}
+{"ts":"2026-12-22T20:07:43.304Z","runId":"run-2026-12-22T20-00-08-312Z","step":"workflow.event","kind":"workflow.step.started","node":"f013_equals_report"}
+{"ts":"2026-12-22T20:07:43.316Z","runId":"run-2026-12-22T20-00-08-312Z","step":"file.result","file":"src/lib/equals.js","status":"accepted","attempts":1}

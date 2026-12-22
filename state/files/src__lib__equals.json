@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/equals.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "c9c509fc4b6e1aa0bb3a4d3d28b418e3d1ecfb8b",
+  "reported": true
+}
