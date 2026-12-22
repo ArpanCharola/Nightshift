@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isMimeType.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "333a1205897fe83141b3e8dff27d03617865e3c4",
+  "reported": true
+}
