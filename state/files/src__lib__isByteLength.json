@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isByteLength.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "b83106aeb98fcd2c00be1f238487dede11f84d42",
+  "reported": true
+}
