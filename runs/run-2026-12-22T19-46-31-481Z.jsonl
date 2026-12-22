@@ -65,3 +65,31 @@
 {"ts":"2026-12-22T19:48:15.734Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f002_assertString_land"}
 {"ts":"2026-12-22T19:48:15.741Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f002_assertString_report"}
 {"ts":"2026-12-22T19:48:15.748Z","runId":"run-2026-12-22T19-46-31-481Z","step":"file.result","file":"src/lib/util/assertString.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T19:48:16.035Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.commit","sha":"89b7acd5e78cf07e842ce31bc71f204935c8cf94","message":"Save assertString crew progress"}
+{"ts":"2026-12-22T19:48:19.093Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T19:48:19.103Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f002_assertString_report"}
+{"ts":"2026-12-22T19:48:19.113Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f003_checkHost_convert1"}
+{"ts":"2026-12-22T19:48:19.531Z","runId":"run-2026-12-22T19-46-31-481Z","step":"sonar.baseline","path":"target/src/lib/util/checkHost.js","counts":{}}
+{"ts":"2026-12-22T19:48:32.190Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.done","file":"src/lib/util/checkHost.js","code":0,"ms":12468,"timedOut":false,"limited":false,"transient":false,"tail":".\n\nI assumed `matches` should be read-only. I picked that type myself because the function never modifies the array.\n\ntirion: session sess_ffcaae6b937f89de\ntool: read_slice, target/src/lib/util/checkHost.js\ntool: apply_patch, target/src/lib/util/checkHost.ts\ntirion: completed in 10s, 2 tool calls, 2 files, claude-sonnet-5-5, 50,618 input and 719 output tokens, $0.04, session sess_ffcaae6b937f89de\n"}
+{"ts":"2026-12-22T19:48:32.243Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.handoff","file":"src/lib/util/checkHost.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T19:48:32.248Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f003_checkHost_convert1"}
+{"ts":"2026-12-22T19:48:32.254Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f003_checkHost_check1"}
+{"ts":"2026-12-22T19:48:43.570Z","runId":"run-2026-12-22T19-46-31-481Z","step":"check","file":"src/lib/util/checkHost.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T19:48:43.572Z","runId":"run-2026-12-22T19-46-31-481Z","step":"checker.handoff","file":"src/lib/util/checkHost.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T19:48:43.578Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f003_checkHost_check1"}
+{"ts":"2026-12-22T19:48:43.584Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f003_checkHost_convert2"}
+{"ts":"2026-12-22T19:48:43.596Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f003_checkHost_convert2"}
+{"ts":"2026-12-22T19:48:43.602Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f003_checkHost_check2"}
+{"ts":"2026-12-22T19:48:43.614Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f003_checkHost_check2"}
+{"ts":"2026-12-22T19:48:43.621Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f003_checkHost_convert3"}
+{"ts":"2026-12-22T19:48:43.633Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f003_checkHost_convert3"}
+{"ts":"2026-12-22T19:48:43.640Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f003_checkHost_check3"}
+{"ts":"2026-12-22T19:48:43.653Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f003_checkHost_check3"}
+{"ts":"2026-12-22T19:48:43.661Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f003_checkHost_land"}
+{"ts":"2026-12-22T19:48:44.038Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.commit","sha":"1504b87fe6a35807909489a5754224602912fd46","message":"Convert checkHost to TypeScript"}
+{"ts":"2026-12-22T19:48:46.777Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T19:49:28.655Z","runId":"run-2026-12-22T19-46-31-481Z","step":"sonar.result","sha":"1504b87fe6a35807909489a5754224602912fd46","path":"target/src/lib/util/checkHost.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T19:49:28.661Z","runId":"run-2026-12-22T19-46-31-481Z","step":"lander.handoff","file":"src/lib/util/checkHost.js","status":"accepted","sha":"1504b87fe6a35807909489a5754224602912fd46"}
+{"ts":"2026-12-22T19:49:28.674Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f003_checkHost_land"}
+{"ts":"2026-12-22T19:49:28.694Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f003_checkHost_report"}
+{"ts":"2026-12-22T19:49:28.705Z","runId":"run-2026-12-22T19-46-31-481Z","step":"file.result","file":"src/lib/util/checkHost.js","status":"accepted","attempts":1}

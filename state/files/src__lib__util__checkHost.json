@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/util/checkHost.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "1504b87fe6a35807909489a5754224602912fd46",
+  "reported": true
+}
