@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isEthereumAddress.js",
+  "status": "accepted",
+  "attempt": 2,
+  "checkedAttempt": 2,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "ccdad7d4ad3ff32a5c1681ca0efe848d4e9786a1",
+  "reported": true
+}
