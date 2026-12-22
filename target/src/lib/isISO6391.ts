@@ -1,6 +1,6 @@
 import assertString from './util/assertString';
 
-const isISO6391Set = new Set([
+const isISO6391Set: Set<string> = new Set([
   'aa', 'ab', 'ae', 'af', 'ak', 'am', 'an', 'ar', 'as', 'av', 'ay', 'az', 'az',
   'ba', 'be', 'bg', 'bh', 'bi', 'bm', 'bn', 'bo', 'br', 'bs',
   'ca', 'ce', 'ch', 'co', 'cr', 'cs', 'cu', 'cv', 'cy',
@@ -29,7 +29,7 @@ const isISO6391Set = new Set([
   'za', 'zh', 'zu',
 ]);
 
-export default function isISO6391(str) {
+export default function isISO6391(str: string): boolean {
   assertString(str);
   return isISO6391Set.has(str);
 }
