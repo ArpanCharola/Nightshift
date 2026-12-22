@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isDecimal.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "f3d5aed4f561c9b6adabf08d3830fcdd7484de3e",
+  "reported": true
+}
