@@ -7,7 +7,13 @@ const macAddress64 = /^(?:[0-9a-fA-F]{2}([-:\s]))([0-9a-fA-F]{2}\1){6}([0-9a-fA-
 const macAddress64NoSeparators = /^([0-9a-fA-F]){16}$/;
 const macAddress64WithDots = /^([0-9a-fA-F]{4}\.){3}([0-9a-fA-F]{4})$/;
 
-export default function isMACAddress(str, options) {
+export type IsMACAddressOptions = {
+  eui?: string | number;
+  no_colons?: boolean;
+  no_separators?: boolean;
+};
+
+export default function isMACAddress(str: string, options?: IsMACAddressOptions): boolean {
   assertString(str);
   if (options?.eui) {
     options.eui = String(options.eui);
