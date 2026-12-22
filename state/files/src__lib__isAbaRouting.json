@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isAbaRouting.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "6b54a6901255170d85e2a0b8c3cda0d35c795981",
+  "reported": true
+}
