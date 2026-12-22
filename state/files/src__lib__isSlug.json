@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isSlug.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "d6926bd98a6ff3b9fae464d6b63d2c24d7275652",
+  "reported": true
+}
