@@ -1,7 +1,7 @@
 import assertString from './util/assertString';
 
 // from https://www.unicode.org/iso15924/iso15924-codes.html
-const validISO15924Codes = new Set([
+const validISO15924Codes: Set<string> = new Set<string>([
   'Adlm', 'Afak', 'Aghb', 'Ahom', 'Arab', 'Aran', 'Armi', 'Armn', 'Avst',
   'Bali', 'Bamu', 'Bass', 'Batk', 'Beng', 'Bhks', 'Blis', 'Bopo', 'Brah', 'Brai', 'Bugi', 'Buhd',
   'Cakm', 'Cans', 'Cari', 'Cham', 'Cher', 'Chis', 'Chrs', 'Cirt', 'Copt', 'Cpmn', 'Cprt', 'Cyrl', 'Cyrs',
@@ -29,9 +29,9 @@ const validISO15924Codes = new Set([
   'Zanb', 'Zinh', 'Zmth', 'Zsye', 'Zsym', 'Zxxx', 'Zyyy', 'Zzzz',
 ]);
 
-export default function isISO15924(str) {
+export default function isISO15924(str: string): boolean {
   assertString(str);
   return validISO15924Codes.has(str);
 }
 
-export const ScriptCodes = validISO15924Codes;
+export const ScriptCodes: Set<string> = validISO15924Codes;
