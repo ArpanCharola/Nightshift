@@ -1,11 +1,12 @@
 {
   "file": "src/lib/util/assertString.js",
-  "status": "new",
-  "attempt": 0,
-  "checkedAttempt": 0,
-  "converted": false,
-  "passed": false,
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
   "sonarBaseline": {},
-  "stage": "none",
-  "reported": false
+  "stage": "verified",
+  "sha": "fd9000a69ebf17582ba7d2600d1d502079cbfcf9",
+  "reported": true
 }

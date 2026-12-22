@@ -38,3 +38,30 @@
 {"ts":"2026-12-22T19:46:42.256Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f001_algorithms_land"}
 {"ts":"2026-12-22T19:46:42.282Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f001_algorithms_land"}
 {"ts":"2026-12-22T19:46:42.304Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f001_algorithms_report"}
+{"ts":"2026-12-22T19:46:42.650Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.commit","sha":"5f43f45e0c3e564e6b11b1fb26839852a911a5d4","message":"Save algorithms crew progress"}
+{"ts":"2026-12-22T19:46:46.394Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T19:46:46.401Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f001_algorithms_report"}
+{"ts":"2026-12-22T19:46:46.410Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f002_assertString_convert1"}
+{"ts":"2026-12-22T19:47:17.200Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.done","file":"src/lib/util/assertString.js","code":0,"ms":30417,"timedOut":false,"limited":false,"transient":false,"tail":"t 1\ntool: shell, node ../node_modules/typescript/bin/tsc --noEmit -p .\ntool: shell, node ../node_modules/typescript/bin/tsc --noEmit -p ., failed: exit 2\ntool: shell, node ../node_modules/typescript/bin/tsc --noEmit -p . --ignoreDeprecations 6.0\ntirion: completed in 28s, 6 tool calls, 3 failed, 2 files, claude-sonnet-5-5, 125,283 input and 1,098 output tokens, $0.03, session sess_eb6ca03924bd5931\n"}
+{"ts":"2026-12-22T19:47:17.251Z","runId":"run-2026-12-22T19-46-31-481Z","step":"converter.handoff","file":"src/lib/util/assertString.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T19:47:17.256Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f002_assertString_convert1"}
+{"ts":"2026-12-22T19:47:17.264Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f002_assertString_check1"}
+{"ts":"2026-12-22T19:47:30.353Z","runId":"run-2026-12-22T19-46-31-481Z","step":"check","file":"src/lib/util/assertString.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T19:47:30.354Z","runId":"run-2026-12-22T19-46-31-481Z","step":"checker.handoff","file":"src/lib/util/assertString.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T19:47:30.361Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f002_assertString_check1"}
+{"ts":"2026-12-22T19:47:30.367Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f002_assertString_convert2"}
+{"ts":"2026-12-22T19:47:30.379Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f002_assertString_convert2"}
+{"ts":"2026-12-22T19:47:30.385Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f002_assertString_check2"}
+{"ts":"2026-12-22T19:47:30.397Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f002_assertString_check2"}
+{"ts":"2026-12-22T19:47:30.404Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f002_assertString_convert3"}
+{"ts":"2026-12-22T19:47:30.415Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f002_assertString_convert3"}
+{"ts":"2026-12-22T19:47:30.422Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f002_assertString_check3"}
+{"ts":"2026-12-22T19:47:30.437Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f002_assertString_check3"}
+{"ts":"2026-12-22T19:47:30.444Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f002_assertString_land"}
+{"ts":"2026-12-22T19:47:30.824Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.commit","sha":"fd9000a69ebf17582ba7d2600d1d502079cbfcf9","message":"Convert assertString to TypeScript"}
+{"ts":"2026-12-22T19:47:33.583Z","runId":"run-2026-12-22T19-46-31-481Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T19:48:15.726Z","runId":"run-2026-12-22T19-46-31-481Z","step":"sonar.result","sha":"fd9000a69ebf17582ba7d2600d1d502079cbfcf9","path":"target/src/lib/util/assertString.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T19:48:15.728Z","runId":"run-2026-12-22T19-46-31-481Z","step":"lander.handoff","file":"src/lib/util/assertString.js","status":"accepted","sha":"fd9000a69ebf17582ba7d2600d1d502079cbfcf9"}
+{"ts":"2026-12-22T19:48:15.734Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.finished","node":"f002_assertString_land"}
+{"ts":"2026-12-22T19:48:15.741Z","runId":"run-2026-12-22T19-46-31-481Z","step":"workflow.event","kind":"workflow.step.started","node":"f002_assertString_report"}
+{"ts":"2026-12-22T19:48:15.748Z","runId":"run-2026-12-22T19-46-31-481Z","step":"file.result","file":"src/lib/util/assertString.js","status":"accepted","attempts":1}
