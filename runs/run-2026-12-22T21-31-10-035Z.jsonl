@@ -1572,3 +1572,31 @@
 {"ts":"2026-12-22T23:20:11.259Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f063_isLuhnNumber_land"}
 {"ts":"2026-12-22T23:20:11.283Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f063_isLuhnNumber_report"}
 {"ts":"2026-12-22T23:20:11.300Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isLuhnNumber.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T23:20:12.710Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"ba55a7cc119bbdab35c37e28790c4cde0284c0cd","message":"Save isLuhnNumber crew progress"}
+{"ts":"2026-12-22T23:20:18.240Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T23:20:18.248Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f063_isLuhnNumber_report"}
+{"ts":"2026-12-22T23:20:18.270Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f064_isMACAddress_convert1"}
+{"ts":"2026-12-22T23:20:19.019Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isMACAddress.js","counts":{}}
+{"ts":"2026-12-22T23:21:11.761Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isMACAddress.js","code":0,"ms":52566,"timedOut":false,"limited":false,"transient":false,"tail":"on: shell, allowed once without asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\"\ntirion: completed in 50s, 9 tool calls, 2 failed, 4 files, claude-sonnet-5-5, 143,529 input and 1,893 output tokens, $0.09, session sess_41471942b9dc447c\n"}
+{"ts":"2026-12-22T23:21:11.813Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isMACAddress.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T23:21:11.818Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f064_isMACAddress_convert1"}
+{"ts":"2026-12-22T23:21:11.837Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f064_isMACAddress_check1"}
+{"ts":"2026-12-22T23:21:25.467Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isMACAddress.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T23:21:25.469Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isMACAddress.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T23:21:25.474Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f064_isMACAddress_check1"}
+{"ts":"2026-12-22T23:21:25.492Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f064_isMACAddress_convert2"}
+{"ts":"2026-12-22T23:21:25.511Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f064_isMACAddress_convert2"}
+{"ts":"2026-12-22T23:21:25.528Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f064_isMACAddress_check2"}
+{"ts":"2026-12-22T23:21:25.547Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f064_isMACAddress_check2"}
+{"ts":"2026-12-22T23:21:25.564Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f064_isMACAddress_convert3"}
+{"ts":"2026-12-22T23:21:25.583Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f064_isMACAddress_convert3"}
+{"ts":"2026-12-22T23:21:25.601Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f064_isMACAddress_check3"}
+{"ts":"2026-12-22T23:21:25.622Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f064_isMACAddress_check3"}
+{"ts":"2026-12-22T23:21:25.640Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f064_isMACAddress_land"}
+{"ts":"2026-12-22T23:21:26.026Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"3f1493c9d8ae32463e572bcdda20e4f7e26376a6","message":"Convert isMACAddress to TypeScript"}
+{"ts":"2026-12-22T23:21:29.024Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T23:22:12.182Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"3f1493c9d8ae32463e572bcdda20e4f7e26376a6","path":"target/src/lib/isMACAddress.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T23:22:12.187Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isMACAddress.js","status":"accepted","sha":"3f1493c9d8ae32463e572bcdda20e4f7e26376a6"}
+{"ts":"2026-12-22T23:22:12.201Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f064_isMACAddress_land"}
+{"ts":"2026-12-22T23:22:12.234Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f064_isMACAddress_report"}
+{"ts":"2026-12-22T23:22:12.253Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isMACAddress.js","status":"accepted","attempts":1}

@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isMACAddress.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "3f1493c9d8ae32463e572bcdda20e4f7e26376a6",
+  "reported": true
+}
