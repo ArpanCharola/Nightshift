@@ -1,7 +1,7 @@
 import assertString from './util/assertString';
 
 /* eslint-disable max-len */
-const phones = {
+const phones: Record<string, RegExp> = {
   'am-AM': /^(\+?374|0)(33|4[134]|55|77|88|9[13-689])\d{6}$/,
   'ar-AE': /^((\+?971)|0)?5[024568]\d{7}$/,
   'ar-BH': /^(\+?973)?(3|6)\d{7}$/,
@@ -177,7 +177,15 @@ phones['fr-CH'] = phones['de-CH'];
 phones['it-CH'] = phones['fr-CH'];
 phones['en-CM'] = phones['fr-CM'];
 
-export default function isMobilePhone(str, locale, options) {
+type IsMobilePhoneOptions = {
+  strictMode?: boolean;
+};
+
+export default function isMobilePhone(
+  str: string,
+  locale?: string | string[],
+  options?: IsMobilePhoneOptions,
+): boolean {
   assertString(str);
   if (options && options.strictMode && !str.startsWith('+')) {
     return false;
@@ -194,7 +202,7 @@ export default function isMobilePhone(str, locale, options) {
       }
       return false;
     });
-  } else if (locale in phones) {
+  } else if (locale !== undefined && locale in phones) {
     return phones[locale].test(str);
     // alias falsey locale as 'any'
   } else if (!locale || locale === 'any') {
