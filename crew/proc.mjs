@@ -16,14 +16,25 @@ function spawnOnce(command, args, { cwd, timeoutMs, input }) {
     let stdout = "";
     let stderr = "";
     let timedOut = false;
+    let spawnError;
+    let settled = false;
+    const settle = (code) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      resolvePromise({ code: code ?? -1, stdout, stderr, timedOut, ms: Date.now() - started, spawnError });
+    };
     const timer = timeoutMs ? setTimeout(() => { timedOut = true; killTree(child); }, timeoutMs) : undefined;
     child.stdout.on("data", (d) => { stdout += d; });
     child.stderr.on("data", (d) => { stderr += d; });
-    child.on("error", (e) => { stderr += `\nspawn error: ${e.message}`; });
-    child.on("close", (code) => {
-      clearTimeout(timer);
-      resolvePromise({ code: code ?? -1, stdout, stderr, timedOut, ms: Date.now() - started });
+    // A process that could not even start (ENOENT, EACCES, ...) is reported as spawnError, never as an ordinary failure.
+    child.on("error", (e) => {
+      if (child.pid === undefined) spawnError = `${e.code ?? "error"}: ${e.message}`;
+      stderr += `\nspawn error: ${e.message}`;
+      if (spawnError) settle(-1);
     });
+    child.on("close", settle);
+    child.stdin.on("error", () => {});
     child.stdin.end(input ?? "");
   });
 }

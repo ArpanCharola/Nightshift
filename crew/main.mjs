@@ -5,11 +5,24 @@ import { FileOmegaDurableTaskJournalStore, FileWorkflowRunStore, createOmega, cr
 import { config } from "./config.mjs";
 import { cleanGitState, preflight } from "./git.mjs";
 import { log, LOG_FILE } from "./log.mjs";
+import { tirionProblem } from "./tirion.mjs";
 import { loadOrCreatePlan } from "./planner.mjs";
 import { buildWorkflow, createTools, maxSupersteps } from "./workflow.mjs";
 
-mkdirSync(config.stateDir, { recursive: true });
 const planOnly = process.argv.includes("--plan-only");
+
+// Tirion must start before any file is touched (the plan and state are written after this).
+if (!planOnly) {
+  const tirionIssue = await tirionProblem(config.tirionLocation);
+  if (tirionIssue) {
+    log("preflight.failed", { problem: tirionIssue });
+    console.error(`Preflight failed: ${tirionIssue}`);
+    process.exit(2);
+  }
+  log("preflight.tirion", { bin: config.tirion, source: config.tirionLocation.source });
+}
+
+mkdirSync(config.stateDir, { recursive: true });
 const plan = loadOrCreatePlan();
 log("planner.done", { files: plan.files.length, first: plan.files[0]?.file, last: plan.files.at(-1)?.file });
 if (planOnly) {

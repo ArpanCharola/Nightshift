@@ -6,7 +6,7 @@ import { existsSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import { config } from "./config.mjs";
 import { checkFile } from "./checker.mjs";
-import { convert } from "./converter.mjs";
+import { convert, stopCrew } from "./converter.mjs";
 import { changedPaths, commitConversion, commitState, git, head, headState, push, restoreFile, revertCommits, tsName } from "./git.mjs";
 import { loadFileState, saveFileState, isTerminal } from "./filestate.mjs";
 import { describeRegressions } from "./judge.mjs";
@@ -34,9 +34,16 @@ export async function enforceScope(file) {
   return violations;
 }
 
+/** Why the crew must stop after this converter result, or undefined when it can go on. */
+export function haltReason(conv) {
+  if (conv.spawnError) return `the converter (Tirion) could not be started: ${conv.spawnError}`;
+  if (conv.tripped) return `circuit breaker: ${conv.trippedReason}; last output: ${String(conv.output ?? "").slice(-300)}`;
+  return undefined;
+}
+
 /** The real collaborators; tests pass fakes. */
 export const realDeps = {
-  convert, check: checkFile, enforceScope, recallLessons, recordLesson, baselineCounts, verifyCommit,
+  convert, stop: stopCrew, check: checkFile, enforceScope, recallLessons, recordLesson, baselineCounts, verifyCommit,
   restore: restoreFile, headState, commit: commitConversion, push, revertCommits, head,
   readsTs: async (file) => existsSync(join(config.target, tsName(file))),
   readsJs: async (file) => existsSync(join(config.target, file))
@@ -94,6 +101,10 @@ export async function convertStep(file, n, d = realDeps) {
   await d.restore(file);
   const lessons = await d.recallLessons(file);
   const conv = await d.convert(file, { failure: s.failure, lessons });
+  // The converter could not run at all, or keeps failing instantly: stop the crew. The file is not rejected, no attempt is
+  // recorded and nothing is committed; a restart redoes it.
+  const halt = haltReason(conv);
+  if (halt) return d.stop(halt);
   if (conv.aborted) return reject(file, "time budget used up while waiting for the provider", d);
   const violations = await d.enforceScope(file);
   s = loadFileState(file);
@@ -218,6 +229,8 @@ async function sonarFixRound(file, s, sonar, d) {
     const failure = `SonarCloud found issues this conversion added versus the original .js (${describeRegressions(sonar.regressions)}) on ${ts}:\n${describeIssues(sonar.issues)}`;
     const prompt = `Fix the problems below in ${ts} only. Keep behaviour identical, keep strict typing (no any, no @ts-ignore). Edit only ${ts}. Do not ask questions.\n\n${failure}`;
     const r = await d.convert(ts, { failure, lessons: [], promptOverride: prompt });
+    const halt = haltReason(r);
+    if (halt) return d.stop(halt);
     if (!r.ok) return undefined;
     if ((await d.enforceScope(file)).length) return undefined;
     const check = await d.check(ts, { baselinePath: file });

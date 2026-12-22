@@ -54,12 +54,17 @@ async function convertOnce(file, ctx) {
     "--prompt", prompt
   ];
   const r = await run(config.tirion, args, { cwd: config.target, timeoutMs: (config.convertTimeoutSec + 120) * 1000 });
+  if (r.spawnError) {
+    // Tirion never started: not an attempt, not a rejection.
+    log("converter.spawn-failed", { file, bin: config.tirion, error: r.spawnError });
+    return { ok: false, spawnError: r.spawnError, ms: r.ms, output: `could not start ${config.tirion}: ${r.spawnError}` };
+  }
   const out = `${r.stdout}\n${r.stderr}`;
   const failed = r.code !== 0 || r.timedOut;
   const limited = failed && looksLikeUsageLimit(out);
   const transient = failed && !limited && (r.timedOut || isTransient(out));
   log("converter.done", { file, code: r.code, ms: r.ms, timedOut: r.timedOut, limited, transient, tail: out.slice(-400) });
-  return { ok: !failed, limited, transient, waitMs: limited ? parseResetMs(out) : undefined, output: out.slice(-2000) };
+  return { ok: !failed, limited, transient, ms: r.ms, timedOut: r.timedOut, waitMs: limited ? parseResetMs(out) : undefined, output: out.slice(-2000) };
 }
 
 /**
@@ -67,10 +72,12 @@ async function convertOnce(file, ctx) {
  * timeouts and network errors back off and retry. None of these spend an attempt. Returns { aborted: true }
  * only when the time budget runs out while waiting.
  */
-export async function convert(file, ctx, { once = convertOnce, wait = waitForReset, nap = napFor } = {}) {
+export async function convert(file, ctx, { once = convertOnce, wait = waitForReset, nap = napFor, breaker = defaultBreaker } = {}) {
   let transient = 0;
   for (;;) {
     const r = await once(file, ctx);
+    if (r.spawnError) return r; // the converter cannot start: the caller stops the crew
+    if (breaker.record(r)) return { ...r, ok: false, tripped: true, trippedReason: breaker.reason };
     if (r.ok) return r;
     if (r.limited) {
       if (!(await wait(r.waitMs, deadlineMs()))) return { ...r, ok: false, aborted: true };
@@ -84,6 +91,32 @@ export async function convert(file, ctx, { once = convertOnce, wait = waitForRes
     }
     return r;
   }
+}
+
+/**
+ * Circuit breaker: `limit` converter runs in a row that fail in under `fastMs` each mean something is broken
+ * (a bad flag, a missing login), not the files. Usage limits, transient errors and timeouts are not counted:
+ * they keep their own waiting. Any other outcome resets the count.
+ */
+export function makeBreaker({ limit = 5, fastMs = 30_000 } = {}) {
+  let n = 0;
+  return {
+    reason: `${limit} converter runs in a row failed in under ${fastMs / 1000}s each`,
+    record(r) {
+      const fastFail = !r.ok && !r.limited && !r.transient && !r.timedOut && !r.aborted && typeof r.ms === "number" && r.ms < fastMs;
+      n = fastFail ? n + 1 : 0;
+      return n >= limit;
+    },
+    get count() { return n; }
+  };
+}
+export const defaultBreaker = makeBreaker();
+
+/** Stop the whole crew for a human to fix (exit 2: the supervisor does not restart it). Nothing is committed or rejected. */
+export function stopCrew(reason, { exit = process.exit } = {}) {
+  log("crew.stopped", { reason });
+  console.error(`Crew stopped: ${reason}`);
+  return exit(2);
 }
 
 const deadlineMs = () => Number(process.env.NIGHTSHIFT_DEADLINE_MS || 0) || undefined;

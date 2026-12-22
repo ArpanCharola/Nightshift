@@ -57,6 +57,23 @@ test("a conversion commit holds the source files only, never state/ or runs/", a
   assert.deepEqual(filesOf(d, stateSha), ["runs/log.jsonl", "state/s.json"]);
 });
 
+test("commitState never stages a key file, even one .gitignore does not cover", async () => {
+  const d = repo();
+  writeFileSync(join(d, "state/s.json"), '{"changed":1}\n');
+  writeFileSync(join(d, "state/lessons.json.key"), "secret\n");
+  writeFileSync(join(d, "runs/other.key"), "secret\n");
+  const sha = await G.commitState("Save a crew progress");
+  assert.deepEqual(filesOf(d, sha), ["state/s.json"]);
+  assert.match(sh(d, "status", "--porcelain", "--untracked-files=all"), /lessons\.json\.key/, "the key is left untouched on disk");
+  // a key alone is nothing to commit
+  assert.equal(await G.commitState("Save a crew progress"), undefined);
+});
+
+test(".gitignore ignores key files", () => {
+  const ignore = readFileSync(join(ROOT, ".gitignore"), "utf8").split(/\r?\n/);
+  assert.ok(ignore.includes("*.key") && ignore.includes("state/*.key"));
+});
+
 test("revert works even though the log changed after the conversion commit", async () => {
   const d = repo();
   convertOnDisk(d);
@@ -117,6 +134,30 @@ test("killed mid-file: a .ts that is not on HEAD is restored and the file is red
   assert.ok(sawRestoredTree, "the half-done .ts was removed and the .js restored before converting");
   assert.equal(r.converted, true);
   assert.notEqual(F.loadFileState(FILE).status, "skipped");
+});
+
+test("a converter that cannot start stops the crew: no attempt, no rejection, no commit", async () => {
+  const d = repo();
+  const before = sh(d, "rev-parse", "HEAD");
+  const stops = [];
+  const deps = baseDeps({ convert: async () => ({ ok: false, spawnError: "ENOENT: spawn tirion ENOENT" }), stop: (why) => { stops.push(why); return { stopped: true }; } });
+  const r = await M.convertStep(FILE, 1, deps);
+  assert.equal(r.stopped, true);
+  assert.match(stops[0], /could not be started.*ENOENT/);
+  const s = F.loadFileState(FILE);
+  assert.notEqual(s.status, "rejected");
+  assert.equal(s.attempt, 0);
+  assert.equal(sh(d, "rev-parse", "HEAD"), before);
+});
+
+test("a tripped circuit breaker stops the crew without rejecting the file", async () => {
+  repo();
+  const stops = [];
+  const deps = baseDeps({ convert: async () => ({ ok: false, tripped: true, trippedReason: "5 converter runs in a row failed", output: "bad flag" }), stop: (why) => { stops.push(why); return { stopped: true }; } });
+  await M.convertStep(FILE, 1, deps);
+  assert.match(stops[0], /circuit breaker.*bad flag/s);
+  assert.notEqual(F.loadFileState(FILE).status, "rejected");
+  assert.equal(F.loadFileState(FILE).attempt, 0);
 });
 
 test("a .ts that is on HEAD with the .js gone is skipped as already converted", async () => {

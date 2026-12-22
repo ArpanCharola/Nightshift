@@ -3,6 +3,7 @@ import { randomBytes } from "node:crypto";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { resolveTirion } from "./tirion.mjs";
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -24,6 +25,8 @@ if (!process.env.OMEGA_STORE_KEY) {
 
 const num = (name, fallback) => (process.env[name] ? Number(process.env[name]) : fallback);
 
+const tirionLocation = resolveTirion();
+
 export const config = {
   root: ROOT,
   target: join(ROOT, "target"),
@@ -31,7 +34,8 @@ export const config = {
   stateDir: process.env.NIGHTSHIFT_STATE_DIR || join(ROOT, "state"),
   // Transient failures (provider stream, timeout, network) wait and retry this many times per call, without using an attempt.
   maxTransientRetries: num("MAX_TRANSIENT_RETRIES", 40),
-  tirion: process.env.TIRION_BIN || "tirion",
+  tirion: tirionLocation.bin,
+  tirionLocation,
   model: process.env.TIRION_MODEL || "claude-sonnet-5-5",
   effort: process.env.TIRION_EFFORT || "medium",
   convertTimeoutSec: num("CONVERT_TIMEOUT_SEC", 1500),

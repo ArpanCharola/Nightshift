@@ -20,6 +20,8 @@ coverage/
 .DS_Store
 Thumbs.db
 
-# Local Omega store key
+# Local Omega store key and any other key file (Omega memory keys must never be committed)
 .omega-store.key
+*.key
+state/*.key
 .tmp-test-*

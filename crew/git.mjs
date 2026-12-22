@@ -88,7 +88,8 @@ export const commitConversion = (file, message) => commitPaths([`target/${file}`
 export async function commitState(message) {
   const paths = ["state", "runs"].filter((p) => existsSync(join(config.root, p)));
   if (!paths.length) return undefined;
-  return commitPaths(paths, message);
+  // Key files (Omega memory keys) are never staged, whatever .gitignore says.
+  return commitPaths([...paths, ":(exclude,glob)**/*.key"], message);
 }
 
 export async function push() {
