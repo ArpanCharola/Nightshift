@@ -21,7 +21,7 @@ const fullTime = new RegExp(`${partialTime.source}${timeOffset.source}`);
 
 const rfc3339 = new RegExp(`^${fullDate.source}[ tT]${fullTime.source}$`);
 
-export default function isRFC3339(str) {
+export default function isRFC3339(str: string): boolean {
   assertString(str);
   return rfc3339.test(str);
 }
