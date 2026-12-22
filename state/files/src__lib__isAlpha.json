@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isAlpha.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "96b650bda6a3b375efe222870c0a259913939f8e",
+  "reported": true
+}
