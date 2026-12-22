@@ -1,0 +1,8 @@
+node_modules
+coverage
+.nyc_output
+/es
+/lib
+/index.js
+/validator.js
+/validator.min.js

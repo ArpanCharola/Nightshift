@@ -1,0 +1,25 @@
+{
+  "name": "nightshift-ts-migration-crew",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Omega agents that migrate validator.js to strict TypeScript, one file at a time, unattended.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "crew": "node crew/supervisor.mjs",
+    "crew:once": "node crew/main.mjs",
+    "plan": "node crew/main.mjs --plan-only",
+    "test": "node --test crew/test/*.test.mjs"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "eslint-plugin-sonarjs": "^3.0.0",
+    "typescript-eslint": "^8.0.0"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.9.0",
+    "@future-agi/omega-memory": "1.9.0",
+    "@future-agi/omega-sdk": "1.9.0"
+  }
+}

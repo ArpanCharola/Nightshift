@@ -1,0 +1,5 @@
+{"ts":"2026-12-22T18:54:27.310Z","runId":"run-2026-12-22T18-54-27-303Z","step":"converter.transient-wait","file":"f.js","n":1,"seconds":30}
+{"ts":"2026-12-22T18:54:27.311Z","runId":"run-2026-12-22T18-54-27-303Z","step":"converter.transient-wait","file":"f.js","n":2,"seconds":60}
+{"ts":"2026-12-22T18:54:27.314Z","runId":"run-2026-12-22T18-54-27-303Z","step":"converter.transient-wait","file":"f.js","n":1,"seconds":30}
+{"ts":"2026-12-22T18:54:27.315Z","runId":"run-2026-12-22T18-54-27-303Z","step":"transient.wait","label":"t","n":1,"error":"fetch failed","seconds":30}
+{"ts":"2026-12-22T18:54:27.316Z","runId":"run-2026-12-22T18-54-27-303Z","step":"transient.wait","label":"t","n":2,"error":"fetch failed","seconds":60}
