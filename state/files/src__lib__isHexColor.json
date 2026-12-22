@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isHexColor.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "d9f9f3b5ee114193105a2f36129175cbfc7a498e",
+  "reported": true
+}

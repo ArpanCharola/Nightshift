@@ -802,3 +802,31 @@
 {"ts":"2026-12-22T22:03:44.508Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f037_isHash_land"}
 {"ts":"2026-12-22T22:03:44.537Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f037_isHash_report"}
 {"ts":"2026-12-22T22:03:44.554Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isHash.js","status":"accepted","attempts":1}
+{"ts":"2026-12-22T22:03:45.436Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"a71c030ebafdb7e3e6eb407857794461ca39e1f5","message":"Save isHash crew progress"}
+{"ts":"2026-12-22T22:03:49.726Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T22:03:49.733Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f037_isHash_report"}
+{"ts":"2026-12-22T22:03:49.751Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f038_isHexColor_convert1"}
+{"ts":"2026-12-22T22:03:50.683Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isHexColor.js","counts":{}}
+{"ts":"2026-12-22T22:04:45.796Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isHexColor.js","code":0,"ms":54943,"timedOut":false,"limited":false,"transient":false,"tail":"n: shell, allowed once without asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\"\ntirion: completed in 53s, 12 tool calls, 4 failed, 5 files, claude-sonnet-5-5, 203,402 input and 1,727 output tokens, $0.10, session sess_5e677a491393ca9c\n"}
+{"ts":"2026-12-22T22:04:45.845Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isHexColor.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T22:04:45.850Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f038_isHexColor_convert1"}
+{"ts":"2026-12-22T22:04:45.863Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f038_isHexColor_check1"}
+{"ts":"2026-12-22T22:04:57.340Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isHexColor.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T22:04:57.342Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isHexColor.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T22:04:57.348Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f038_isHexColor_check1"}
+{"ts":"2026-12-22T22:04:57.369Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f038_isHexColor_convert2"}
+{"ts":"2026-12-22T22:04:57.385Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f038_isHexColor_convert2"}
+{"ts":"2026-12-22T22:04:57.397Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f038_isHexColor_check2"}
+{"ts":"2026-12-22T22:04:57.412Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f038_isHexColor_check2"}
+{"ts":"2026-12-22T22:04:57.427Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f038_isHexColor_convert3"}
+{"ts":"2026-12-22T22:04:57.442Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f038_isHexColor_convert3"}
+{"ts":"2026-12-22T22:04:57.453Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f038_isHexColor_check3"}
+{"ts":"2026-12-22T22:04:57.473Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f038_isHexColor_check3"}
+{"ts":"2026-12-22T22:04:57.484Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f038_isHexColor_land"}
+{"ts":"2026-12-22T22:04:57.850Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"d9f9f3b5ee114193105a2f36129175cbfc7a498e","message":"Convert isHexColor to TypeScript"}
+{"ts":"2026-12-22T22:05:00.560Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T22:05:42.793Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"d9f9f3b5ee114193105a2f36129175cbfc7a498e","path":"target/src/lib/isHexColor.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T22:05:42.798Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isHexColor.js","status":"accepted","sha":"d9f9f3b5ee114193105a2f36129175cbfc7a498e"}
+{"ts":"2026-12-22T22:05:42.811Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f038_isHexColor_land"}
+{"ts":"2026-12-22T22:05:42.831Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f038_isHexColor_report"}
+{"ts":"2026-12-22T22:05:42.847Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isHexColor.js","status":"accepted","attempts":1}
