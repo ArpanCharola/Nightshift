@@ -166,7 +166,7 @@ function hasValidIbanChecksum(str) {
   const alphaCapsReplacedWithDigits = rearranged.replace(/[A-Z]/g, char => char.charCodeAt(0) - 55);
 
   const remainder = alphaCapsReplacedWithDigits.match(/\d{1,7}/g)
-    .reduce((acc, value) => Number(acc + value) % 97, '');
+    .reduce((acc, value) => Number(String(acc) + value) % 97, 0);
 
   return remainder === 1;
 }

@@ -78,7 +78,7 @@ const validators = {
 
     const checkDigits = '0123456789ABCDEFHJKLMNPRSTUVWXY';
 
-    const idAsNumber = (parseInt(str.slice(0, 6), 10) * 1000) + parseInt(str.slice(7, 10), 10);
+    const idAsNumber = (Number.parseInt(str.slice(0, 6), 10) * 1000) + Number.parseInt(str.slice(7, 10), 10);
     const remainder = idAsNumber % 31;
     const checkDigit = checkDigits[remainder];
 
@@ -133,13 +133,13 @@ const validators = {
     if (!str.match(/^\d{10}$/)) return false;
     str = (`0000${str}`).slice(str.length - 6);
 
-    if (parseInt(str.slice(3, 9), 10) === 0) return false;
+    if (Number.parseInt(str.slice(3, 9), 10) === 0) return false;
 
-    const lastNumber = parseInt(str.slice(9, 10), 10);
+    const lastNumber = Number.parseInt(str.slice(9, 10), 10);
     let sum = 0;
 
     for (let i = 0; i < 9; i++) {
-      sum += parseInt(str.slice(i, i + 1), 10) * (10 - i);
+      sum += Number.parseInt(str.slice(i, i + 1), 10) * (10 - i);
     }
 
     sum %= 11;
@@ -155,7 +155,7 @@ const validators = {
   },
   NO: (str) => {
     const sanitized = str.trim();
-    if (isNaN(Number(sanitized))) return false;
+    if (Number.isNaN(Number(sanitized))) return false;
     if (sanitized.length !== 11) return false;
     if (sanitized === '00000000000') return false;
 
@@ -177,7 +177,7 @@ const validators = {
     // validate check digit
     let sum = 0;
     for (let i = 0; i < 12; i++) {
-      sum += parseInt(str[i], 10) * (13 - i);
+      sum += Number.parseInt(str[i], 10) * (13 - i);
     }
     return str[12] === ((11 - (sum % 11)) % 10).toString();
   },
@@ -273,9 +273,9 @@ const validators = {
     const checkAddressCode = addressCode => includes(provincesAndCities, addressCode);
 
     const checkBirthDayCode = (birDayCode) => {
-      const yyyy = parseInt(birDayCode.substring(0, 4), 10);
-      const mm = parseInt(birDayCode.substring(4, 6), 10);
-      const dd = parseInt(birDayCode.substring(6), 10);
+      const yyyy = Number.parseInt(birDayCode.substring(0, 4), 10);
+      const mm = Number.parseInt(birDayCode.substring(4, 6), 10);
+      const dd = Number.parseInt(birDayCode.substring(6), 10);
       const xdata = new Date(yyyy, mm - 1, dd);
       if (xdata > new Date()) {
         return false;
@@ -291,7 +291,7 @@ const validators = {
 
       let power = 0;
       for (let i = 0; i < 17; i++) {
-        power += parseInt(id17.charAt(i), 10) * parseInt(powers[i], 10);
+        power += Number.parseInt(id17.charAt(i), 10) * Number.parseInt(powers[i], 10);
       }
 
       let mod = power % 11;

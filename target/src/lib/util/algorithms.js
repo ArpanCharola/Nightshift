@@ -11,11 +11,11 @@
 export function iso7064Check(str) {
   let checkvalue = 10;
   for (let i = 0; i < str.length - 1; i++) {
-    checkvalue = (parseInt(str[i], 10) + checkvalue) % 10 === 0 ? (10 * 2) % 11 :
-      (((parseInt(str[i], 10) + checkvalue) % 10) * 2) % 11;
+    checkvalue = (Number.parseInt(str[i], 10) + checkvalue) % 10 === 0 ? (10 * 2) % 11 :
+      (((Number.parseInt(str[i], 10) + checkvalue) % 10) * 2) % 11;
   }
   checkvalue = checkvalue === 1 ? 0 : 11 - checkvalue;
-  return checkvalue === parseInt(str[10], 10);
+  return checkvalue === Number.parseInt(str[10], 10);
 }
 
 /*
@@ -28,15 +28,15 @@ export function luhnCheck(str) {
   let second = false;
   for (let i = str.length - 1; i >= 0; i--) {
     if (second) {
-      const product = parseInt(str[i], 10) * 2;
+      const product = Number.parseInt(str[i], 10) * 2;
       if (product > 9) {
         // sum digits of product and add to checksum
-        checksum += product.toString().split('').map(a => parseInt(a, 10)).reduce((a, b) => a + b, 0);
+        checksum += product.toString().split('').map(a => Number.parseInt(a, 10)).reduce((a, b) => a + b, 0);
       } else {
         checksum += product;
       }
     } else {
-      checksum += parseInt(str[i], 10);
+      checksum += Number.parseInt(str[i], 10);
     }
     second = !second;
   }
@@ -91,7 +91,7 @@ export function verhoeffCheck(str) {
   const str_copy = str.split('').reverse().join('');
   let checksum = 0;
   for (let i = 0; i < str_copy.length; i++) {
-    checksum = d_table[checksum][p_table[i % 8][parseInt(str_copy[i], 10)]];
+    checksum = d_table[checksum][p_table[i % 8][Number.parseInt(str_copy[i], 10)]];
   }
   return checksum === 0;
 }

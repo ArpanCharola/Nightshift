@@ -1,7 +1,7 @@
 import isFloat from './isFloat';
 
 export default function toFloat(str) {
-  if (!isFloat(str)) return NaN;
+  if (!isFloat(str)) return Number.NaN;
 
-  return parseFloat(str);
+  return Number.parseFloat(str);
 }

@@ -9,7 +9,7 @@ export default function isLuhnNumber(str) {
   let shouldDouble;
   for (let i = sanitized.length - 1; i >= 0; i--) {
     digit = sanitized.substring(i, (i + 1));
-    tmpNum = parseInt(digit, 10);
+    tmpNum = Number.parseInt(digit, 10);
     if (shouldDouble) {
       tmpNum *= 2;
       if (tmpNum >= 10) {

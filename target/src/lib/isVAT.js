@@ -9,7 +9,7 @@ const AU = (str) => {
   // @see {@link https://abr.business.gov.au/Help/AbnFormat}
   const weights = [10, 1, 3, 5, 7, 9, 11, 13, 15, 17, 19];
   str = str.replace(/^AU/, '');
-  const ABN = (parseInt(str.slice(0, 1), 10) - 1).toString() + str.slice(1);
+  const ABN = (Number.parseInt(str.slice(0, 1), 10) - 1).toString() + str.slice(1);
   let total = 0;
   for (let i = 0; i < 11; i++) {
     total += weights[i] * ABN.charAt(i);
@@ -40,11 +40,11 @@ const PT = (str) => {
 
   const tin = match[2];
 
-  const checksum = 11 - (algorithms.reverseMultiplyAndSum(tin.split('').slice(0, 8).map(a => parseInt(a, 10)), 9) % 11);
+  const checksum = 11 - (algorithms.reverseMultiplyAndSum(tin.split('').slice(0, 8).map(a => Number.parseInt(a, 10)), 9) % 11);
   if (checksum > 9) {
-    return parseInt(tin[8], 10) === 0;
+    return Number.parseInt(tin[8], 10) === 0;
   }
-  return checksum === parseInt(tin[8], 10);
+  return checksum === Number.parseInt(tin[8], 10);
 };
 
 export const vatMatchers = {

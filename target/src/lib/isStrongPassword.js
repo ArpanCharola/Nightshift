@@ -85,13 +85,13 @@ function scorePassword(analysis, scoringOptions) {
 export default function isStrongPassword(str, options = null) {
   assertString(str);
   const analysis = analyzePassword(str);
-  options = merge(options || {}, defaultOptions);
-  if (options.returnScore) {
-    return scorePassword(analysis, options);
+  const opts = merge(options || {}, defaultOptions);
+  if (opts.returnScore) {
+    return scorePassword(analysis, opts);
   }
-  return analysis.length >= options.minLength
-        && analysis.lowercaseCount >= options.minLowercase
-        && analysis.uppercaseCount >= options.minUppercase
-        && analysis.numberCount >= options.minNumbers
-        && analysis.symbolCount >= options.minSymbols;
+  return analysis.length >= opts.minLength
+        && analysis.lowercaseCount >= opts.minLowercase
+        && analysis.uppercaseCount >= opts.minUppercase
+        && analysis.numberCount >= opts.minNumbers
+        && analysis.symbolCount >= opts.minSymbols;
 }
