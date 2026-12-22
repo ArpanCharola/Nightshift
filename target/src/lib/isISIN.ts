@@ -9,7 +9,7 @@ const isin = /^[A-Z]{2}[0-9A-Z]{9}[0-9]$/;
 // each alpha character is handled as 2 characters within
 // the loop.
 
-export default function isISIN(str) {
+export default function isISIN(str: string): boolean {
   assertString(str);
   if (!isin.test(str)) {
     return false;
@@ -17,10 +17,12 @@ export default function isISIN(str) {
 
   let double = true;
   let sum = 0;
+
   // convert values
   for (let i = str.length - 2; i >= 0; i--) {
-    if (str[i] >= 'A' && str[i] <= 'Z') {
-      const value = str[i].charCodeAt(0) - 55;
+    const ch = str.charAt(i);
+    if (ch >= 'A' && ch <= 'Z') {
+      const value = ch.charCodeAt(0) - 55;
       const lo = value % 10;
       const hi = Math.trunc(value / 10);
       // letters have two digits, so handle the low order
@@ -38,7 +40,7 @@ export default function isISIN(str) {
         double = !double;
       }
     } else {
-      const digit = str[i].charCodeAt(0) - '0'.charCodeAt(0);
+      const digit = ch.charCodeAt(0) - '0'.charCodeAt(0);
       if (double) {
         if (digit >= 5) {
           sum += 1 + ((digit - 5) * 2);
@@ -54,5 +56,5 @@ export default function isISIN(str) {
 
   const check = (Math.trunc(((sum + 9) / 10)) * 10) - sum;
 
-  return +str[str.length - 1] === check;
+  return +str.charAt(str.length - 1) === check;
 }
