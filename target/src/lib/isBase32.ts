@@ -4,15 +4,19 @@ import merge from './util/merge';
 const base32 = /^[A-Z2-7]+=*$/;
 const crockfordBase32 = /^[A-HJKMNP-TV-Z0-9]+$/;
 
-const defaultBase32Options = {
+type IsBase32Options = {
+  crockford?: boolean;
+};
+
+const defaultBase32Options: IsBase32Options = {
   crockford: false,
 };
 
-export default function isBase32(str, options) {
+export default function isBase32(str: string, options?: IsBase32Options): boolean {
   assertString(str);
-  options = merge(options, defaultBase32Options);
+  const opts = merge(options, defaultBase32Options);
 
-  if (options.crockford) {
+  if (opts.crockford) {
     return crockfordBase32.test(str);
   }
 
