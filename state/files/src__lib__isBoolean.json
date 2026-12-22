@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isBoolean.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "8370c260ea5b34ba0883760d59708601ff6cd727",
+  "reported": true
+}
