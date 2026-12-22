@@ -128,3 +128,20 @@
 {"ts":"2026-12-22T19:59:09.733Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.started","node":"f006_merge_land"}
 {"ts":"2026-12-22T19:59:09.751Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.finished","node":"f006_merge_land"}
 {"ts":"2026-12-22T19:59:09.762Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.started","node":"f006_merge_report"}
+{"ts":"2026-12-22T19:59:09.993Z","runId":"run-2026-12-22T19-58-43-444Z","step":"state-commit.failed","file":"src/lib/util/merge.js","error":"git commit -m Save merge crew progress -- state runs :(exclude,glob)**/*.key failed (128): fatal: Unable to create 'D:/Code3/Hackathon/Nightshift/.git/index.lock': File exists.\n\nAnother git process seems to be running in this repository, or the lock file may be stale\n"}
+{"ts":"2026-12-22T19:59:10.000Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.finished","node":"f006_merge_report"}
+{"ts":"2026-12-22T19:59:10.017Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_convert1"}
+{"ts":"2026-12-22T19:59:10.036Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_convert1"}
+{"ts":"2026-12-22T19:59:10.047Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_check1"}
+{"ts":"2026-12-22T19:59:10.065Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_check1"}
+{"ts":"2026-12-22T19:59:10.081Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_convert2"}
+{"ts":"2026-12-22T19:59:10.094Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_convert2"}
+{"ts":"2026-12-22T19:59:10.105Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_check2"}
+{"ts":"2026-12-22T19:59:10.118Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_check2"}
+{"ts":"2026-12-22T19:59:10.130Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_convert3"}
+{"ts":"2026-12-22T19:59:10.144Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_convert3"}
+{"ts":"2026-12-22T19:59:10.167Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_check3"}
+{"ts":"2026-12-22T19:59:10.204Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_check3"}
+{"ts":"2026-12-22T19:59:10.215Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_land"}
+{"ts":"2026-12-22T19:59:10.231Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.finished","node":"f007_multilineRegex_land"}
+{"ts":"2026-12-22T19:59:10.242Z","runId":"run-2026-12-22T19-58-43-444Z","step":"workflow.event","kind":"workflow.step.started","node":"f007_multilineRegex_report"}
