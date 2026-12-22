@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isIMEI.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "45e7c81add90539d4c6abd4fde8274f0d0c1c6cc",
+  "reported": true
+}
