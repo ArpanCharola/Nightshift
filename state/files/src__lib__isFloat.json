@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isFloat.js",
+  "status": "accepted",
+  "attempt": 2,
+  "checkedAttempt": 2,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "e2319765a5b676ea065b1635592b14f3fb2a6baa",
+  "reported": true
+}
