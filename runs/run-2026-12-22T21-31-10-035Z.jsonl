@@ -200,3 +200,21 @@
 {"ts":"2026-12-22T21:31:49.549Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f010_typeOf_land"}
 {"ts":"2026-12-22T21:31:49.562Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f010_typeOf_land"}
 {"ts":"2026-12-22T21:31:49.571Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f010_typeOf_report"}
+{"ts":"2026-12-22T21:31:49.955Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"1ab881f84a48528c330f58a49c5996f867895069","message":"Save typeOf crew progress"}
+{"ts":"2026-12-22T21:31:52.956Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T21:31:52.969Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f010_typeOf_report"}
+{"ts":"2026-12-22T21:31:52.988Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_convert1"}
+{"ts":"2026-12-22T21:31:53.005Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_convert1"}
+{"ts":"2026-12-22T21:31:53.016Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_check1"}
+{"ts":"2026-12-22T21:31:53.028Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_check1"}
+{"ts":"2026-12-22T21:31:53.037Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_convert2"}
+{"ts":"2026-12-22T21:31:53.050Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_convert2"}
+{"ts":"2026-12-22T21:31:53.059Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_check2"}
+{"ts":"2026-12-22T21:31:53.070Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_check2"}
+{"ts":"2026-12-22T21:31:53.079Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_convert3"}
+{"ts":"2026-12-22T21:31:53.092Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_convert3"}
+{"ts":"2026-12-22T21:31:53.100Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_check3"}
+{"ts":"2026-12-22T21:31:53.114Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_check3"}
+{"ts":"2026-12-22T21:31:53.123Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_land"}
+{"ts":"2026-12-22T21:31:53.136Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f011_blacklist_land"}
+{"ts":"2026-12-22T21:31:53.146Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f011_blacklist_report"}
