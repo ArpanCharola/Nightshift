@@ -2,11 +2,15 @@ import assertString from './util/assertString';
 
 const issn = '^\\d{4}-?\\d{3}[\\dX]$';
 
-export default function isISSN(str, options = {}) {
+export type IsISSNOptions = {
+  require_hyphen?: boolean;
+  case_sensitive?: boolean;
+};
+
+export default function isISSN(str: string, options: IsISSNOptions = {}): boolean {
   assertString(str);
-  let testIssn = issn;
-  testIssn = options.require_hyphen ? testIssn.replace('?', '') : testIssn;
-  testIssn = options.case_sensitive ? new RegExp(testIssn) : new RegExp(testIssn, 'i');
+  const pattern = options.require_hyphen ? issn.replace('?', '') : issn;
+  const testIssn = options.case_sensitive ? new RegExp(pattern) : new RegExp(pattern, 'i');
   if (!testIssn.test(str)) {
     return false;
   }
