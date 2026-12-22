@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isISSN.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "1f83e9baeed7748b1d36ae6ff0b55322be06b07e",
+  "reported": true
+}

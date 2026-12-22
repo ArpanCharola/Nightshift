@@ -1278,3 +1278,31 @@
 {"ts":"2026-12-22T22:49:01.148Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f053_isISRC_land"}
 {"ts":"2026-12-22T22:49:01.171Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f053_isISRC_report"}
 {"ts":"2026-12-22T22:49:01.188Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isISRC.js","status":"accepted","attempts":3}
+{"ts":"2026-12-22T22:49:02.432Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"2dd249b0ad768f3b3947a3b03b5bebcffb075fdb","message":"Save isISRC crew progress"}
+{"ts":"2026-12-22T22:49:07.882Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T22:49:07.893Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f053_isISRC_report"}
+{"ts":"2026-12-22T22:49:07.914Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f054_isISSN_convert1"}
+{"ts":"2026-12-22T22:49:08.673Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isISSN.js","counts":{}}
+{"ts":"2026-12-22T22:50:05.143Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isISSN.js","code":0,"ms":56300,"timedOut":false,"limited":false,"transient":false,"tail":"n: shell, allowed once without asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\"\ntirion: completed in 54s, 11 tool calls, 2 failed, 4 files, claude-sonnet-5-5, 182,565 input and 1,916 output tokens, $0.10, session sess_ad4e81311e8d87b3\n"}
+{"ts":"2026-12-22T22:50:05.196Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isISSN.js","attempt":1,"converted":true}
+{"ts":"2026-12-22T22:50:05.201Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f054_isISSN_convert1"}
+{"ts":"2026-12-22T22:50:05.216Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f054_isISSN_check1"}
+{"ts":"2026-12-22T22:50:18.506Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isISSN.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-22T22:50:18.508Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isISSN.js","attempt":1,"passed":true}
+{"ts":"2026-12-22T22:50:18.512Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f054_isISSN_check1"}
+{"ts":"2026-12-22T22:50:18.532Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f054_isISSN_convert2"}
+{"ts":"2026-12-22T22:50:18.550Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f054_isISSN_convert2"}
+{"ts":"2026-12-22T22:50:18.564Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f054_isISSN_check2"}
+{"ts":"2026-12-22T22:50:18.581Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f054_isISSN_check2"}
+{"ts":"2026-12-22T22:50:18.598Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f054_isISSN_convert3"}
+{"ts":"2026-12-22T22:50:18.615Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f054_isISSN_convert3"}
+{"ts":"2026-12-22T22:50:18.630Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f054_isISSN_check3"}
+{"ts":"2026-12-22T22:50:18.651Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f054_isISSN_check3"}
+{"ts":"2026-12-22T22:50:18.668Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f054_isISSN_land"}
+{"ts":"2026-12-22T22:50:19.159Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"1f83e9baeed7748b1d36ae6ff0b55322be06b07e","message":"Convert isISSN to TypeScript"}
+{"ts":"2026-12-22T22:50:21.862Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-22T22:51:04.260Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"1f83e9baeed7748b1d36ae6ff0b55322be06b07e","path":"target/src/lib/isISSN.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-22T22:51:04.265Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isISSN.js","status":"accepted","sha":"1f83e9baeed7748b1d36ae6ff0b55322be06b07e"}
+{"ts":"2026-12-22T22:51:04.283Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f054_isISSN_land"}
+{"ts":"2026-12-22T22:51:04.307Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f054_isISSN_report"}
+{"ts":"2026-12-22T22:51:04.326Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isISSN.js","status":"accepted","attempts":1}
