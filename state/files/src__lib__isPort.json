@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isPort.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "5688986127c458e80232f0bc2435af24c4318e17",
+  "reported": true
+}
