@@ -60,6 +60,11 @@
     "target/src/lib/isLocale.ts",
     "target/src/lib/isLowercase.ts",
     "target/src/lib/isLuhnNumber.ts",
-    "target/src/lib/isMACAddress.ts"
+    "target/src/lib/isMACAddress.ts",
+    "target/src/lib/isMD5.ts",
+    "target/src/lib/isMagnetURI.ts",
+    "target/src/lib/isMailtoURI.ts",
+    "target/src/lib/isMimeType.ts",
+    "target/src/lib/isMobilePhone.ts"
   ]
 }
