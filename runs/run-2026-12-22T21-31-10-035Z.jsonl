@@ -2149,3 +2149,31 @@
 {"ts":"2026-12-23T00:12:18.749Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f083_isUppercase_land"}
 {"ts":"2026-12-23T00:12:18.782Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f083_isUppercase_report"}
 {"ts":"2026-12-23T00:12:18.802Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isUppercase.js","status":"accepted","attempts":1}
+{"ts":"2026-12-23T00:12:20.935Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"3eb7cbb030f56ace2d663ca47354224ab11230dc","message":"Save isUppercase crew progress"}
+{"ts":"2026-12-23T00:12:28.748Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:12:28.760Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f083_isUppercase_report"}
+{"ts":"2026-12-23T00:12:28.788Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f084_isVAT_convert1"}
+{"ts":"2026-12-23T00:12:29.521Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isVAT.js","counts":{}}
+{"ts":"2026-12-23T00:13:44.886Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isVAT.js","code":0,"ms":75196,"timedOut":false,"limited":false,"transient":false,"tail":"dot test/validators.test.js > m.txt 2>&1\"; Select-String m.txt -Pattern 'passing|failing'; Remove-Item m.txt; Select-String src/lib/isVAT.ts -Pattern 'BY:'\ntirion: provider retry 1, stream reconnect, retrying in 0s\ntool: resolve_edit_failure\ntirion: completed in 1m 13s, 13 tool calls, 1 failed, 2 files, claude-sonnet-5-5, 327,732 input and 3,382 output tokens, $0.17, session sess_da334cd67ba329be\n"}
+{"ts":"2026-12-23T00:13:44.935Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isVAT.js","attempt":1,"converted":true}
+{"ts":"2026-12-23T00:13:44.941Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f084_isVAT_convert1"}
+{"ts":"2026-12-23T00:13:44.961Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f084_isVAT_check1"}
+{"ts":"2026-12-23T00:13:56.715Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isVAT.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-23T00:13:56.718Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isVAT.js","attempt":1,"passed":true}
+{"ts":"2026-12-23T00:13:56.724Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f084_isVAT_check1"}
+{"ts":"2026-12-23T00:13:56.746Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f084_isVAT_convert2"}
+{"ts":"2026-12-23T00:13:56.767Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f084_isVAT_convert2"}
+{"ts":"2026-12-23T00:13:56.787Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f084_isVAT_check2"}
+{"ts":"2026-12-23T00:13:56.812Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f084_isVAT_check2"}
+{"ts":"2026-12-23T00:13:56.833Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f084_isVAT_convert3"}
+{"ts":"2026-12-23T00:13:56.858Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f084_isVAT_convert3"}
+{"ts":"2026-12-23T00:13:56.883Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f084_isVAT_check3"}
+{"ts":"2026-12-23T00:13:56.906Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f084_isVAT_check3"}
+{"ts":"2026-12-23T00:13:56.926Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f084_isVAT_land"}
+{"ts":"2026-12-23T00:13:57.292Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"7470fc604d4472b3b988c925dfdb12f8e2e70179","message":"Convert isVAT to TypeScript"}
+{"ts":"2026-12-23T00:13:59.846Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:14:43.088Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"7470fc604d4472b3b988c925dfdb12f8e2e70179","path":"target/src/lib/isVAT.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-23T00:14:43.093Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isVAT.js","status":"accepted","sha":"7470fc604d4472b3b988c925dfdb12f8e2e70179"}
+{"ts":"2026-12-23T00:14:43.105Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f084_isVAT_land"}
+{"ts":"2026-12-23T00:14:43.145Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f084_isVAT_report"}
+{"ts":"2026-12-23T00:14:43.168Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isVAT.js","status":"accepted","attempts":1}

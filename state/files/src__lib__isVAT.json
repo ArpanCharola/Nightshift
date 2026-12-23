@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isVAT.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "7470fc604d4472b3b988c925dfdb12f8e2e70179",
+  "reported": true
+}
