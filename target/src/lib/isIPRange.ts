@@ -5,7 +5,7 @@ const subnetMaybe = /^\d{1,3}$/;
 const v4Subnet = 32;
 const v6Subnet = 128;
 
-export default function isIPRange(str, version = '') {
+export default function isIPRange(str: string, version: string | number = ''): boolean {
   assertString(str);
   const parts = str.split('/');
 
@@ -14,12 +14,14 @@ export default function isIPRange(str, version = '') {
     return false;
   }
 
-  if (!subnetMaybe.test(parts[1])) {
+  const subnet = parts[1];
+
+  if (!subnetMaybe.test(subnet)) {
     return false;
   }
 
   // Disallow preceding 0 i.e. 01, 02, ...
-  if (parts[1].length > 1 && parts[1].startsWith('0')) {
+  if (subnet.length > 1 && subnet.startsWith('0')) {
     return false;
   }
 
@@ -29,7 +31,7 @@ export default function isIPRange(str, version = '') {
   }
 
   // Define valid subnet according to IP's version
-  let expectedSubnet = null;
+  let expectedSubnet: number;
   switch (String(version)) {
     case '4':
       expectedSubnet = v4Subnet;
@@ -43,5 +45,6 @@ export default function isIPRange(str, version = '') {
       expectedSubnet = isIP(parts[0], '6') ? v6Subnet : v4Subnet;
   }
 
-  return parts[1] <= expectedSubnet && parts[1] >= 0;
+  const subnetNumber = Number(subnet);
+  return subnetNumber <= expectedSubnet && subnetNumber >= 0;
 }
