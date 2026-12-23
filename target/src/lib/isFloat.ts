@@ -28,4 +28,4 @@ export default function isFloat(str: string, options?: IsFloatOptions): boolean 
     (!opts.hasOwnProperty('gt') || isNullOrUndefined(opts.gt) || value > Number(opts.gt));
 }
 
-export const locales = Object.keys(decimal);
+export const locales: string[] = Object.keys(decimal);
