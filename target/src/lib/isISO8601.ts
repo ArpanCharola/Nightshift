@@ -1,9 +1,9 @@
 import assertString from './util/assertString';
 
-type IsISO8601Options = {
+export interface IsISO8601Options {
   strict?: boolean;
   strictSeparator?: boolean;
-};
+}
 
 /* eslint-disable max-len */
 // from http://goo.gl/0ejHHW
@@ -28,10 +28,10 @@ const isValidDate = (str: string): boolean => {
   if (!rawMatch) {
     throw new TypeError("Cannot read properties of null (reading 'map')");
   }
-  const match = rawMatch.map(Number);
-  const year = match[1];
-  const month = match[2];
-  const day = match[3];
+  const match: number[] = rawMatch.map(Number);
+  const year: number = match[1];
+  const month: number = match[2];
+  const day: number = match[3];
   const monthString = month ? `0${month}`.slice(-2) : month;
   const dayString = day ? `0${day}`.slice(-2) : day;
 
