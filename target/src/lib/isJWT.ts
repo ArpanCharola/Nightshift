@@ -1,7 +1,7 @@
 import assertString from './util/assertString';
 import isBase64 from './isBase64';
 
-export default function isJWT(str) {
+export default function isJWT(str: string): boolean {
   assertString(str);
 
   const dotSplit = str.split('.');
@@ -11,5 +11,5 @@ export default function isJWT(str) {
     return false;
   }
 
-  return dotSplit.reduce((acc, currElem) => acc && isBase64(currElem, { urlSafe: true }), true);
+  return dotSplit.reduce<boolean>((acc, currElem) => acc && isBase64(currElem, { urlSafe: true }), true);
 }
