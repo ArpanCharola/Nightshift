@@ -6,7 +6,7 @@ import includes from './util/includesArray';
  * corresponding IBAN regular expression
  * Reference: https://en.wikipedia.org/wiki/International_Bank_Account_Number
  */
-const ibanRegexThroughCountryCode: Record<string, RegExp> = {
+const ibanRegexThroughCountryCode: Readonly<Record<string, RegExp>> = {
   AD: /^(AD[0-9]{2})\d{8}[A-Z0-9]{12}$/,
   AE: /^(AE[0-9]{2})\d{3}\d{16}$/,
   AL: /^(AL[0-9]{2})\d{8}[A-Z0-9]{16}$/,
@@ -89,16 +89,16 @@ const ibanRegexThroughCountryCode: Record<string, RegExp> = {
   XK: /^(XK[0-9]{2})\d{16}$/,
 };
 
-type IsIBANOptions = {
-  whitelist?: string[];
-  blacklist?: string[];
-};
+export interface IsIBANOptions {
+  whitelist?: readonly string[];
+  blacklist?: readonly string[];
+}
 
 /**
  * Check if the country codes passed are valid using the
  * ibanRegexThroughCountryCode as a reference
  */
-function hasOnlyValidCountryCodes(countryCodeArray: string[]): boolean {
+function hasOnlyValidCountryCodes(countryCodeArray: readonly string[]): boolean {
   const countryCodeArrayFilteredWithObjectIbanCode = countryCodeArray
     .filter(countryCode => !(countryCode in ibanRegexThroughCountryCode));
 
@@ -113,7 +113,7 @@ function hasOnlyValidCountryCodes(countryCodeArray: string[]): boolean {
  * Basic Bank Account Number (BBAN), up to 30 alphanumeric characters.
  * NOTE: Permitted IBAN characters are: digits [0-9] and the 26 latin alphabetic [A-Z]
  */
-function hasValidIbanFormat(str: string, options: IsIBANOptions): boolean {
+function hasValidIbanFormat(str: string, options: Readonly<IsIBANOptions>): boolean {
   // Strip white spaces and hyphens
   const strippedStr = str.replace(/[\s\-]+/gi, '').toUpperCase();
   const isoCountryCode = strippedStr.slice(0, 2).toUpperCase();
@@ -166,10 +166,10 @@ function hasValidIbanChecksum(str: string): boolean {
   return remainder === 1;
 }
 
-export default function isIBAN(str: string, options: IsIBANOptions = {}): boolean {
+export default function isIBAN(str: string, options: Readonly<IsIBANOptions> = {}): boolean {
   assertString(str);
 
   return hasValidIbanFormat(str, options) && hasValidIbanChecksum(str);
 }
 
-export const locales: string[] = Object.keys(ibanRegexThroughCountryCode);
+export const locales: readonly string[] = Object.keys(ibanRegexThroughCountryCode);
