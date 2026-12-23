@@ -89,6 +89,15 @@
     "target/src/lib/isWhitelisted.ts",
     "target/src/lib/ltrim.ts",
     "target/src/lib/matches.ts",
-    "target/src/lib/normalizeEmail.ts"
+    "target/src/lib/normalizeEmail.ts",
+    "target/src/lib/rtrim.ts",
+    "target/src/lib/stripLow.ts",
+    "target/src/lib/toBoolean.ts",
+    "target/src/lib/toDate.ts",
+    "target/src/lib/toFloat.ts",
+    "target/src/lib/toInt.ts",
+    "target/src/lib/trim.ts",
+    "target/src/lib/unescape.ts",
+    "target/src/lib/util/algorithms.ts"
   ]
 }
