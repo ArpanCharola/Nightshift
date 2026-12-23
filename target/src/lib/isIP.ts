@@ -44,11 +44,11 @@ const IPv6AddressRegExp = new RegExp('^(' +
   `(?::((?::${IPv6SegmentFormat}){0,5}:${IPv4AddressFormat}|(?::${IPv6SegmentFormat}){1,7}|:))` +
   ')(%[0-9a-zA-Z.]{1,})?$');
 
-type IPVersion = string | number;
+export type IPVersion = string | number;
 
-type IsIPOptions = {
-  version?: IPVersion;
-};
+export interface IsIPOptions {
+  readonly version?: IPVersion;
+}
 
 export default function isIP(ipAddress: string, options: IsIPOptions | IPVersion = {}): boolean {
   assertString(ipAddress);
