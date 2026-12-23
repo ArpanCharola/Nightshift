@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isTime.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "552119dd5b60207a3b1e32620861ab2107d2b51b",
+  "reported": true
+}

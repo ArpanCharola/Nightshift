@@ -2035,3 +2035,33 @@
 {"ts":"2026-12-23T00:02:50.607Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f079_isSurrogatePair_land"}
 {"ts":"2026-12-23T00:02:50.640Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f079_isSurrogatePair_report"}
 {"ts":"2026-12-23T00:02:50.658Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isSurrogatePair.js","status":"accepted","attempts":1}
+{"ts":"2026-12-23T00:02:52.754Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"191109fc7eddabab183f000b56cd331d3fc77b79","message":"Save isSurrogatePair crew progress"}
+{"ts":"2026-12-23T00:02:59.725Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:02:59.732Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f079_isSurrogatePair_report"}
+{"ts":"2026-12-23T00:02:59.759Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f080_isTime_convert1"}
+{"ts":"2026-12-23T00:03:00.541Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isTime.js","counts":{}}
+{"ts":"2026-12-23T00:03:31.629Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isTime.js","code":1,"ms":30916,"timedOut":false,"limited":false,"transient":true,"tail":"ailed: provider response interrupted before completion; tool was not executed\ntirion: failed after 28s, 6 tool calls, 4 failed, 2 files, claude-sonnet-5-5, 116,254 input and 200 output tokens, $0.07, session sess_19cd98ae2b7ef2bb\nerror: provider stream failed: Claude Code stopped before it answered · try again; try again\n  next: retry it in the session with `tirion --resume sess_19cd98ae2b7ef2bb`\n"}
+{"ts":"2026-12-23T00:03:31.630Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.transient-wait","file":"src/lib/isTime.js","n":1,"seconds":30}
+{"ts":"2026-12-23T00:04:58.485Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isTime.js","code":0,"ms":56821,"timedOut":false,"limited":false,"transient":false,"tail":"n: shell, allowed once without asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\"\ntirion: completed in 55s, 11 tool calls, 4 failed, 4 files, claude-sonnet-5-5, 187,036 input and 2,034 output tokens, $0.07, session sess_b06c5550718b349b\n"}
+{"ts":"2026-12-23T00:04:58.539Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isTime.js","attempt":1,"converted":true}
+{"ts":"2026-12-23T00:04:58.545Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f080_isTime_convert1"}
+{"ts":"2026-12-23T00:04:58.571Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f080_isTime_check1"}
+{"ts":"2026-12-23T00:05:10.494Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isTime.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-23T00:05:10.496Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isTime.js","attempt":1,"passed":true}
+{"ts":"2026-12-23T00:05:10.501Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f080_isTime_check1"}
+{"ts":"2026-12-23T00:05:10.521Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f080_isTime_convert2"}
+{"ts":"2026-12-23T00:05:10.544Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f080_isTime_convert2"}
+{"ts":"2026-12-23T00:05:10.563Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f080_isTime_check2"}
+{"ts":"2026-12-23T00:05:10.587Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f080_isTime_check2"}
+{"ts":"2026-12-23T00:05:10.605Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f080_isTime_convert3"}
+{"ts":"2026-12-23T00:05:10.629Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f080_isTime_convert3"}
+{"ts":"2026-12-23T00:05:10.652Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f080_isTime_check3"}
+{"ts":"2026-12-23T00:05:10.681Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f080_isTime_check3"}
+{"ts":"2026-12-23T00:05:10.701Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f080_isTime_land"}
+{"ts":"2026-12-23T00:05:11.081Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"552119dd5b60207a3b1e32620861ab2107d2b51b","message":"Convert isTime to TypeScript"}
+{"ts":"2026-12-23T00:05:13.709Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:05:56.518Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"552119dd5b60207a3b1e32620861ab2107d2b51b","path":"target/src/lib/isTime.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-23T00:05:56.523Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isTime.js","status":"accepted","sha":"552119dd5b60207a3b1e32620861ab2107d2b51b"}
+{"ts":"2026-12-23T00:05:56.541Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f080_isTime_land"}
+{"ts":"2026-12-23T00:05:56.585Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f080_isTime_report"}
+{"ts":"2026-12-23T00:05:56.608Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isTime.js","status":"accepted","attempts":1}
