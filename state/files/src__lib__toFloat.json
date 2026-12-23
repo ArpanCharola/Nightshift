@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/toFloat.js",
+  "status": "accepted",
+  "attempt": 2,
+  "checkedAttempt": 2,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "7378a99c4388416020d33f5e17c9be1fdbbf22e8",
+  "reported": true
+}
