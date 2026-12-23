@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isJWT.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "1671bd00c713620a3100338512aa7ce26db92da1",
+  "reported": true
+}
