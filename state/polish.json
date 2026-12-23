@@ -65,6 +65,23 @@
     "target/src/lib/isMagnetURI.ts",
     "target/src/lib/isMailtoURI.ts",
     "target/src/lib/isMimeType.ts",
-    "target/src/lib/isMobilePhone.ts"
+    "target/src/lib/isMobilePhone.ts",
+    "target/src/lib/isMongoId.ts",
+    "target/src/lib/isMultibyte.ts",
+    "target/src/lib/isNumeric.ts",
+    "target/src/lib/isOctal.ts",
+    "target/src/lib/isPassportNumber.ts",
+    "target/src/lib/isPort.ts",
+    "target/src/lib/isPostalCode.ts",
+    "target/src/lib/isRFC3339.ts",
+    "target/src/lib/isRgbColor.ts",
+    "target/src/lib/isSemVer.ts",
+    "target/src/lib/isSlug.ts",
+    "target/src/lib/isSurrogatePair.ts",
+    "target/src/lib/isTaxID.ts",
+    "target/src/lib/isTime.ts",
+    "target/src/lib/isULID.ts",
+    "target/src/lib/isURL.ts",
+    "target/src/lib/isUUID.ts"
   ]
 }
