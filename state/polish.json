@@ -13,6 +13,12 @@
     "target/src/lib/isBIC.ts",
     "target/src/lib/isBase32.ts",
     "target/src/lib/isBase58.ts",
-    "target/src/lib/isBase64.ts"
+    "target/src/lib/isBase64.ts",
+    "target/src/lib/isBefore.ts",
+    "target/src/lib/isBoolean.ts",
+    "target/src/lib/isBtcAddress.ts",
+    "target/src/lib/isByteLength.ts",
+    "target/src/lib/isCreditCard.ts",
+    "target/src/lib/isCurrency.ts"
   ]
 }
