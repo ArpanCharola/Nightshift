@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isDivisibleBy.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "01e22ce064cf467d4718585afeb8816c744bd713",
+  "reported": true
+}
