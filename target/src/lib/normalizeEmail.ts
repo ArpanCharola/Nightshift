@@ -16,7 +16,7 @@ export type NormalizeEmailOptions = {
   icloud_remove_subaddress?: boolean;
 };
 
-const default_normalize_email_options: NormalizeEmailOptions = {
+const default_normalize_email_options: Readonly<Required<NormalizeEmailOptions>> = {
   // The following options apply to all email addresses
   // Lowercases the local part of the email address.
   // Please note this may violate RFC 5321 as per http://stackoverflow.com/a/9808332/192024).
@@ -59,7 +59,7 @@ const default_normalize_email_options: NormalizeEmailOptions = {
 };
 
 // List of domains used by iCloud
-const icloud_domains: string[] = [
+const icloud_domains: readonly string[] = [
   'icloud.com',
   'me.com',
 ];
@@ -68,7 +68,7 @@ const icloud_domains: string[] = [
 // This list is likely incomplete.
 // Partial reference:
 // https://blogs.office.com/2013/04/17/outlook-com-gets-two-step-verification-sign-in-by-alias-and-new-international-domains/
-const outlookdotcom_domains: string[] = [
+const outlookdotcom_domains: readonly string[] = [
   'hotmail.at',
   'hotmail.be',
   'hotmail.ca',
@@ -155,7 +155,7 @@ const outlookdotcom_domains: string[] = [
 
 // List of domains used by Yahoo Mail
 // This list is likely incomplete
-const yahoo_domains: string[] = [
+const yahoo_domains: readonly string[] = [
   'rocketmail.com',
   'yahoo.ca',
   'yahoo.co.uk',
@@ -168,7 +168,7 @@ const yahoo_domains: string[] = [
 ];
 
 // List of domains used by yandex.ru
-const yandex_domains: string[] = [
+const yandex_domains: readonly string[] = [
   'yandex.ru',
   'yandex.ua',
   'yandex.kz',
@@ -194,7 +194,7 @@ export default function normalizeEmail(
   const raw_parts = email.split('@');
   const domain = raw_parts.pop() as string;
   const user = raw_parts.join('@');
-  const parts: string[] = [user, domain];
+  const parts: [string, string] = [user, domain];
 
   // The domain is always lowercased, as it's case-insensitive per RFC 1035
   parts[1] = parts[1].toLowerCase();
