@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isTaxID.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "6c94960ad91efb9f45257b427a834ecff847366d",
+  "reported": true
+}
