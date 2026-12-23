@@ -1,6 +1,6 @@
 import assertString from './util/assertString';
 
-export default function isUppercase(str) {
+export default function isUppercase(str: string): boolean {
   assertString(str);
   return str === str.toUpperCase();
 }
