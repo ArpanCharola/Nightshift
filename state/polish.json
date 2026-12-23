@@ -20,6 +20,11 @@
     "target/src/lib/isByteLength.ts",
     "target/src/lib/isCreditCard.ts",
     "target/src/lib/isCurrency.ts",
-    "target/src/lib/isDecimal.ts"
+    "target/src/lib/isDecimal.ts",
+    "target/src/lib/isDivisibleBy.ts",
+    "target/src/lib/isEAN.ts",
+    "target/src/lib/isEmail.ts",
+    "target/src/lib/isEthereumAddress.ts",
+    "target/src/lib/isFQDN.ts"
   ]
 }
