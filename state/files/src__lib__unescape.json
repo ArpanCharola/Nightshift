@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/unescape.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "d3f481de287da2980d395e4ed9367af4629cd4c0",
+  "reported": true
+}
