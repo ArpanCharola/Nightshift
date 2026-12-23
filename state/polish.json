@@ -46,6 +46,14 @@
     "target/src/lib/isISO4217.ts",
     "target/src/lib/isISO6346.ts",
     "target/src/lib/isISO6391.ts",
-    "target/src/lib/isISO8601.ts"
+    "target/src/lib/isISO8601.ts",
+    "target/src/lib/isISRC.ts",
+    "target/src/lib/isISSN.ts",
+    "target/src/lib/isIdentityCard.ts",
+    "target/src/lib/isIn.ts",
+    "target/src/lib/isInt.ts",
+    "target/src/lib/isJSON.ts",
+    "target/src/lib/isJWT.ts",
+    "target/src/lib/isLatLong.ts"
   ]
 }
