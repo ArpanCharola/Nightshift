@@ -1,6 +1,6 @@
 import assertString from './util/assertString';
 
-export default function unescape(str) {
+export default function unescape(str: string): string {
   assertString(str);
   return (str.replace(/&quot;/g, '"')
     .replace(/&#x27;/g, "'")
