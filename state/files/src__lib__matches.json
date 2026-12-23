@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/matches.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "b0f961b282e92c418ce521eb580c83ec9544faab",
+  "reported": true
+}
