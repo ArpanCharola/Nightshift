@@ -35,6 +35,8 @@
     "target/src/lib/isHexadecimal.ts",
     "target/src/lib/isIBAN.ts",
     "target/src/lib/isIMEI.ts",
-    "target/src/lib/isIP.ts"
+    "target/src/lib/isIP.ts",
+    "target/src/lib/isIPRange.ts",
+    "target/src/lib/isISBN.ts"
   ]
 }
