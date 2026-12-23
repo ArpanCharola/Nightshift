@@ -1,7 +1,7 @@
 import assertString from './util/assertString';
 import merge from './util/merge';
 
-type IsFQDNOptions = {
+export type IsFQDNOptions = {
   require_tld?: boolean;
   allow_underscores?: boolean;
   allow_trailing_dot?: boolean;
@@ -10,7 +10,7 @@ type IsFQDNOptions = {
   ignore_max_length?: boolean;
 };
 
-const default_fqdn_options: IsFQDNOptions = {
+const default_fqdn_options: Readonly<Required<IsFQDNOptions>> = {
   require_tld: true,
   allow_underscores: false,
   allow_trailing_dot: false,
@@ -21,8 +21,8 @@ const default_fqdn_options: IsFQDNOptions = {
 
 export default function isFQDN(str: string, options?: IsFQDNOptions): boolean {
   assertString(str);
-  const opts = merge(options, { ...default_fqdn_options });
-  let value = str;
+  const opts = merge(options, { ...default_fqdn_options }) as Required<IsFQDNOptions>;
+  let value: string = str;
 
   /* Remove the optional trailing dot before checking validity */
   if (opts.allow_trailing_dot && value[value.length - 1] === '.') {
@@ -34,8 +34,8 @@ export default function isFQDN(str: string, options?: IsFQDNOptions): boolean {
     value = value.substring(2);
   }
 
-  const parts = value.split('.');
-  const tld = parts[parts.length - 1];
+  const parts: string[] = value.split('.');
+  const tld: string = parts[parts.length - 1];
 
   if (opts.require_tld) {
     // disallow fqdns without tld
@@ -58,7 +58,7 @@ export default function isFQDN(str: string, options?: IsFQDNOptions): boolean {
     return false;
   }
 
-  return parts.every((part) => {
+  return parts.every((part: string): boolean => {
     if (part.length > 63 && !opts.ignore_max_length) {
       return false;
     }
