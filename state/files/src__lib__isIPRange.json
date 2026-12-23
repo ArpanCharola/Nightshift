@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isIPRange.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "22f31c6af0075b1b74773fca0af9210d256a9ae9",
+  "reported": true
+}
