@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/toBoolean.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "5af7cc42a4026dfb3d9a4e3e7bedf2d5d6bd2d76",
+  "reported": true
+}

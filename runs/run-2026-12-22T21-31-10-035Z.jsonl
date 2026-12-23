@@ -2317,3 +2317,31 @@
 {"ts":"2026-12-23T00:24:19.209Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f089_rtrim_land"}
 {"ts":"2026-12-23T00:24:19.246Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f089_rtrim_report"}
 {"ts":"2026-12-23T00:24:19.267Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/rtrim.js","status":"accepted","attempts":1}
+{"ts":"2026-12-23T00:24:21.655Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"d723c0203ea5308c3700c0c8a8054e36defe23b8","message":"Save rtrim crew progress"}
+{"ts":"2026-12-23T00:24:30.215Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:24:30.224Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f089_rtrim_report"}
+{"ts":"2026-12-23T00:24:30.251Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f090_toBoolean_convert1"}
+{"ts":"2026-12-23T00:24:31.081Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/toBoolean.js","counts":{}}
+{"ts":"2026-12-23T00:25:20.043Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/toBoolean.js","code":0,"ms":48777,"timedOut":false,"limited":false,"transient":false,"tail":"n: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\ntirion: completed in 46s, 11 tool calls, 3 failed, 3 files, claude-sonnet-5-5, 173,551 input and 1,425 output tokens, $0.08, session sess_4e3e9a2dfb06b176\n"}
+{"ts":"2026-12-23T00:25:20.092Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/toBoolean.js","attempt":1,"converted":true}
+{"ts":"2026-12-23T00:25:20.097Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f090_toBoolean_convert1"}
+{"ts":"2026-12-23T00:25:20.117Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f090_toBoolean_check1"}
+{"ts":"2026-12-23T00:25:31.665Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/toBoolean.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-23T00:25:31.667Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/toBoolean.js","attempt":1,"passed":true}
+{"ts":"2026-12-23T00:25:31.672Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f090_toBoolean_check1"}
+{"ts":"2026-12-23T00:25:31.694Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f090_toBoolean_convert2"}
+{"ts":"2026-12-23T00:25:31.718Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f090_toBoolean_convert2"}
+{"ts":"2026-12-23T00:25:31.738Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f090_toBoolean_check2"}
+{"ts":"2026-12-23T00:25:31.765Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f090_toBoolean_check2"}
+{"ts":"2026-12-23T00:25:31.787Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f090_toBoolean_convert3"}
+{"ts":"2026-12-23T00:25:31.907Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f090_toBoolean_convert3"}
+{"ts":"2026-12-23T00:25:31.933Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f090_toBoolean_check3"}
+{"ts":"2026-12-23T00:25:31.957Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f090_toBoolean_check3"}
+{"ts":"2026-12-23T00:25:32.020Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f090_toBoolean_land"}
+{"ts":"2026-12-23T00:25:32.484Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"5af7cc42a4026dfb3d9a4e3e7bedf2d5d6bd2d76","message":"Convert toBoolean to TypeScript"}
+{"ts":"2026-12-23T00:25:35.280Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:26:17.554Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"5af7cc42a4026dfb3d9a4e3e7bedf2d5d6bd2d76","path":"target/src/lib/toBoolean.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-23T00:26:17.559Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/toBoolean.js","status":"accepted","sha":"5af7cc42a4026dfb3d9a4e3e7bedf2d5d6bd2d76"}
+{"ts":"2026-12-23T00:26:17.575Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f090_toBoolean_land"}
+{"ts":"2026-12-23T00:26:17.608Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f090_toBoolean_report"}
+{"ts":"2026-12-23T00:26:17.628Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/toBoolean.js","status":"accepted","attempts":1}
