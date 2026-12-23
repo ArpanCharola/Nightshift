@@ -1,7 +1,7 @@
 import assertString from './util/assertString';
 
 // from https://en.wikipedia.org/wiki/ISO_4217
-const validISO4217CurrencyCodes = new Set<string>([
+const validISO4217CurrencyCodes: ReadonlySet<string> = new Set<string>([
   'AED', 'AFN', 'ALL', 'AMD', 'ANG', 'AOA', 'ARS', 'AUD', 'AWG', 'AZN',
   'BAM', 'BBD', 'BDT', 'BGN', 'BHD', 'BIF', 'BMD', 'BND', 'BOB', 'BOV', 'BRL', 'BSD', 'BTN', 'BWP', 'BYN', 'BZD',
   'CAD', 'CDF', 'CHE', 'CHF', 'CHW', 'CLF', 'CLP', 'CNY', 'COP', 'COU', 'CRC', 'CUP', 'CVE', 'CZK',
@@ -35,4 +35,4 @@ export default function isISO4217(str: string): boolean {
   return validISO4217CurrencyCodes.has(str.toUpperCase());
 }
 
-export const CurrencyCodes = validISO4217CurrencyCodes;
+export const CurrencyCodes: ReadonlySet<string> = validISO4217CurrencyCodes;
