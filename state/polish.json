@@ -104,6 +104,9 @@
     "target/src/lib/util/includesArray.ts",
     "target/src/lib/util/includesString.ts",
     "target/src/lib/util/merge.ts",
-    "target/src/lib/util/multilineRegex.ts"
+    "target/src/lib/util/multilineRegex.ts",
+    "target/src/lib/util/nullUndefinedCheck.ts",
+    "target/src/lib/util/typeOf.ts",
+    "target/src/lib/whitelist.ts"
   ]
 }
