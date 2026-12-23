@@ -25,6 +25,7 @@
     "target/src/lib/isEAN.ts",
     "target/src/lib/isEmail.ts",
     "target/src/lib/isEthereumAddress.ts",
-    "target/src/lib/isFQDN.ts"
+    "target/src/lib/isFQDN.ts",
+    "target/src/lib/isFloat.ts"
   ]
 }

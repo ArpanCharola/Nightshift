@@ -3103,3 +3103,11 @@
 {"ts":"2026-12-23T01:36:17.181Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
 {"ts":"2026-12-23T01:36:59.840Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"bdf932a23a609d9cd3d461a0bcf16832138b844f","path":"target/src/lib/isFQDN.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
 {"ts":"2026-12-23T01:36:59.841Z","runId":"run-2026-12-22T21-31-10-035Z","step":"type-review.result","path":"target/src/lib/isFQDN.ts","outcome":"committed","sha":"bdf932a23a609d9cd3d461a0bcf16832138b844f","regressions":[]}
+{"ts":"2026-12-23T01:37:00.221Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"a780097a801ee1dbb548d67dec89b201592b6cb4","message":"Save polish crew progress"}
+{"ts":"2026-12-23T01:37:02.936Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T01:37:02.938Z","runId":"run-2026-12-22T21-31-10-035Z","step":"type-review.start","path":"target/src/lib/isFloat.ts"}
+{"ts":"2026-12-23T01:37:26.791Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isFloat.ts","code":0,"ms":23851,"timedOut":false,"limited":false,"transient":false,"tail":"exist.\ntool: shell, node ../node_modules/typescript/bin/tsc --noEmit -p .\ntool: shell, node ../node_modules/typescript/bin/tsc --noEmit -p ., failed: exit 2\ntool: shell, node ../node_modules/typescript/bin/tsc --noEmit -p . --ignoreDeprecations 6.0\ntirion: completed in 21s, 7 tool calls, 3 failed, 1 file, claude-sonnet-5-5, 139,593 input and 938 output tokens, $0.06, session sess_03cabb7b5d03935d\n"}
+{"ts":"2026-12-23T01:37:38.996Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"a1eb0dcb3a936722d9295c9faf2bc3672069e683","message":"Tighten types in isFloat"}
+{"ts":"2026-12-23T01:37:41.750Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T01:38:44.875Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"a1eb0dcb3a936722d9295c9faf2bc3672069e683","path":"target/src/lib/isFloat.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-23T01:38:44.876Z","runId":"run-2026-12-22T21-31-10-035Z","step":"type-review.result","path":"target/src/lib/isFloat.ts","outcome":"committed","sha":"a1eb0dcb3a936722d9295c9faf2bc3672069e683","regressions":[]}
