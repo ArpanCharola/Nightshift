@@ -177,13 +177,15 @@ phones['fr-CH'] = phones['de-CH'];
 phones['it-CH'] = phones['fr-CH'];
 phones['en-CM'] = phones['fr-CM'];
 
-type IsMobilePhoneOptions = {
+export interface IsMobilePhoneOptions {
   strictMode?: boolean;
-};
+}
+
+export type MobilePhoneLocaleInput = string | string[];
 
 export default function isMobilePhone(
   str: string,
-  locale?: string | string[],
+  locale?: MobilePhoneLocaleInput,
   options?: IsMobilePhoneOptions,
 ): boolean {
   assertString(str);
@@ -220,4 +222,4 @@ export default function isMobilePhone(
   throw new Error(`Invalid locale '${locale}'`);
 }
 
-export const locales = Object.keys(phones);
+export const locales: string[] = Object.keys(phones);
