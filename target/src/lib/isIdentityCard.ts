@@ -2,11 +2,13 @@ import assertString from './util/assertString';
 import includes from './util/includesArray';
 import isInt from './isInt';
 
-const validators = {
+type Validator = (str: string) => boolean;
+
+const validators: Record<string, Validator> = {
   PL: (str) => {
     assertString(str);
 
-    const weightOfDigits = {
+    const weightOfDigits: Record<number, number> = {
       1: 1,
       2: 3,
       3: 7,
@@ -40,7 +42,7 @@ const validators = {
 
     const DNI = /^[0-9X-Z][0-9]{7}[TRWAGMYFPDXBNJZSQVHLCKE]$/;
 
-    const charsValue = {
+    const charsValue: Record<string, number> = {
       X: 0,
       Y: 1,
       Z: 2,
@@ -60,9 +62,9 @@ const validators = {
     }
 
     // validate the control digit
-    const number = sanitized.slice(0, -1).replace(/[X,Y,Z]/g, char => charsValue[char]);
+    const number = sanitized.slice(0, -1).replace(/[X,Y,Z]/g, char => String(charsValue[char]));
 
-    return sanitized.endsWith(controlDigits[number % 23]);
+    return sanitized.endsWith(controlDigits[Number(number) % 23]);
   },
   FI: (str) => {
     // https://dvv.fi/en/personal-identity-code#:~:text=control%20character%20for%20a-,personal,-identity%20code%20calculated
@@ -88,7 +90,7 @@ const validators = {
     const DNI = /^[1-9]\d{3}\s?\d{4}\s?\d{4}$/;
 
     // multiplication table
-    const d = [
+    const d: number[][] = [
       [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
       [1, 2, 3, 4, 0, 6, 7, 8, 9, 5],
       [2, 3, 4, 0, 1, 7, 8, 9, 5, 6],
@@ -102,7 +104,7 @@ const validators = {
     ];
 
     // permutation table
-    const p = [
+    const p: number[][] = [
       [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
       [1, 5, 7, 6, 2, 8, 3, 0, 9, 4],
       [5, 8, 0, 3, 7, 9, 6, 1, 4, 2],
@@ -121,7 +123,7 @@ const validators = {
       return false;
     }
     let c = 0;
-    let invertedArray = sanitized.replace(/\s/g, '').split('').map(Number).reverse();
+    const invertedArray = sanitized.replace(/\s/g, '').split('').map(Number).reverse();
 
     invertedArray.forEach((val, i) => {
       c = d[c][p[(i % 8)][val]];
@@ -161,10 +163,10 @@ const validators = {
 
     // https://no.wikipedia.org/wiki/F%C3%B8dselsnummer
     const f = sanitized.split('').map(Number);
-    let k1 = (11 - (((3 * f[0]) + (7 * f[1]) + (6 * f[2])
+    const k1 = (11 - (((3 * f[0]) + (7 * f[1]) + (6 * f[2])
       + (1 * f[3]) + (8 * f[4]) + (9 * f[5]) + (4 * f[6])
       + (5 * f[7]) + (2 * f[8])) % 11)) % 11;
-    let k2 = (11 - (((5 * f[0]) + (4 * f[1]) + (3 * f[2])
+    const k2 = (11 - (((5 * f[0]) + (4 * f[1]) + (3 * f[2])
       + (2 * f[3]) + (7 * f[4]) + (6 * f[5]) + (5 * f[6])
       + (4 * f[7]) + (3 * f[8]) + (2 * k1)) % 11)) % 11;
 
@@ -202,8 +204,8 @@ const validators = {
 
     const id = sanitized;
 
-    let sum = 0,
-      incNum;
+    let sum = 0;
+    let incNum: number;
     for (let i = 0; i < id.length; i++) {
       incNum = Number(id[i]) * ((i % 2) + 1); // Multiply number by 1 or 2
       sum += incNum > 9 ? incNum - 9 : incNum; // Sum the digits up and add to total
@@ -270,9 +272,9 @@ const validators = {
 
     const parityBit = ['1', '0', 'X', '9', '8', '7', '6', '5', '4', '3', '2'];
 
-    const checkAddressCode = addressCode => includes(provincesAndCities, addressCode);
+    const checkAddressCode = (addressCode: string): boolean => includes(provincesAndCities, addressCode);
 
-    const checkBirthDayCode = (birDayCode) => {
+    const checkBirthDayCode = (birDayCode: string): boolean => {
       const yyyy = Number.parseInt(birDayCode.substring(0, 4), 10);
       const mm = Number.parseInt(birDayCode.substring(4, 6), 10);
       const dd = Number.parseInt(birDayCode.substring(6), 10);
@@ -286,47 +288,47 @@ const validators = {
       return false;
     };
 
-    const getParityBit = (idCardNo) => {
-      let id17 = idCardNo.substring(0, 17);
+    const getParityBit = (idCardNo: string): string => {
+      const id17 = idCardNo.substring(0, 17);
 
       let power = 0;
       for (let i = 0; i < 17; i++) {
         power += Number.parseInt(id17.charAt(i), 10) * Number.parseInt(powers[i], 10);
       }
 
-      let mod = power % 11;
+      const mod = power % 11;
       return parityBit[mod];
     };
 
-    const checkParityBit = idCardNo => getParityBit(idCardNo) === idCardNo.charAt(17).toUpperCase();
+    const checkParityBit = (idCardNo: string): boolean => getParityBit(idCardNo) === idCardNo.charAt(17).toUpperCase();
 
 
-    const check15IdCardNo = (idCardNo) => {
+    const check15IdCardNo = (idCardNo: string): boolean => {
       let check = /^[1-9]\d{7}((0[1-9])|(1[0-2]))((0[1-9])|([1-2][0-9])|(3[0-1]))\d{3}$/.test(idCardNo);
       if (!check) return false;
-      let addressCode = idCardNo.substring(0, 2);
+      const addressCode = idCardNo.substring(0, 2);
       check = checkAddressCode(addressCode);
       if (!check) return false;
-      let birDayCode = `19${idCardNo.substring(6, 12)}`;
+      const birDayCode = `19${idCardNo.substring(6, 12)}`;
       check = checkBirthDayCode(birDayCode);
       if (!check) return false;
       return true;
     };
 
-    const check18IdCardNo = (idCardNo) => {
+    const check18IdCardNo = (idCardNo: string): boolean => {
       let check = /^[1-9]\d{5}[1-9]\d{3}((0[1-9])|(1[0-2]))((0[1-9])|([1-2][0-9])|(3[0-1]))\d{3}(\d|x|X)$/.test(idCardNo);
       if (!check) return false;
-      let addressCode = idCardNo.substring(0, 2);
+      const addressCode = idCardNo.substring(0, 2);
       check = checkAddressCode(addressCode);
       if (!check) return false;
-      let birDayCode = idCardNo.substring(6, 14);
+      const birDayCode = idCardNo.substring(6, 14);
       check = checkBirthDayCode(birDayCode);
       if (!check) return false;
       return checkParityBit(idCardNo);
     };
 
-    const checkIdCardNo = (idCardNo) => {
-      let check = /^\d{15}|(\d{17}(\d|x|X))$/.test(idCardNo);
+    const checkIdCardNo = (idCardNo: string): boolean => {
+      const check = /^\d{15}|(\d{17}(\d|x|X))$/.test(idCardNo);
       if (!check) return false;
       if (idCardNo.length === 15) {
         return check15IdCardNo(idCardNo);
@@ -352,14 +354,14 @@ const validators = {
     if (str.length === 8) str = `3${str}`;
     let checkSumVal = 0;
     for (let i = 0; i <= 7; i++) {
-      let convertedChar;
+      let convertedChar: number;
       if (!regexIsDigit.test(str[i])) convertedChar = (str[i].charCodeAt(0) - 55) % 11;
-      else convertedChar = str[i];
+      else convertedChar = Number(str[i]);
       checkSumVal += (convertedChar * (9 - i));
     }
     checkSumVal %= 11;
 
-    let checkSumConverted;
+    let checkSumConverted: string;
     if (checkSumVal === 0) checkSumConverted = '0';
     else if (checkSumVal === 1) checkSumConverted = 'A';
     else checkSumConverted = String(11 - checkSumVal);
@@ -367,7 +369,7 @@ const validators = {
     return false;
   },
   'zh-TW': (str) => {
-    const ALPHABET_CODES = {
+    const ALPHABET_CODES: Record<string, number> = {
       A: 10,
       B: 11,
       C: 12,
@@ -400,19 +402,15 @@ const validators = {
 
     if (!/^[A-Z][0-9]{9}$/.test(sanitized)) return false;
 
-    return Array.from(sanitized).reduce((sum, number, index) => {
-      if (index === 0) {
-        const code = ALPHABET_CODES[number];
+    // The regex guarantees exactly 10 characters: a letter then 9 digits.
+    const code = ALPHABET_CODES[sanitized[0]];
+    let sum = ((code % 10) * 9) + Math.floor(code / 10);
 
-        return ((code % 10) * 9) + Math.floor(code / 10);
-      }
+    for (let index = 1; index < 9; index++) {
+      sum += Number(sanitized[index]) * (9 - index);
+    }
 
-      if (index === 9) {
-        return ((10 - (sum % 10)) - Number(number)) % 10 === 0;
-      }
-
-      return sum + (Number(number) * (9 - index));
-    }, 0);
+    return ((10 - (sum % 10)) - Number(sanitized[9])) % 10 === 0;
   },
   PK: (str) => {
     // Pakistani National Identity Number CNIC is 13 digits
@@ -426,7 +424,7 @@ const validators = {
   },
 };
 
-export default function isIdentityCard(str, locale) {
+export default function isIdentityCard(str: string, locale: string): boolean {
   assertString(str);
   if (locale in validators) {
     return validators[locale](str);
@@ -434,7 +432,7 @@ export default function isIdentityCard(str, locale) {
     for (const key in validators) {
       // https://github.com/gotwarlost/istanbul/blob/master/ignoring-code-for-coverage.md#ignoring-code-for-coverage-purposes
       // istanbul ignore else
-      if (validators.hasOwnProperty(key)) {
+      if (Object.prototype.hasOwnProperty.call(validators, key)) {
         const validator = validators[key];
         if (validator(str)) {
           return true;
