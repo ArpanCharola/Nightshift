@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isIdentityCard.js",
+  "status": "accepted",
+  "attempt": 2,
+  "checkedAttempt": 2,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "3d617bce7a877a6e99b377483af978aeae3623c3",
+  "reported": true
+}
