@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isEmail.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "f3f4bd131446159849dadf9b2efce927f911cd6b",
+  "reported": true
+}

@@ -2569,3 +2569,31 @@
 {"ts":"2026-12-23T00:42:35.698Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f098_isCreditCard_land"}
 {"ts":"2026-12-23T00:42:35.754Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f098_isCreditCard_report"}
 {"ts":"2026-12-23T00:42:35.789Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isCreditCard.js","status":"accepted","attempts":1}
+{"ts":"2026-12-23T00:42:38.611Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"cc934b7659faee4c8f91bcc3dbcb9ccef6809529","message":"Save isCreditCard crew progress"}
+{"ts":"2026-12-23T00:42:48.638Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:42:48.649Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f098_isCreditCard_report"}
+{"ts":"2026-12-23T00:42:48.684Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f099_isEmail_convert1"}
+{"ts":"2026-12-23T00:42:49.496Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isEmail.js","counts":{}}
+{"ts":"2026-12-23T00:43:48.617Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isEmail.js","code":0,"ms":58958,"timedOut":false,"limited":false,"transient":false,"tail":"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\"\ntirion: completed in 57s, 12 tool calls, 6 files, claude-sonnet-5-5, 185,252 input and 4,915 output tokens, $0.15, session sess_25f0d7c645ceab95\n"}
+{"ts":"2026-12-23T00:43:48.676Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isEmail.js","attempt":1,"converted":true}
+{"ts":"2026-12-23T00:43:48.681Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f099_isEmail_convert1"}
+{"ts":"2026-12-23T00:43:48.704Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f099_isEmail_check1"}
+{"ts":"2026-12-23T00:44:02.309Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isEmail.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-23T00:44:02.311Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isEmail.js","attempt":1,"passed":true}
+{"ts":"2026-12-23T00:44:02.315Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f099_isEmail_check1"}
+{"ts":"2026-12-23T00:44:02.338Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f099_isEmail_convert2"}
+{"ts":"2026-12-23T00:44:02.363Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f099_isEmail_convert2"}
+{"ts":"2026-12-23T00:44:02.385Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f099_isEmail_check2"}
+{"ts":"2026-12-23T00:44:02.411Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f099_isEmail_check2"}
+{"ts":"2026-12-23T00:44:02.435Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f099_isEmail_convert3"}
+{"ts":"2026-12-23T00:44:02.465Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f099_isEmail_convert3"}
+{"ts":"2026-12-23T00:44:02.491Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f099_isEmail_check3"}
+{"ts":"2026-12-23T00:44:02.519Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f099_isEmail_check3"}
+{"ts":"2026-12-23T00:44:02.543Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f099_isEmail_land"}
+{"ts":"2026-12-23T00:44:02.943Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"f3f4bd131446159849dadf9b2efce927f911cd6b","message":"Convert isEmail to TypeScript"}
+{"ts":"2026-12-23T00:44:05.810Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:44:47.356Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"f3f4bd131446159849dadf9b2efce927f911cd6b","path":"target/src/lib/isEmail.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-23T00:44:47.361Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isEmail.js","status":"accepted","sha":"f3f4bd131446159849dadf9b2efce927f911cd6b"}
+{"ts":"2026-12-23T00:44:47.376Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f099_isEmail_land"}
+{"ts":"2026-12-23T00:44:47.408Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f099_isEmail_report"}
+{"ts":"2026-12-23T00:44:47.430Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isEmail.js","status":"accepted","attempts":1}
