@@ -98,6 +98,12 @@
     "target/src/lib/toInt.ts",
     "target/src/lib/trim.ts",
     "target/src/lib/unescape.ts",
-    "target/src/lib/util/algorithms.ts"
+    "target/src/lib/util/algorithms.ts",
+    "target/src/lib/util/assertString.ts",
+    "target/src/lib/util/checkHost.ts",
+    "target/src/lib/util/includesArray.ts",
+    "target/src/lib/util/includesString.ts",
+    "target/src/lib/util/merge.ts",
+    "target/src/lib/util/multilineRegex.ts"
   ]
 }
