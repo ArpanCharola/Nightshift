@@ -19,6 +19,7 @@
     "target/src/lib/isBtcAddress.ts",
     "target/src/lib/isByteLength.ts",
     "target/src/lib/isCreditCard.ts",
-    "target/src/lib/isCurrency.ts"
+    "target/src/lib/isCurrency.ts",
+    "target/src/lib/isDecimal.ts"
   ]
 }
