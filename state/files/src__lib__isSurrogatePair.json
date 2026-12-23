@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isSurrogatePair.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "e352386edffba29480174bdbb45c762c9b58dceb",
+  "reported": true
+}
