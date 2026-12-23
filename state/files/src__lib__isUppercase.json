@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isUppercase.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "f8504690bb4227ed787f724f3dc9ad360ac5dc04",
+  "reported": true
+}
