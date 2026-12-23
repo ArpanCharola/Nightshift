@@ -1,6 +1,22 @@
 import merge from './util/merge';
 
-const default_normalize_email_options = {
+export type NormalizeEmailOptions = {
+  all_lowercase?: boolean;
+  gmail_lowercase?: boolean;
+  gmail_remove_dots?: boolean;
+  gmail_remove_subaddress?: boolean;
+  gmail_convert_googlemaildotcom?: boolean;
+  outlookdotcom_lowercase?: boolean;
+  outlookdotcom_remove_subaddress?: boolean;
+  yahoo_lowercase?: boolean;
+  yahoo_remove_subaddress?: boolean;
+  yandex_lowercase?: boolean;
+  yandex_convert_yandexru?: boolean;
+  icloud_lowercase?: boolean;
+  icloud_remove_subaddress?: boolean;
+};
+
+const default_normalize_email_options: NormalizeEmailOptions = {
   // The following options apply to all email addresses
   // Lowercases the local part of the email address.
   // Please note this may violate RFC 5321 as per http://stackoverflow.com/a/9808332/192024).
@@ -43,7 +59,7 @@ const default_normalize_email_options = {
 };
 
 // List of domains used by iCloud
-const icloud_domains = [
+const icloud_domains: string[] = [
   'icloud.com',
   'me.com',
 ];
@@ -52,7 +68,7 @@ const icloud_domains = [
 // This list is likely incomplete.
 // Partial reference:
 // https://blogs.office.com/2013/04/17/outlook-com-gets-two-step-verification-sign-in-by-alias-and-new-international-domains/
-const outlookdotcom_domains = [
+const outlookdotcom_domains: string[] = [
   'hotmail.at',
   'hotmail.be',
   'hotmail.ca',
@@ -139,7 +155,7 @@ const outlookdotcom_domains = [
 
 // List of domains used by Yahoo Mail
 // This list is likely incomplete
-const yahoo_domains = [
+const yahoo_domains: string[] = [
   'rocketmail.com',
   'yahoo.ca',
   'yahoo.co.uk',
@@ -152,7 +168,7 @@ const yahoo_domains = [
 ];
 
 // List of domains used by yandex.ru
-const yandex_domains = [
+const yandex_domains: string[] = [
   'yandex.ru',
   'yandex.ua',
   'yandex.kz',
@@ -162,80 +178,83 @@ const yandex_domains = [
 ];
 
 // replace single dots, but not multiple consecutive dots
-function dotsReplacer(match) {
+function dotsReplacer(match: string): string {
   if (match.length > 1) {
     return match;
   }
   return '';
 }
 
-export default function normalizeEmail(email, options) {
-  options = merge(options, default_normalize_email_options);
+export default function normalizeEmail(
+  email: string,
+  options?: NormalizeEmailOptions | null,
+): string | false {
+  const opts = merge(options, default_normalize_email_options) as NormalizeEmailOptions;
 
   const raw_parts = email.split('@');
-  const domain = raw_parts.pop();
+  const domain = raw_parts.pop() as string;
   const user = raw_parts.join('@');
-  const parts = [user, domain];
+  const parts: string[] = [user, domain];
 
   // The domain is always lowercased, as it's case-insensitive per RFC 1035
   parts[1] = parts[1].toLowerCase();
 
   if (parts[1] === 'gmail.com' || parts[1] === 'googlemail.com') {
     // Address is GMail
-    if (options.gmail_remove_subaddress) {
+    if (opts.gmail_remove_subaddress) {
       parts[0] = parts[0].split('+')[0];
     }
-    if (options.gmail_remove_dots) {
+    if (opts.gmail_remove_dots) {
       // this does not replace consecutive dots like example..email@gmail.com
       parts[0] = parts[0].replace(/\.+/g, dotsReplacer);
     }
     if (!parts[0].length) {
       return false;
     }
-    if (options.all_lowercase || options.gmail_lowercase) {
+    if (opts.all_lowercase || opts.gmail_lowercase) {
       parts[0] = parts[0].toLowerCase();
     }
-    parts[1] = options.gmail_convert_googlemaildotcom ? 'gmail.com' : parts[1];
+    parts[1] = opts.gmail_convert_googlemaildotcom ? 'gmail.com' : parts[1];
   } else if (icloud_domains.indexOf(parts[1]) >= 0) {
     // Address is iCloud
-    if (options.icloud_remove_subaddress) {
+    if (opts.icloud_remove_subaddress) {
       parts[0] = parts[0].split('+')[0];
     }
     if (!parts[0].length) {
       return false;
     }
-    if (options.all_lowercase || options.icloud_lowercase) {
+    if (opts.all_lowercase || opts.icloud_lowercase) {
       parts[0] = parts[0].toLowerCase();
     }
   } else if (outlookdotcom_domains.indexOf(parts[1]) >= 0) {
     // Address is Outlook.com
-    if (options.outlookdotcom_remove_subaddress) {
+    if (opts.outlookdotcom_remove_subaddress) {
       parts[0] = parts[0].split('+')[0];
     }
     if (!parts[0].length) {
       return false;
     }
-    if (options.all_lowercase || options.outlookdotcom_lowercase) {
+    if (opts.all_lowercase || opts.outlookdotcom_lowercase) {
       parts[0] = parts[0].toLowerCase();
     }
   } else if (yahoo_domains.indexOf(parts[1]) >= 0) {
     // Address is Yahoo
-    if (options.yahoo_remove_subaddress) {
-      let components = parts[0].split('-');
+    if (opts.yahoo_remove_subaddress) {
+      const components = parts[0].split('-');
       parts[0] = (components.length > 1) ? components.slice(0, -1).join('-') : components[0];
     }
     if (!parts[0].length) {
       return false;
     }
-    if (options.all_lowercase || options.yahoo_lowercase) {
+    if (opts.all_lowercase || opts.yahoo_lowercase) {
       parts[0] = parts[0].toLowerCase();
     }
   } else if (yandex_domains.indexOf(parts[1]) >= 0) {
-    if (options.all_lowercase || options.yandex_lowercase) {
+    if (opts.all_lowercase || opts.yandex_lowercase) {
       parts[0] = parts[0].toLowerCase();
     }
-    parts[1] = options.yandex_convert_yandexru ? 'yandex.ru' : parts[1];
-  } else if (options.all_lowercase) {
+    parts[1] = opts.yandex_convert_yandexru ? 'yandex.ru' : parts[1];
+  } else if (opts.all_lowercase) {
     // Any other address
     parts[0] = parts[0].toLowerCase();
   }
