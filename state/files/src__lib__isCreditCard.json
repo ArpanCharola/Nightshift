@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isCreditCard.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "78ac901f07eddadb55dbb4a737a7ee85986a7193",
+  "reported": true
+}
