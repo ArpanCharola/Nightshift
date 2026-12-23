@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isURL.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "b39fa8ed98745f04b4bb12827b75a85db1f32fa1",
+  "reported": true
+}
