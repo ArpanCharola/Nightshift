@@ -44,6 +44,8 @@
     "target/src/lib/isISO31661Alpha3.ts",
     "target/src/lib/isISO31661Numeric.ts",
     "target/src/lib/isISO4217.ts",
-    "target/src/lib/isISO6346.ts"
+    "target/src/lib/isISO6346.ts",
+    "target/src/lib/isISO6391.ts",
+    "target/src/lib/isISO8601.ts"
   ]
 }
