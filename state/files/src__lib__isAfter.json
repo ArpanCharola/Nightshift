@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isAfter.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "25998642489870e201c7179f843fa7b0040a27c5",
+  "reported": true
+}
