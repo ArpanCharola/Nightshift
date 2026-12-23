@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/trim.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "83097772919915abcef20ec8c1feb8fa303513b3",
+  "reported": true
+}
