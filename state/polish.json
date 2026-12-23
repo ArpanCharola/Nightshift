@@ -26,6 +26,10 @@
     "target/src/lib/isEmail.ts",
     "target/src/lib/isEthereumAddress.ts",
     "target/src/lib/isFQDN.ts",
-    "target/src/lib/isFloat.ts"
+    "target/src/lib/isFloat.ts",
+    "target/src/lib/isFullWidth.ts",
+    "target/src/lib/isHSL.ts",
+    "target/src/lib/isHalfWidth.ts",
+    "target/src/lib/isHash.ts"
   ]
 }
