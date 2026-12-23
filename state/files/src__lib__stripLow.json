@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/stripLow.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "86fdf20efac3c16c1915f10e26393b803b4c9d34",
+  "reported": true
+}
