@@ -37,6 +37,12 @@
     "target/src/lib/isIMEI.ts",
     "target/src/lib/isIP.ts",
     "target/src/lib/isIPRange.ts",
-    "target/src/lib/isISBN.ts"
+    "target/src/lib/isISBN.ts",
+    "target/src/lib/isISIN.ts",
+    "target/src/lib/isISO15924.ts",
+    "target/src/lib/isISO31661Alpha2.ts",
+    "target/src/lib/isISO31661Alpha3.ts",
+    "target/src/lib/isISO31661Numeric.ts",
+    "target/src/lib/isISO4217.ts"
   ]
 }
