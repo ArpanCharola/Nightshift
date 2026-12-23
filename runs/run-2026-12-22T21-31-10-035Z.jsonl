@@ -2261,3 +2261,31 @@
 {"ts":"2026-12-23T00:20:07.180Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f087_matches_land"}
 {"ts":"2026-12-23T00:20:07.208Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f087_matches_report"}
 {"ts":"2026-12-23T00:20:07.226Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/matches.js","status":"accepted","attempts":1}
+{"ts":"2026-12-23T00:20:09.574Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"72c3dc7cd850b33d7847846270dca5b883701d27","message":"Save matches crew progress"}
+{"ts":"2026-12-23T00:20:17.730Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:20:17.738Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f087_matches_report"}
+{"ts":"2026-12-23T00:20:17.765Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f088_normalizeEmail_convert1"}
+{"ts":"2026-12-23T00:20:18.524Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/normalizeEmail.js","counts":{}}
+{"ts":"2026-12-23T00:21:30.616Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/normalizeEmail.js","code":0,"ms":71910,"timedOut":false,"limited":false,"transient":false,"tail":"hout asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/sanitizers.test.js test/validators.test.js\"\ntirion: completed in 1m 10s, 9 tool calls, 1 failed, 4 files, claude-sonnet-5-5, 177,572 input and 4,922 output tokens, $0.17, session sess_f1d4e82e272ad482\n"}
+{"ts":"2026-12-23T00:21:30.667Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/normalizeEmail.js","attempt":1,"converted":true}
+{"ts":"2026-12-23T00:21:30.674Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f088_normalizeEmail_convert1"}
+{"ts":"2026-12-23T00:21:30.700Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f088_normalizeEmail_check1"}
+{"ts":"2026-12-23T00:21:42.447Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/normalizeEmail.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-23T00:21:42.448Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/normalizeEmail.js","attempt":1,"passed":true}
+{"ts":"2026-12-23T00:21:42.454Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f088_normalizeEmail_check1"}
+{"ts":"2026-12-23T00:21:42.476Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f088_normalizeEmail_convert2"}
+{"ts":"2026-12-23T00:21:42.499Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f088_normalizeEmail_convert2"}
+{"ts":"2026-12-23T00:21:42.520Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f088_normalizeEmail_check2"}
+{"ts":"2026-12-23T00:21:42.544Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f088_normalizeEmail_check2"}
+{"ts":"2026-12-23T00:21:42.564Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f088_normalizeEmail_convert3"}
+{"ts":"2026-12-23T00:21:42.587Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f088_normalizeEmail_convert3"}
+{"ts":"2026-12-23T00:21:42.609Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f088_normalizeEmail_check3"}
+{"ts":"2026-12-23T00:21:42.632Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f088_normalizeEmail_check3"}
+{"ts":"2026-12-23T00:21:42.654Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f088_normalizeEmail_land"}
+{"ts":"2026-12-23T00:21:43.023Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"4ad91781eb354de084eedad0b37ffae1c04fadcf","message":"Convert normalizeEmail to TypeScript"}
+{"ts":"2026-12-23T00:21:45.729Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:22:27.457Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"4ad91781eb354de084eedad0b37ffae1c04fadcf","path":"target/src/lib/normalizeEmail.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-23T00:22:27.462Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/normalizeEmail.js","status":"accepted","sha":"4ad91781eb354de084eedad0b37ffae1c04fadcf"}
+{"ts":"2026-12-23T00:22:27.476Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f088_normalizeEmail_land"}
+{"ts":"2026-12-23T00:22:27.520Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f088_normalizeEmail_report"}
+{"ts":"2026-12-23T00:22:27.542Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/normalizeEmail.js","status":"accepted","attempts":1}

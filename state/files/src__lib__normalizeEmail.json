@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/normalizeEmail.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "4ad91781eb354de084eedad0b37ffae1c04fadcf",
+  "reported": true
+}
