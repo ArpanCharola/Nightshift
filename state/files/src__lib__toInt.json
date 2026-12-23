@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/toInt.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "2fdb1e0336878519bdc074f15e4f2624f5cda826",
+  "reported": true
+}
