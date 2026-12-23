@@ -33,6 +33,8 @@
     "target/src/lib/isHash.ts",
     "target/src/lib/isHexColor.ts",
     "target/src/lib/isHexadecimal.ts",
-    "target/src/lib/isIBAN.ts"
+    "target/src/lib/isIBAN.ts",
+    "target/src/lib/isIMEI.ts",
+    "target/src/lib/isIP.ts"
   ]
 }
