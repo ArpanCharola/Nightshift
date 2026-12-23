@@ -35,4 +35,4 @@ export function isISO6346(input: string): boolean {
   return true;
 }
 
-export const isFreightContainerID = isISO6346;
+export const isFreightContainerID: (input: string) => boolean = isISO6346;
