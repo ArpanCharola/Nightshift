@@ -1,11 +1,11 @@
 import assertString from './util/assertString';
 import { alphanumeric } from './alpha';
 
-interface AlphanumericOptions {
+export interface AlphanumericOptions {
   ignore?: string | RegExp;
 }
 
-const patterns: Record<string, RegExp> = alphanumeric;
+const patterns: Readonly<Record<string, RegExp>> = alphanumeric;
 
 export default function isAlphanumeric(
   _str: string,
