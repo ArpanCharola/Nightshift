@@ -1,6 +1,21 @@
 import assertString from './util/assertString';
 
-const lengths: Record<string, number | undefined> = {
+export type HashAlgorithm =
+  | 'md5'
+  | 'md4'
+  | 'sha1'
+  | 'sha256'
+  | 'sha384'
+  | 'sha512'
+  | 'ripemd128'
+  | 'ripemd160'
+  | 'tiger128'
+  | 'tiger160'
+  | 'tiger192'
+  | 'crc32'
+  | 'crc32b';
+
+const lengths: Readonly<Record<HashAlgorithm, number>> = {
   md5: 32,
   md4: 32,
   sha1: 40,
@@ -16,8 +31,9 @@ const lengths: Record<string, number | undefined> = {
   crc32b: 8,
 };
 
-export default function isHash(str: string, algorithm: string): boolean {
+export default function isHash(str: string, algorithm: HashAlgorithm | (string & {})): boolean {
   assertString(str);
-  const hash = new RegExp(`^[a-fA-F0-9]{${lengths[algorithm]}}$`);
+  const length: number | undefined = (lengths as Readonly<Partial<Record<string, number>>>)[algorithm];
+  const hash = new RegExp(`^[a-fA-F0-9]{${length}}$`);
   return hash.test(str);
 }
