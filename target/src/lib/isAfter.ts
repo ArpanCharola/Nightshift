@@ -1,6 +1,10 @@
 import toDate from './toDate';
 
-export default function isAfter(date, options) {
+export interface IsAfterOptions {
+  comparisonDate?: string;
+}
+
+export default function isAfter(date: string, options?: IsAfterOptions | string): boolean {
   // For backwards compatibility:
   // isAfter(str [, date]), i.e. `options` could be used as argument for the legacy `date`
   const comparisonDate = (typeof options === 'object' ? options.comparisonDate : options) || Date().toString();
