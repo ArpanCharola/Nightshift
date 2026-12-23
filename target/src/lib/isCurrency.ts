@@ -1,7 +1,7 @@
 import merge from './util/merge';
 import assertString from './util/assertString';
 
-type CurrencyOptions = {
+export type CurrencyOptions = {
   symbol: string;
   require_symbol: boolean;
   allow_space_after_symbol: boolean;
