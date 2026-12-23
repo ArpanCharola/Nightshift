@@ -6,7 +6,21 @@ import isFQDN from './isFQDN';
 import isIP from './isIP';
 import merge from './util/merge';
 
-const default_email_options = {
+export type IsEmailOptions = {
+  allow_display_name?: boolean;
+  allow_underscores?: boolean;
+  require_display_name?: boolean;
+  allow_utf8_local_part?: boolean;
+  require_tld?: boolean;
+  blacklisted_chars?: string;
+  ignore_max_length?: boolean;
+  host_blacklist?: ReadonlyArray<string | RegExp>;
+  host_whitelist?: ReadonlyArray<string | RegExp>;
+  domain_specific_validation?: boolean;
+  allow_ip_domain?: boolean;
+};
+
+const default_email_options: IsEmailOptions = {
   allow_display_name: false,
   allow_underscores: false,
   require_display_name: false,
@@ -32,9 +46,8 @@ const defaultMaxEmailLength = 254;
 
 /**
  * Validate display name according to the RFC2822: https://tools.ietf.org/html/rfc2822#appendix-A.1.2
- * @param {String} display_name
  */
-function validateDisplayName(display_name) {
+function validateDisplayName(display_name: string): boolean {
   const display_name_without_quotes = display_name.replace(/^"(.+)"$/, '$1');
   // display name with only spaces is not valid
   if (!display_name_without_quotes.trim()) {
@@ -61,11 +74,13 @@ function validateDisplayName(display_name) {
   return true;
 }
 
-export default function isEmail(str, options) {
+export default function isEmail(str: string, options?: IsEmailOptions): boolean {
   assertString(str);
-  options = merge(options, default_email_options);
+  const opts: IsEmailOptions = merge(options, default_email_options);
+  const hostBlacklist = opts.host_blacklist ?? [];
+  const hostWhitelist = opts.host_whitelist ?? [];
 
-  if (options.require_display_name || options.allow_display_name) {
+  if (opts.require_display_name || opts.allow_display_name) {
     const display_email = str.match(splitNameAddress);
     if (display_email) {
       let display_name = display_email[1];
@@ -85,29 +100,29 @@ export default function isEmail(str, options) {
       if (!validateDisplayName(display_name)) {
         return false;
       }
-    } else if (options.require_display_name) {
+    } else if (opts.require_display_name) {
       return false;
     }
   }
-  if (!options.ignore_max_length && str.length > defaultMaxEmailLength) {
+  if (!opts.ignore_max_length && str.length > defaultMaxEmailLength) {
     return false;
   }
 
   const parts = str.split('@');
-  const domain = parts.pop();
+  const domain = parts.pop() ?? '';
   const lower_domain = domain.toLowerCase();
 
-  if (options.host_blacklist.length > 0 && checkHost(lower_domain, options.host_blacklist)) {
+  if (hostBlacklist.length > 0 && checkHost(lower_domain, hostBlacklist)) {
     return false;
   }
 
-  if (options.host_whitelist.length > 0 && !checkHost(lower_domain, options.host_whitelist)) {
+  if (hostWhitelist.length > 0 && !checkHost(lower_domain, hostWhitelist)) {
     return false;
   }
 
   let user = parts.join('@');
 
-  if (options.domain_specific_validation && (lower_domain === 'gmail.com' || lower_domain === 'googlemail.com')) {
+  if (opts.domain_specific_validation && (lower_domain === 'gmail.com' || lower_domain === 'googlemail.com')) {
     /*
     Previously we removed dots for gmail addresses before validating.
     This was removed because it allows `multiple..dots@gmail.com`
@@ -125,15 +140,15 @@ export default function isEmail(str, options) {
       return false;
     }
 
-    const user_parts = username.split('.');
-    for (let i = 0; i < user_parts.length; i++) {
-      if (!gmailUserPart.test(user_parts[i])) {
+    const gmail_user_parts = username.split('.');
+    for (let i = 0; i < gmail_user_parts.length; i++) {
+      if (!gmailUserPart.test(gmail_user_parts[i])) {
         return false;
       }
     }
   }
 
-  if (options.ignore_max_length === false && (
+  if (opts.ignore_max_length === false && (
     !isByteLength(user, { max: 64 }) ||
     !isByteLength(domain, { max: 254 }))
   ) {
@@ -141,11 +156,11 @@ export default function isEmail(str, options) {
   }
 
   if (!isFQDN(domain, {
-    require_tld: options.require_tld,
-    ignore_max_length: options.ignore_max_length,
-    allow_underscores: options.allow_underscores,
+    require_tld: opts.require_tld,
+    ignore_max_length: opts.ignore_max_length,
+    allow_underscores: opts.allow_underscores,
   })) {
-    if (!options.allow_ip_domain) {
+    if (!opts.allow_ip_domain) {
       return false;
     }
 
@@ -154,7 +169,7 @@ export default function isEmail(str, options) {
         return false;
       }
 
-      let noBracketdomain = domain.slice(1, -1);
+      const noBracketdomain = domain.slice(1, -1);
 
       if (noBracketdomain.length === 0 || !isIP(noBracketdomain)) {
         return false;
@@ -162,18 +177,18 @@ export default function isEmail(str, options) {
     }
   }
 
-  if (options.blacklisted_chars) {
-    if (user.search(new RegExp(`[${options.blacklisted_chars}]+`, 'g')) !== -1) return false;
+  if (opts.blacklisted_chars) {
+    if (user.search(new RegExp(`[${opts.blacklisted_chars}]+`, 'g')) !== -1) return false;
   }
 
   if (user[0] === '"' && user[user.length - 1] === '"') {
     user = user.slice(1, user.length - 1);
-    return options.allow_utf8_local_part ?
+    return opts.allow_utf8_local_part ?
       quotedEmailUserUtf8.test(user) :
       quotedEmailUser.test(user);
   }
 
-  const pattern = options.allow_utf8_local_part ?
+  const pattern = opts.allow_utf8_local_part ?
     emailUserUtf8Part : emailUserPart;
 
   const user_parts = user.split('.');
