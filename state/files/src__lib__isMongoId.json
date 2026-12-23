@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isMongoId.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "ca0dce6c6224093ea15b7cc6516d67b3c3a59fab",
+  "reported": true
+}
