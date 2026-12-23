@@ -121,4 +121,4 @@ The default "Sonar way" quality gate is used and was not changed. Before the run
 
 ## Licence
 
-MIT, see `LICENSE`.
+MIT, see `LICENSE`. The code under `target/` is validator.js by Chris O'Hara and contributors, also MIT licensed; its own notice is kept in `target/LICENSE`.
