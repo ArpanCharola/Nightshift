@@ -49,7 +49,7 @@ export function luhnCheck(str: string): boolean {
  * to calculate the sum of the digits multiplied in reverse.
  * Normally used in variations of MOD 11 algorithmic checks.
  */
-export function reverseMultiplyAndSum(digits: number[], base: number): number {
+export function reverseMultiplyAndSum(digits: readonly number[], base: number): number {
   let total = 0;
   for (let i = 0; i < digits.length; i++) {
     total += digits[i] * (base - i);
@@ -63,7 +63,7 @@ export function reverseMultiplyAndSum(digits: number[], base: number): number {
  * to validate according to the Verhoeff algorithm.
  */
 export function verhoeffCheck(str: string): boolean {
-  const d_table: number[][] = [
+  const d_table: readonly (readonly number[])[] = [
     [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
     [1, 2, 3, 4, 0, 6, 7, 8, 9, 5],
     [2, 3, 4, 0, 1, 7, 8, 9, 5, 6],
@@ -76,7 +76,7 @@ export function verhoeffCheck(str: string): boolean {
     [9, 8, 7, 6, 5, 4, 3, 2, 1, 0],
   ];
 
-  const p_table: number[][] = [
+  const p_table: readonly (readonly number[])[] = [
     [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
     [1, 5, 7, 6, 2, 8, 3, 0, 9, 4],
     [5, 8, 0, 3, 7, 9, 6, 1, 4, 2],
