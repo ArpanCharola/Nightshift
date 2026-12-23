@@ -2,13 +2,15 @@ import assertString from './util/assertString';
 
 const possibleIsbn10 = /^(?:[0-9]{9}X|[0-9]{10})$/;
 const possibleIsbn13 = /^(?:[0-9]{13})$/;
-const factor = [1, 3];
+const factor: readonly [number, number] = [1, 3];
 
-type IsISBNOptions = {
-  version?: string | number;
-};
+export type ISBNVersion = string | number;
 
-export default function isISBN(isbn: string, options?: IsISBNOptions | string | number): boolean {
+export interface IsISBNOptions {
+  version?: ISBNVersion;
+}
+
+export default function isISBN(isbn: string, options?: IsISBNOptions | ISBNVersion): boolean {
   assertString(isbn);
 
   // For backwards compatibility:
