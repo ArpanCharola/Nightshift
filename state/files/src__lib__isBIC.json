@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isBIC.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "3df1b31c820f52665e0f8d2e1b00824820b22e0c",
+  "reported": true
+}

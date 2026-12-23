@@ -2485,3 +2485,31 @@
 {"ts":"2026-12-23T00:36:23.272Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f095_isAfter_land"}
 {"ts":"2026-12-23T00:36:23.310Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f095_isAfter_report"}
 {"ts":"2026-12-23T00:36:23.333Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isAfter.js","status":"accepted","attempts":1}
+{"ts":"2026-12-23T00:36:25.983Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"2f2ffae229794832e6e8ae0d8860d353119a0669","message":"Save isAfter crew progress"}
+{"ts":"2026-12-23T00:36:35.555Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:36:35.563Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f095_isAfter_report"}
+{"ts":"2026-12-23T00:36:35.594Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f096_isBIC_convert1"}
+{"ts":"2026-12-23T00:36:36.089Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isBIC.js","counts":{}}
+{"ts":"2026-12-23T00:37:25.873Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isBIC.js","code":0,"ms":49604,"timedOut":false,"limited":false,"transient":false,"tail":"ssion: shell, allowed once without asking\ntool: shell, cmd /c npx tsc --noEmit -p .\npermission: shell, allowed once without asking\ntool: shell, cmd /c npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\ntirion: completed in 47s, 10 tool calls, 3 failed, 4 files, claude-sonnet-5-5, 158,748 input and 1,453 output tokens, $0.08, session sess_148561ae42fd82b7\n"}
+{"ts":"2026-12-23T00:37:25.927Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isBIC.js","attempt":1,"converted":true}
+{"ts":"2026-12-23T00:37:25.933Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f096_isBIC_convert1"}
+{"ts":"2026-12-23T00:37:25.957Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f096_isBIC_check1"}
+{"ts":"2026-12-23T00:37:39.538Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isBIC.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-23T00:37:39.540Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isBIC.js","attempt":1,"passed":true}
+{"ts":"2026-12-23T00:37:39.544Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f096_isBIC_check1"}
+{"ts":"2026-12-23T00:37:39.569Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f096_isBIC_convert2"}
+{"ts":"2026-12-23T00:37:39.593Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f096_isBIC_convert2"}
+{"ts":"2026-12-23T00:37:39.616Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f096_isBIC_check2"}
+{"ts":"2026-12-23T00:37:39.641Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f096_isBIC_check2"}
+{"ts":"2026-12-23T00:37:39.665Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f096_isBIC_convert3"}
+{"ts":"2026-12-23T00:37:39.694Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f096_isBIC_convert3"}
+{"ts":"2026-12-23T00:37:39.718Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f096_isBIC_check3"}
+{"ts":"2026-12-23T00:37:39.744Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f096_isBIC_check3"}
+{"ts":"2026-12-23T00:37:39.772Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f096_isBIC_land"}
+{"ts":"2026-12-23T00:37:40.159Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"3df1b31c820f52665e0f8d2e1b00824820b22e0c","message":"Convert isBIC to TypeScript"}
+{"ts":"2026-12-23T00:37:42.760Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:38:25.051Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"3df1b31c820f52665e0f8d2e1b00824820b22e0c","path":"target/src/lib/isBIC.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-23T00:38:25.056Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isBIC.js","status":"accepted","sha":"3df1b31c820f52665e0f8d2e1b00824820b22e0c"}
+{"ts":"2026-12-23T00:38:25.069Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f096_isBIC_land"}
+{"ts":"2026-12-23T00:38:25.109Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f096_isBIC_report"}
+{"ts":"2026-12-23T00:38:25.129Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isBIC.js","status":"accepted","attempts":1}
