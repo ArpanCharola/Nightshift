@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isBefore.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "69c2b6ea4569d46d05846451d29e7a2f5ccca9a1",
+  "reported": true
+}
