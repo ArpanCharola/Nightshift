@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/rtrim.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "58b3152c1bc46ec01bf7966856ff78091dfbb50b",
+  "reported": true
+}

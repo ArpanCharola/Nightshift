@@ -2289,3 +2289,31 @@
 {"ts":"2026-12-23T00:22:27.476Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f088_normalizeEmail_land"}
 {"ts":"2026-12-23T00:22:27.520Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f088_normalizeEmail_report"}
 {"ts":"2026-12-23T00:22:27.542Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/normalizeEmail.js","status":"accepted","attempts":1}
+{"ts":"2026-12-23T00:22:29.927Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"717a66a0e6c11013a9943dde1eb068f264e34514","message":"Save normalizeEmail crew progress"}
+{"ts":"2026-12-23T00:22:39.046Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:22:39.056Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f088_normalizeEmail_report"}
+{"ts":"2026-12-23T00:22:39.082Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f089_rtrim_convert1"}
+{"ts":"2026-12-23T00:22:39.577Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/rtrim.js","counts":{}}
+{"ts":"2026-12-23T00:23:21.886Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/rtrim.js","code":0,"ms":42143,"timedOut":false,"limited":false,"transient":false,"tail":"n: shell, allowed once without asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\"\ntirion: completed in 40s, 10 tool calls, 1 failed, 4 files, claude-sonnet-5-5, 152,359 input and 1,417 output tokens, $0.08, session sess_10246dfac966dbdf\n"}
+{"ts":"2026-12-23T00:23:21.937Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/rtrim.js","attempt":1,"converted":true}
+{"ts":"2026-12-23T00:23:21.942Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f089_rtrim_convert1"}
+{"ts":"2026-12-23T00:23:21.965Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f089_rtrim_check1"}
+{"ts":"2026-12-23T00:23:33.634Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/rtrim.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-23T00:23:33.636Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/rtrim.js","attempt":1,"passed":true}
+{"ts":"2026-12-23T00:23:33.641Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f089_rtrim_check1"}
+{"ts":"2026-12-23T00:23:33.662Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f089_rtrim_convert2"}
+{"ts":"2026-12-23T00:23:33.686Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f089_rtrim_convert2"}
+{"ts":"2026-12-23T00:23:33.707Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f089_rtrim_check2"}
+{"ts":"2026-12-23T00:23:33.731Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f089_rtrim_check2"}
+{"ts":"2026-12-23T00:23:33.751Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f089_rtrim_convert3"}
+{"ts":"2026-12-23T00:23:33.776Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f089_rtrim_convert3"}
+{"ts":"2026-12-23T00:23:33.799Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f089_rtrim_check3"}
+{"ts":"2026-12-23T00:23:33.823Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f089_rtrim_check3"}
+{"ts":"2026-12-23T00:23:33.843Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f089_rtrim_land"}
+{"ts":"2026-12-23T00:23:34.220Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"58b3152c1bc46ec01bf7966856ff78091dfbb50b","message":"Convert rtrim to TypeScript"}
+{"ts":"2026-12-23T00:23:36.931Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:24:19.190Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"58b3152c1bc46ec01bf7966856ff78091dfbb50b","path":"target/src/lib/rtrim.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-23T00:24:19.195Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/rtrim.js","status":"accepted","sha":"58b3152c1bc46ec01bf7966856ff78091dfbb50b"}
+{"ts":"2026-12-23T00:24:19.209Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f089_rtrim_land"}
+{"ts":"2026-12-23T00:24:19.246Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f089_rtrim_report"}
+{"ts":"2026-12-23T00:24:19.267Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/rtrim.js","status":"accepted","attempts":1}
