@@ -1,6 +1,6 @@
 import assertString from './util/assertString';
 
-const uuid = {
+const uuid: Record<string, RegExp> = {
   1: /^[0-9A-F]{8}-[0-9A-F]{4}-1[0-9A-F]{3}-[89AB][0-9A-F]{3}-[0-9A-F]{12}$/i,
   2: /^[0-9A-F]{8}-[0-9A-F]{4}-2[0-9A-F]{3}-[89AB][0-9A-F]{3}-[0-9A-F]{12}$/i,
   3: /^[0-9A-F]{8}-[0-9A-F]{4}-3[0-9A-F]{3}-[89AB][0-9A-F]{3}-[0-9A-F]{12}$/i,
@@ -18,12 +18,12 @@ const uuid = {
   all: /^(?:[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/i,
 };
 
-export default function isUUID(str, version) {
+export type UUIDVersion = string | number;
+
+export default function isUUID(str: string, version?: UUIDVersion | null): boolean {
   assertString(str);
 
-  if (version === undefined || version === null) {
-    version = 'all';
-  }
+  const key: UUIDVersion = version === undefined || version === null ? 'all' : version;
 
-  return version in uuid ? uuid[version].test(str) : false;
+  return key in uuid ? uuid[key].test(str) : false;
 }
