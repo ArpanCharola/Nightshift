@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/ltrim.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "f46d6efff5fa0b9a3944c6ff7e06e6f59fe618c9",
+  "reported": true
+}
