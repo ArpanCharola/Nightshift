@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isMailtoURI.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "19f693305ad6811a49747b1ddfae67cd5e9a7e34",
+  "reported": true
+}
