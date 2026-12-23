@@ -1,6 +1,6 @@
 import assertString from './util/assertString';
 
-export default function rtrim(str, chars) {
+export default function rtrim(str: string, chars?: string): string {
   assertString(str);
   if (chars) {
     // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions#Escaping
