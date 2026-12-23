@@ -1,6 +1,6 @@
 import assertString from './util/assertString';
 
-export default function toBoolean(str, strict) {
+export default function toBoolean(str: string, strict?: boolean): boolean {
   assertString(str);
   if (strict) {
     return str === '1' || /^true$/i.test(str);
