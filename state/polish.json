@@ -54,6 +54,12 @@
     "target/src/lib/isInt.ts",
     "target/src/lib/isJSON.ts",
     "target/src/lib/isJWT.ts",
-    "target/src/lib/isLatLong.ts"
+    "target/src/lib/isLatLong.ts",
+    "target/src/lib/isLength.ts",
+    "target/src/lib/isLicensePlate.ts",
+    "target/src/lib/isLocale.ts",
+    "target/src/lib/isLowercase.ts",
+    "target/src/lib/isLuhnNumber.ts",
+    "target/src/lib/isMACAddress.ts"
   ]
 }
