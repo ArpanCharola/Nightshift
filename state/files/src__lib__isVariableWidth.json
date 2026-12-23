@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isVariableWidth.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "41c29e2994485366515b0bcd2958273dc9d1b9cf",
+  "reported": true
+}
