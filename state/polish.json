@@ -82,6 +82,13 @@
     "target/src/lib/isTime.ts",
     "target/src/lib/isULID.ts",
     "target/src/lib/isURL.ts",
-    "target/src/lib/isUUID.ts"
+    "target/src/lib/isUUID.ts",
+    "target/src/lib/isUppercase.ts",
+    "target/src/lib/isVAT.ts",
+    "target/src/lib/isVariableWidth.ts",
+    "target/src/lib/isWhitelisted.ts",
+    "target/src/lib/ltrim.ts",
+    "target/src/lib/matches.ts",
+    "target/src/lib/normalizeEmail.ts"
   ]
 }
