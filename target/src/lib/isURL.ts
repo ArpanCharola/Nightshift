@@ -34,8 +34,33 @@ max_allowed_length - if set, isURL will not allow URLs longer than the specified
 
 */
 
+type HostMatcher = ReadonlyArray<string | RegExp>;
 
-const default_url_options = {
+export type IsURLOptions = {
+  protocols?: string[];
+  require_tld?: boolean;
+  require_protocol?: boolean;
+  require_host?: boolean;
+  require_port?: boolean;
+  require_valid_protocol?: boolean;
+  allow_underscores?: boolean;
+  host_whitelist?: HostMatcher | false;
+  host_blacklist?: HostMatcher | false;
+  allow_trailing_dot?: boolean;
+  allow_protocol_relative_urls?: boolean;
+  allow_fragments?: boolean;
+  allow_query_components?: boolean;
+  disallow_auth?: boolean;
+  validate_length?: boolean;
+  max_allowed_length?: number;
+};
+
+type ResolvedURLOptions = IsURLOptions & {
+  protocols: string[];
+  max_allowed_length: number;
+};
+
+const default_url_options: IsURLOptions = {
   protocols: ['http', 'https', 'ftp'],
   require_tld: true,
   require_protocol: false,
@@ -53,35 +78,40 @@ const default_url_options = {
 
 const wrapped_ipv6 = /^\[([^\]]+)\](?::([0-9]+))?$/;
 
-export default function isURL(url, options) {
-  assertString(url);
+export default function isURL(input: string, options?: IsURLOptions): boolean {
+  assertString(input);
+  let url: string = input;
   if (!url || /[\s<>]/.test(url)) {
     return false;
   }
   if (url.indexOf('mailto:') === 0) {
     return false;
   }
-  options = merge(options, default_url_options);
+  const opts = merge(options, default_url_options) as ResolvedURLOptions;
 
-  if (options.validate_length && url.length > options.max_allowed_length) {
+  if (opts.validate_length && url.length > opts.max_allowed_length) {
     return false;
   }
 
-  if (!options.allow_fragments && includes(url, '#')) {
+  if (!opts.allow_fragments && includes(url, '#')) {
     return false;
   }
 
-  if (!options.allow_query_components && (includes(url, '?') || includes(url, '&'))) {
+  if (!opts.allow_query_components && (includes(url, '?') || includes(url, '&'))) {
     return false;
   }
 
-  let protocol, auth, host, hostname, port, port_str, split, ipv6;
+  let host: string;
+  let port: number;
+  let port_str: string | null;
+  let split: string[];
+  let ipv6: string | null;
 
   split = url.split('#');
-  url = split.shift();
+  url = split.shift() ?? '';
 
   split = url.split('?');
-  url = split.shift();
+  url = split.shift() ?? '';
 
   // Replaced the 'split("://")' logic with a regex to match the protocol.
   // This correctly identifies schemes like `javascript:` which don't use `//`.
@@ -90,22 +120,23 @@ export default function isURL(url, options) {
   const protocol_match = url.match(/^([a-z][a-z0-9+\-.]*):/i);
   let had_explicit_protocol = false;
 
-  const cleanUpProtocol = (potential_protocol) => {
+  const cleanUpProtocol = (potential_protocol: string, matched_length: number): string | false => {
     had_explicit_protocol = true;
-    protocol = potential_protocol.toLowerCase();
+    const protocol = potential_protocol.toLowerCase();
 
-    if (options.require_valid_protocol && options.protocols.indexOf(protocol) === -1) {
+    if (opts.require_valid_protocol && opts.protocols.indexOf(protocol) === -1) {
       // The identified protocol is not in the allowed list.
       return false;
     }
 
     // Remove the protocol from the URL string.
-    return url.substring(protocol_match[0].length);
+    return url.substring(matched_length);
   };
 
   if (protocol_match) {
     const potential_protocol = protocol_match[1];
-    const after_colon = url.substring(protocol_match[0].length);
+    const matched_length = protocol_match[0].length;
+    const after_colon = url.substring(matched_length);
 
     // Check if what follows looks like authentication credentials (user:password@host)
     // rather than a protocol. This happens when:
@@ -133,7 +164,7 @@ export default function isURL(url, options) {
 
         if (is_valid_auth && !has_encoded_content) {
           // This looks like authentication (e.g., user:password@host), not a protocol
-          if (options.require_protocol) {
+          if (opts.require_protocol) {
             return false;
           }
 
@@ -141,11 +172,12 @@ export default function isURL(url, options) {
         } else {
           // This looks like a malicious protocol (e.g., javascript:alert();@host)
           // or URL-encoded protocol handler (e.g., javascript:%61%6c%65%72%74%28%31%29@host)
-          url = cleanUpProtocol(potential_protocol);
+          const cleaned = cleanUpProtocol(potential_protocol, matched_length);
 
-          if (url === false) {
+          if (cleaned === false) {
             return false;
           }
+          url = cleaned;
         }
       } else {
         // No @ symbol found. Check if this could be a port number instead of a protocol.
@@ -155,28 +187,30 @@ export default function isURL(url, options) {
 
         if (looks_like_port) {
           // This looks like hostname:port, not a protocol
-          if (options.require_protocol) {
+          if (opts.require_protocol) {
             return false;
           }
           // Don't consume anything; let it be parsed as hostname:port
         } else {
           // This is definitely a protocol
-          url = cleanUpProtocol(potential_protocol);
+          const cleaned = cleanUpProtocol(potential_protocol, matched_length);
 
-          if (url === false) {
+          if (cleaned === false) {
             return false;
           }
+          url = cleaned;
         }
       }
     } else {
       // Starts with '//', this is definitely a protocol like http://
-      url = cleanUpProtocol(potential_protocol);
+      const cleaned = cleanUpProtocol(potential_protocol, matched_length);
 
-      if (url === false) {
+      if (cleaned === false) {
         return false;
       }
+      url = cleaned;
     }
-  } else if (options.require_protocol) {
+  } else if (opts.require_protocol) {
     return false;
   }
 
@@ -184,7 +218,7 @@ export default function isURL(url, options) {
   // If there was an explicit protocol, '//' is the normal separator
   // and should be stripped unconditionally.
   if (url.slice(0, 2) === '//') {
-    if (!had_explicit_protocol && !options.allow_protocol_relative_urls) {
+    if (!had_explicit_protocol && !opts.allow_protocol_relative_urls) {
       return false;
     }
 
@@ -196,21 +230,21 @@ export default function isURL(url, options) {
   }
 
   split = url.split('/');
-  url = split.shift();
+  url = split.shift() ?? '';
 
-  if (url === '' && !options.require_host) {
+  if (url === '' && !opts.require_host) {
     return true;
   }
 
   split = url.split('@');
   if (split.length > 1) {
-    if (options.disallow_auth) {
+    if (opts.disallow_auth) {
       return false;
     }
     if (split[0] === '') {
       return false;
     }
-    auth = split.shift();
+    const auth = split.shift() ?? '';
     if (auth.indexOf(':') >= 0 && auth.split(':').length > 2) {
       return false;
     }
@@ -219,7 +253,7 @@ export default function isURL(url, options) {
       return false;
     }
   }
-  hostname = split.join('@');
+  const hostname = split.join('@');
 
   port_str = null;
   ipv6 = null;
@@ -230,7 +264,7 @@ export default function isURL(url, options) {
     port_str = ipv6_match[2] || null;
   } else {
     split = hostname.split(':');
-    host = split.shift();
+    host = split.shift() ?? '';
     if (split.length) {
       port_str = split.join(':');
     }
@@ -241,25 +275,25 @@ export default function isURL(url, options) {
     if (!/^[0-9]+$/.test(port_str) || port <= 0 || port > 65535) {
       return false;
     }
-  } else if (options.require_port) {
+  } else if (opts.require_port) {
     return false;
   }
 
-  if (options.host_whitelist) {
-    return checkHost(host, options.host_whitelist);
+  if (opts.host_whitelist) {
+    return checkHost(host, opts.host_whitelist);
   }
 
-  if (host === '' && !options.require_host) {
+  if (host === '' && !opts.require_host) {
     return true;
   }
 
-  if (!isIP(host) && !isFQDN(host, options) && (!ipv6 || !isIP(ipv6, 6))) {
+  if (!isIP(host) && !isFQDN(host, opts) && (!ipv6 || !isIP(ipv6, 6))) {
     return false;
   }
 
-  host = host || ipv6;
+  host = host || ipv6 || '';
 
-  if (options.host_blacklist && checkHost(host, options.host_blacklist)) {
+  if (opts.host_blacklist && checkHost(host, opts.host_blacklist)) {
     return false;
   }
 
