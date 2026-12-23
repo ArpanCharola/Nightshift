@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/toDate.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "d7059a2fe656a9853adb0bdea4d18da47e01ff54",
+  "reported": true
+}
