@@ -1,10 +1,13 @@
 import trim from './trim';
 import isEmail from './isEmail';
+import type { IsEmailOptions } from './isEmail';
 import assertString from './util/assertString';
 
-function parseMailtoQueryString(queryString) {
+type MailtoQuery = { cc: string; bcc: string };
+
+function parseMailtoQueryString(queryString: string): MailtoQuery | false {
   const allowedParams = new Set(['subject', 'body', 'cc', 'bcc']),
-    query = { cc: '', bcc: '' };
+    query: MailtoQuery = { cc: '', bcc: '' };
   let isParseFailed = false;
 
   const queryParams = queryString.split('&');
@@ -34,7 +37,7 @@ function parseMailtoQueryString(queryString) {
   return isParseFailed ? false : query;
 }
 
-export default function isMailtoURI(url, options) {
+export default function isMailtoURI(url: string, options?: IsEmailOptions): boolean {
   assertString(url);
 
   if (url.indexOf('mailto:') !== 0) {
@@ -56,10 +59,10 @@ export default function isMailtoURI(url, options) {
   return `${to},${query.cc},${query.bcc}`
     .split(',')
     .every((email) => {
-      email = trim(email, ' ');
+      const trimmed = trim(email, ' ');
 
-      if (email) {
-        return isEmail(email, options);
+      if (trimmed) {
+        return isEmail(trimmed, options);
       }
 
       return true;
