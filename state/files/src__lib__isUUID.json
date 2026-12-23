@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isUUID.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "4427418f7227407fc4b72da800afe417c117c808",
+  "reported": true
+}
