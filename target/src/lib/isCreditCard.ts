@@ -1,7 +1,11 @@
 import assertString from './util/assertString';
 import isLuhnValid from './isLuhnNumber';
 
-const cards = {
+export type IsCreditCardOptions = {
+  provider?: string;
+};
+
+const cards: Record<string, RegExp> = {
   amex: /^3[47][0-9]{13}$/,
   dinersclub: /^3(?:0[0-5]|[68][0-9])[0-9]{11}$/,
   discover: /^6(?:011|5[0-9][0-9])[0-9]{12,15}$/,
@@ -11,18 +15,9 @@ const cards = {
   visa: /^(?:4[0-9]{12})(?:[0-9]{3,6})?$/,
 };
 
-const allCards = (() => {
-  const tmpCardsArray = [];
-  for (const cardProvider in cards) {
-    // istanbul ignore else
-    if (cards.hasOwnProperty(cardProvider)) {
-      tmpCardsArray.push(cards[cardProvider]);
-    }
-  }
-  return tmpCardsArray;
-})();
+const allCards: RegExp[] = Object.values(cards);
 
-export default function isCreditCard(card, options = {}) {
+export default function isCreditCard(card: string, options: IsCreditCardOptions = {}): boolean {
   assertString(card);
   const { provider } = options;
   const sanitized = card.replace(/[- ]+/g, '');
