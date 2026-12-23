@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/whitelist.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "95297e06f080c393b1c26af3907860b5f46613d9",
+  "reported": true
+}
