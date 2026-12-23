@@ -1,0 +1,13 @@
+{
+  "reviewed": [
+    "target/src/index.ts",
+    "target/src/lib/blacklist.ts",
+    "target/src/lib/contains.ts",
+    "target/src/lib/equals.ts",
+    "target/src/lib/escape.ts",
+    "target/src/lib/isAbaRouting.ts",
+    "target/src/lib/isAfter.ts",
+    "target/src/lib/isAlpha.ts",
+    "target/src/lib/isAlphanumeric.ts"
+  ]
+}
