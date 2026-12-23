@@ -1,5 +1,7 @@
 # Night Crew morning report
 
+> **Correction, added by hand on 23 December:** the line "Polish phase did not run" below is wrong. The type review did run: 21 files tightened, 87 unchanged. The crew was also restarted during the night, so the longest stretch without a restart was 5 hours 4 minutes (see the README).
+
 **108 of 114 files** now wear strict TypeScript. 6 were rejected and restored. 0 were never reached.
 No usage-limit naps tonight.
 Polish phase did not run.
