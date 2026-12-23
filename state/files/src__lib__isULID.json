@@ -1,0 +1,12 @@
+{
+  "file": "src/lib/isULID.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "16cd2b78cb9fc7eeb169431d6020d95644eff578",
+  "reported": true
+}

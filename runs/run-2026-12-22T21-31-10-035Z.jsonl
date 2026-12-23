@@ -2065,3 +2065,31 @@
 {"ts":"2026-12-23T00:05:56.541Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f080_isTime_land"}
 {"ts":"2026-12-23T00:05:56.585Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f080_isTime_report"}
 {"ts":"2026-12-23T00:05:56.608Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isTime.js","status":"accepted","attempts":1}
+{"ts":"2026-12-23T00:05:58.617Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"abb45c2b1113542730329dbb4bd2dad3a78835e6","message":"Save isTime crew progress"}
+{"ts":"2026-12-23T00:06:06.552Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:06:06.562Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f080_isTime_report"}
+{"ts":"2026-12-23T00:06:06.589Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f081_isULID_convert1"}
+{"ts":"2026-12-23T00:06:07.333Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.baseline","path":"target/src/lib/isULID.js","counts":{}}
+{"ts":"2026-12-23T00:06:44.097Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.done","file":"src/lib/isULID.js","code":0,"ms":36583,"timedOut":false,"limited":false,"transient":false,"tail":"on: shell, allowed once without asking\ntool: shell, cmd /c \"npx mocha --require ./test-setup.cjs --extension js,ts --reporter dot test/validators.test.js\"\npermission: shell, allowed once without asking\ntool: shell, cmd /c \"npx tsc --noEmit -p .\"\ntirion: completed in 34s, 8 tool calls, 1 failed, 4 files, claude-sonnet-5-5, 111,939 input and 1,048 output tokens, $0.06, session sess_8032645525cb0eb0\n"}
+{"ts":"2026-12-23T00:06:44.145Z","runId":"run-2026-12-22T21-31-10-035Z","step":"converter.handoff","file":"src/lib/isULID.js","attempt":1,"converted":true}
+{"ts":"2026-12-23T00:06:44.150Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f081_isULID_convert1"}
+{"ts":"2026-12-23T00:06:44.170Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f081_isULID_check1"}
+{"ts":"2026-12-23T00:06:55.748Z","runId":"run-2026-12-22T21-31-10-035Z","step":"check","file":"src/lib/isULID.js","attempt":1,"ok":true,"gates":[{"name":"tsc","ok":true,"ran":true},{"name":"tests","ok":true,"ran":true},{"name":"sonarjs","ok":true,"ran":true}]}
+{"ts":"2026-12-23T00:06:55.750Z","runId":"run-2026-12-22T21-31-10-035Z","step":"checker.handoff","file":"src/lib/isULID.js","attempt":1,"passed":true}
+{"ts":"2026-12-23T00:06:55.755Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f081_isULID_check1"}
+{"ts":"2026-12-23T00:06:55.776Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f081_isULID_convert2"}
+{"ts":"2026-12-23T00:06:55.798Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f081_isULID_convert2"}
+{"ts":"2026-12-23T00:06:55.817Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f081_isULID_check2"}
+{"ts":"2026-12-23T00:06:55.843Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f081_isULID_check2"}
+{"ts":"2026-12-23T00:06:55.862Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f081_isULID_convert3"}
+{"ts":"2026-12-23T00:06:55.888Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f081_isULID_convert3"}
+{"ts":"2026-12-23T00:06:55.916Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f081_isULID_check3"}
+{"ts":"2026-12-23T00:06:55.941Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f081_isULID_check3"}
+{"ts":"2026-12-23T00:06:55.962Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f081_isULID_land"}
+{"ts":"2026-12-23T00:06:56.417Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.commit","sha":"16cd2b78cb9fc7eeb169431d6020d95644eff578","message":"Convert isULID to TypeScript"}
+{"ts":"2026-12-23T00:06:59.151Z","runId":"run-2026-12-22T21-31-10-035Z","step":"git.push","branch":"main"}
+{"ts":"2026-12-23T00:07:41.227Z","runId":"run-2026-12-22T21-31-10-035Z","step":"sonar.result","sha":"16cd2b78cb9fc7eeb169431d6020d95644eff578","path":"target/src/lib/isULID.ts","gate":"OK","failedConditions":[],"issues":0,"regressions":[]}
+{"ts":"2026-12-23T00:07:41.232Z","runId":"run-2026-12-22T21-31-10-035Z","step":"lander.handoff","file":"src/lib/isULID.js","status":"accepted","sha":"16cd2b78cb9fc7eeb169431d6020d95644eff578"}
+{"ts":"2026-12-23T00:07:41.245Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.finished","node":"f081_isULID_land"}
+{"ts":"2026-12-23T00:07:41.277Z","runId":"run-2026-12-22T21-31-10-035Z","step":"workflow.event","kind":"workflow.step.started","node":"f081_isULID_report"}
+{"ts":"2026-12-23T00:07:41.295Z","runId":"run-2026-12-22T21-31-10-035Z","step":"file.result","file":"src/lib/isULID.js","status":"accepted","attempts":1}
