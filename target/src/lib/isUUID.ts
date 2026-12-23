@@ -1,6 +1,8 @@
 import assertString from './util/assertString';
 
-const uuid: Record<string, RegExp> = {
+type UUIDKey = `${UUIDNumericVersion}` | UUIDNamedVersion;
+
+const uuid: Readonly<Record<UUIDKey, RegExp>> = {
   1: /^[0-9A-F]{8}-[0-9A-F]{4}-1[0-9A-F]{3}-[89AB][0-9A-F]{3}-[0-9A-F]{12}$/i,
   2: /^[0-9A-F]{8}-[0-9A-F]{4}-2[0-9A-F]{3}-[89AB][0-9A-F]{3}-[0-9A-F]{12}$/i,
   3: /^[0-9A-F]{8}-[0-9A-F]{4}-3[0-9A-F]{3}-[89AB][0-9A-F]{3}-[0-9A-F]{12}$/i,
@@ -18,12 +20,14 @@ const uuid: Record<string, RegExp> = {
   all: /^(?:[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/i,
 };
 
-export type UUIDVersion = string | number;
+export type UUIDNumericVersion = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8;
+export type UUIDNamedVersion = 'nil' | 'max' | 'loose' | 'all';
+export type UUIDVersion = UUIDNumericVersion | `${UUIDNumericVersion}` | UUIDNamedVersion;
 
 export default function isUUID(str: string, version?: UUIDVersion | null): boolean {
   assertString(str);
 
-  const key: UUIDVersion = version === undefined || version === null ? 'all' : version;
+  const key = String(version === undefined || version === null ? 'all' : version);
 
-  return key in uuid ? uuid[key].test(str) : false;
+  return key in uuid ? uuid[key as UUIDKey].test(str) : false;
 }
