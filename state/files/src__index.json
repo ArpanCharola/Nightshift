@@ -1,0 +1,12 @@
+{
+  "file": "src/index.js",
+  "status": "accepted",
+  "attempt": 1,
+  "checkedAttempt": 1,
+  "converted": true,
+  "passed": true,
+  "sonarBaseline": {},
+  "stage": "verified",
+  "sha": "75646a3f3689c99461646be67a471aab315a6dcd",
+  "reported": true
+}
