@@ -8,6 +8,11 @@
     "target/src/lib/isAbaRouting.ts",
     "target/src/lib/isAfter.ts",
     "target/src/lib/isAlpha.ts",
-    "target/src/lib/isAlphanumeric.ts"
+    "target/src/lib/isAlphanumeric.ts",
+    "target/src/lib/isAscii.ts",
+    "target/src/lib/isBIC.ts",
+    "target/src/lib/isBase32.ts",
+    "target/src/lib/isBase58.ts",
+    "target/src/lib/isBase64.ts"
   ]
 }
